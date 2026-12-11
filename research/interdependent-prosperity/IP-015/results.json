@@ -1,0 +1,284 @@
+{
+  "status": "INSTRUMENT_QA_ONLY_NO_PARTICIPANTS",
+  "passed": 34,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "32 variants",
+      "pass": true
+    },
+    {
+      "name": "24 unique item ids per packet",
+      "pass": true
+    },
+    {
+      "name": "same underlying offers and specification",
+      "pass": true
+    },
+    {
+      "name": "offer order implemented",
+      "pass": true
+    },
+    {
+      "name": "balanced exposure position per arm/order",
+      "pass": true
+    },
+    {
+      "name": "ordinary facts only",
+      "pass": true
+    },
+    {
+      "name": "cooperative facts only",
+      "pass": true
+    },
+    {
+      "name": "flat/grouped identical facts and questions",
+      "pass": true
+    },
+    {
+      "name": "format differs only for R exposure",
+      "pass": true
+    },
+    {
+      "name": "transfer identical by offer order",
+      "pass": true
+    },
+    {
+      "name": "same item prompts and options across arms",
+      "pass": true
+    },
+    {
+      "name": "keys not embedded in participant question objects",
+      "pass": true
+    },
+    {
+      "name": "price key independently derived",
+      "pass": true
+    },
+    {
+      "name": "price difference key independent",
+      "pass": true
+    },
+    {
+      "name": "withheld fact keys say not stated",
+      "pass": true
+    },
+    {
+      "name": "full fact keys independently match source definitions",
+      "pass": true
+    },
+    {
+      "name": "all-correct QA scoring",
+      "pass": true
+    },
+    {
+      "name": "all-wrong QA scoring",
+      "pass": true
+    },
+    {
+      "name": "missing distinct from wrong",
+      "pass": true
+    },
+    {
+      "name": "null skip",
+      "pass": true
+    },
+    {
+      "name": "choice not scored",
+      "pass": true
+    },
+    {
+      "name": "unknown item rejected",
+      "pass": true
+    },
+    {
+      "name": "invalid answer rejected",
+      "pass": true
+    },
+    {
+      "name": "invalid arm rejected",
+      "pass": true
+    },
+    {
+      "name": "invalid order rejected",
+      "pass": true
+    },
+    {
+      "name": "invalid rotation rejected",
+      "pass": true
+    },
+    {
+      "name": "non QA mode rejected",
+      "pass": true
+    },
+    {
+      "name": "render no answer-key metadata",
+      "pass": true
+    },
+    {
+      "name": "render every question ID and choice",
+      "pass": true
+    },
+    {
+      "name": "two transfer cases in fixed order",
+      "pass": true
+    },
+    {
+      "name": "exposure lower-fee option balanced",
+      "pass": true
+    },
+    {
+      "name": "varied exposure differences",
+      "pass": true
+    },
+    {
+      "name": "numeric answer positions balanced",
+      "pass": true
+    },
+    {
+      "name": "illustrative power arithmetic monotone",
+      "pass": true
+    }
+  ],
+  "variantCount": 32,
+  "exposureCases": 4,
+  "transferCases": 2,
+  "uniqueQuestions": 24,
+  "planning": {
+    "pilotN": 48,
+    "perArm": 12,
+    "exampleCompletionWilson95": {
+      "overall40of48": [
+        0.7042217159874441,
+        0.9130448642351444
+      ],
+      "arm9of12": [
+        0.46769466506643426,
+        0.9110583316059453
+      ]
+    },
+    "futurePrimaryPairNormalApproximation": [
+      {
+        "standardizedDifference": 0.3,
+        "completePerArm": 175,
+        "recruitPerArmAt10PercentAttrition": 195
+      },
+      {
+        "standardizedDifference": 0.5,
+        "completePerArm": 63,
+        "recruitPerArmAt10PercentAttrition": 70
+      },
+      {
+        "standardizedDifference": 0.8,
+        "completePerArm": 25,
+        "recruitPerArmAt10PercentAttrition": 28
+      }
+    ]
+  },
+  "sampleKeys": {
+    "P": {
+      "E1-1": 1,
+      "E1-2": 3,
+      "E1-3": 3,
+      "E1-4": 2,
+      "E2-1": 0,
+      "E2-2": 2,
+      "E2-3": 2,
+      "E2-4": 1,
+      "E3-1": 0,
+      "E3-2": 1,
+      "E3-3": 1,
+      "E3-4": 0,
+      "E4-1": 1,
+      "E4-2": 0,
+      "E4-3": 0,
+      "E4-4": 3,
+      "T1-1": 1,
+      "T1-2": 1,
+      "T1-3": 0,
+      "T1-4": 3,
+      "T2-1": 0,
+      "T2-2": 0,
+      "T2-3": 3,
+      "T2-4": 2
+    },
+    "C": {
+      "E1-1": 1,
+      "E1-2": 3,
+      "E1-3": 3,
+      "E1-4": 2,
+      "E2-1": 0,
+      "E2-2": 2,
+      "E2-3": 2,
+      "E2-4": 1,
+      "E3-1": 0,
+      "E3-2": 1,
+      "E3-3": 1,
+      "E3-4": 0,
+      "E4-1": 1,
+      "E4-2": 0,
+      "E4-3": 0,
+      "E4-4": 3,
+      "T1-1": 1,
+      "T1-2": 1,
+      "T1-3": 0,
+      "T1-4": 3,
+      "T2-1": 0,
+      "T2-2": 0,
+      "T2-3": 3,
+      "T2-4": 2
+    },
+    "F": {
+      "E1-1": 1,
+      "E1-2": 3,
+      "E1-3": 0,
+      "E1-4": 3,
+      "E2-1": 0,
+      "E2-2": 2,
+      "E2-3": 3,
+      "E2-4": 2,
+      "E3-1": 0,
+      "E3-2": 1,
+      "E3-3": 2,
+      "E3-4": 1,
+      "E4-1": 1,
+      "E4-2": 0,
+      "E4-3": 1,
+      "E4-4": 0,
+      "T1-1": 1,
+      "T1-2": 1,
+      "T1-3": 0,
+      "T1-4": 3,
+      "T2-1": 0,
+      "T2-2": 0,
+      "T2-3": 3,
+      "T2-4": 2
+    },
+    "R": {
+      "E1-1": 1,
+      "E1-2": 3,
+      "E1-3": 0,
+      "E1-4": 3,
+      "E2-1": 0,
+      "E2-2": 2,
+      "E2-3": 3,
+      "E2-4": 2,
+      "E3-1": 0,
+      "E3-2": 1,
+      "E3-3": 2,
+      "E3-4": 1,
+      "E4-1": 1,
+      "E4-2": 0,
+      "E4-3": 1,
+      "E4-4": 0,
+      "T1-1": 1,
+      "T1-2": 1,
+      "T1-3": 0,
+      "T1-4": 3,
+      "T2-1": 0,
+      "T2-2": 0,
+      "T2-3": 3,
+      "T2-4": 2
+    }
+  }
+}

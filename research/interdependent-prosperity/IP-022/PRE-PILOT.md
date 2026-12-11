@@ -1,0 +1,27 @@
+# IP-022 — Pre-pilot protocol (draft, not authorized)
+
+Goal: test whether a narrowly scoped voluntary buying group reduces total economic burden relative to ordinary purchasing, without leaving any participant worse off or disrupting public entitlements or existing suppliers. Prefer existing cooperative or two or more adult institutional kitchens already consuming the same dry staple. No minors, no recruitment, no money or actual orders in this phase.
+
+## Stage 0: host decision and boundaries
+- Host chooses one real operational pain point, commodity and normal buying route. Establish governance, local authority, licensing/food handling, tax, legal, privacy and ethics review. Existing IP-017 exit and rights gates apply. No pressure, membership condition or transfer of ration entitlements. No personal or private invoices in public repository.
+- Identify ordinary supplier or buying cooperative; if existing process is already efficient, stop. No need to invent a new platform. Verify host controls accounts and records, can exit and can continue normal process without us.
+- Agree independent reviewer, cost-accounting convention, time valuation, consent, remedy funding and stop criteria before gathering evidence. All thresholds below are proposed, not established local requirements.
+
+## Stage 1: quotation-only observation (after approval)
+Target eight consecutive weeks; at least four eligible ordinary cycles, retaining all failures and abstentions. Obtain ordinary and pooled written quotes at same observation time, same delivery date and validity, same item/grade/packaging/quantity and comparable returns, tax and payment terms. At least two independently willing supplier offers where feasible; record no-offer and supplier-decline cases, no pressure. Baseline each institution's existing delivered bulk quote or normal household purchase, not a published retail average. Request comparable quantities, not orders. No stock reservation, financial pooling or new purchases. Source IDs stored only under authorized host custody; synthetic substitutes for public test data.
+
+Quote record fields: cycle ID, date/time, expiration, independent supplier ID, product/variety/grade, net kg, pack size, delivery point/window, min/max quantity, unit paise, tax, freight, loading, packaging, storage, return/replacement, payment terms, evidence reference, verification status. Unknown is null, never zero. Record any capacity, quality, credit and timing differences. Decline incomparable pairs instead of imputing them. Do not claim historical public price as a firm offer.
+
+## Stage 2: paired manual and app walkthrough (fictional)
+Use identical synthetic records and independent host-approved reviewers. Compare ordinary workflow and proposed workflow by task: gather requirements, request quotes, approve, consolidate, receive, inspect, distribute, pay/reconcile, resolve exceptions. Time active effort and waiting separately by actor; distinguish paid and unpaid minutes, existing versus additional labor. Count trips, actual marginal transport, coordination, storage, handling, packaging, wastage, finance, software, review and remedy costs. No double counting of costs already included in quoted prices. Track access, delay, quality, unpaid invoices and supplier burden separately. Do not infer human usability from HTTP test counts. Obtain appropriate approval before any human timing study.
+
+Independent manual comparator: compute sum of best comparable ordinary delivered costs and full pooled costs at matching quantity. Separate projected quote difference, recorded incurred cost, cash actually paid, external transfer, paid and unpaid time. Record any quality/quantity shortfall as abstention. Reconcile one parent invoice to exact allocated children; never sum parent and child totals. Preserve revisions and disputes, funding caps and separate approval. No forced contributions and no benefit claim from merely redistributing money.
+
+## Proposed go/no-go gate (must be reviewed and frozen before field evaluation)
+- At least four eligible cycles in eight weeks with retained original quote evidence, explicit normal comparator and independently checked costs.
+- Positive full-cost difference in each eligible cycle under base and a pre-agreed adverse-cost sensitivity, and aggregate advantage sufficient to pay incremental work and actual platform overhead. Do not treat modeled value of time as cash received.
+- All participating buyers have a nonnegative projected individual difference under the approved allocation. In subsequent authorized shadow/actual pilot, any unresolved individual loss, quality problem, supplier harm, payment shortfall, or disputed evidence blocks expansion. External remedy must have independent authorization and actual funding; no netting losses away.
+- Existing public benefits unaffected; no unfunded subsidy dependence, exploitative unpaid work, stockpiling, or excessive inventory risk. Supplier willingness and full-cost viability assessed with permission.
+- Independent manual and software computations agree to the paise, host can export, restore, inspect and exit; privacy/security and legal gates cleared separately. If the gate fails, record reasons and stop/redesign rather than reselecting favorable weeks.
+
+This document is a design for permissioned future work, not a claim that these checks have been performed. No real prices, documents, participants, authority or consent were collected.

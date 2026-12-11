@@ -1,0 +1,42 @@
+{
+  "node": "v22.16.0",
+  "passed": 21,
+  "tests": [
+    "default quotes and exact allocation",
+    "zero quantity opts out before plan",
+    "one participant yields no offer",
+    "quantity outside bound rejected",
+    "supplier cannot accept before all buyers",
+    "no reviewer authorization before supplier acceptance",
+    "decline cancels and prevents order simulation",
+    "duplicate choice rejected",
+    "withdrawal before delivery prevents outcome",
+    "no comparison until reviewed",
+    "recorded total, individual loss, unpaid invoice and break-even",
+    "short delivery abstains instead of crediting savings",
+    "dispute suppresses comparison",
+    "correction preserves original history and requires review",
+    "export restores economic result and checks participant proofs",
+    "removed partial participant approval detected",
+    "forged participant signature detected even with refreshed packet digest",
+    "stale export cannot restore current witness",
+    "modified stored record rejected",
+    "signed participant challenge cannot be removed",
+    "export contains no private key"
+  ],
+  "anchor": {
+    "households": 4,
+    "kg": 50,
+    "baselinePaise": 304000,
+    "quotedPaise": 285800,
+    "projectedDifferencePaise": 18200,
+    "recordedPaise": 288800,
+    "recordedDifferencePaise": 15200,
+    "householdLossPaise": -700,
+    "unpaidInvoices": 1,
+    "extraMinutesAt120RupeesPerHour": 76,
+    "screenActions": 9,
+    "ledgerEvents": 4
+  },
+  "realBenefitStatus": "NOT_ESTABLISHED"
+}

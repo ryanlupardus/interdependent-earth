@@ -1,0 +1,6792 @@
+{
+  "mode": "SYNTHETIC_ONLY",
+  "parameters": {
+    "days": 8,
+    "demand_per_day": 4,
+    "normal_cost": 10,
+    "backup_cost": 15,
+    "readiness_fee": 20
+  },
+  "scenarios": {
+    "normal": "00000000",
+    "single_four": "01111000",
+    "split_four": "01100110",
+    "late_four": "00001111",
+    "repeated_six": "11101110"
+  },
+  "policies": {
+    "ordinary": [
+      0,
+      null,
+      0
+    ],
+    "stock_8": [
+      8,
+      null,
+      80
+    ],
+    "backup_2d": [
+      0,
+      2,
+      260
+    ],
+    "stock_4_backup_2d": [
+      4,
+      2,
+      300
+    ],
+    "stock_8_backup_2d": [
+      8,
+      2,
+      340
+    ],
+    "stock_4_backup_1d": [
+      4,
+      1,
+      300
+    ],
+    "stock_8_backup_2d_cash_160": [
+      8,
+      2,
+      160
+    ]
+  },
+  "checks": [
+    "normal demand covered",
+    "ordinary identical four-day total",
+    "stock alone eight of sixteen covered",
+    "two-day backup misses first two days",
+    "eight-stock plus two-day backup bridges single outage",
+    "four-stock plus one-day backup bridges single outage",
+    "shared fallback does not add delivery",
+    "cash cap binds despite physical backup",
+    "stock and backup differ in recovery",
+    "same loss days different timing and ending stock",
+    "all 256 histories per policy obey prefix nonanticipation",
+    "stock-only formula matches all 256 histories",
+    "total served plus unmet equals demand"
+  ],
+  "rows": [
+    {
+      "scenario": "normal",
+      "policy": "ordinary",
+      "shared": false,
+      "unmet": 0,
+      "served": 32,
+      "shortage_days": 0,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 0,
+      "total_cash": 320,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        }
+      ]
+    },
+    {
+      "scenario": "normal",
+      "policy": "ordinary",
+      "shared": true,
+      "unmet": 0,
+      "served": 32,
+      "shortage_days": 0,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 0,
+      "total_cash": 320,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        }
+      ]
+    },
+    {
+      "scenario": "normal",
+      "policy": "stock_8",
+      "shared": false,
+      "unmet": 0,
+      "served": 32,
+      "shortage_days": 0,
+      "ending_stock": 8,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 80,
+      "total_cash": 400,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        }
+      ]
+    },
+    {
+      "scenario": "normal",
+      "policy": "stock_8",
+      "shared": true,
+      "unmet": 0,
+      "served": 32,
+      "shortage_days": 0,
+      "ending_stock": 8,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 80,
+      "total_cash": 400,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        }
+      ]
+    },
+    {
+      "scenario": "normal",
+      "policy": "backup_2d",
+      "shared": false,
+      "unmet": 0,
+      "served": 32,
+      "shortage_days": 0,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 20,
+      "total_cash": 340,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        }
+      ]
+    },
+    {
+      "scenario": "normal",
+      "policy": "backup_2d",
+      "shared": true,
+      "unmet": 0,
+      "served": 32,
+      "shortage_days": 0,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 20,
+      "total_cash": 340,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        }
+      ]
+    },
+    {
+      "scenario": "normal",
+      "policy": "stock_4_backup_2d",
+      "shared": false,
+      "unmet": 0,
+      "served": 32,
+      "shortage_days": 0,
+      "ending_stock": 4,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 60,
+      "total_cash": 380,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        }
+      ]
+    },
+    {
+      "scenario": "normal",
+      "policy": "stock_4_backup_2d",
+      "shared": true,
+      "unmet": 0,
+      "served": 32,
+      "shortage_days": 0,
+      "ending_stock": 4,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 60,
+      "total_cash": 380,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        }
+      ]
+    },
+    {
+      "scenario": "normal",
+      "policy": "stock_8_backup_2d",
+      "shared": false,
+      "unmet": 0,
+      "served": 32,
+      "shortage_days": 0,
+      "ending_stock": 8,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 100,
+      "total_cash": 420,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        }
+      ]
+    },
+    {
+      "scenario": "normal",
+      "policy": "stock_8_backup_2d",
+      "shared": true,
+      "unmet": 0,
+      "served": 32,
+      "shortage_days": 0,
+      "ending_stock": 8,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 100,
+      "total_cash": 420,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        }
+      ]
+    },
+    {
+      "scenario": "normal",
+      "policy": "stock_4_backup_1d",
+      "shared": false,
+      "unmet": 0,
+      "served": 32,
+      "shortage_days": 0,
+      "ending_stock": 4,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 60,
+      "total_cash": 380,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        }
+      ]
+    },
+    {
+      "scenario": "normal",
+      "policy": "stock_4_backup_1d",
+      "shared": true,
+      "unmet": 0,
+      "served": 32,
+      "shortage_days": 0,
+      "ending_stock": 4,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 60,
+      "total_cash": 380,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        }
+      ]
+    },
+    {
+      "scenario": "normal",
+      "policy": "stock_8_backup_2d_cash_160",
+      "shared": false,
+      "unmet": 0,
+      "served": 32,
+      "shortage_days": 0,
+      "ending_stock": 8,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 100,
+      "total_cash": 420,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        }
+      ]
+    },
+    {
+      "scenario": "normal",
+      "policy": "stock_8_backup_2d_cash_160",
+      "shared": true,
+      "unmet": 0,
+      "served": 32,
+      "shortage_days": 0,
+      "ending_stock": 8,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 100,
+      "total_cash": 420,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        }
+      ]
+    },
+    {
+      "scenario": "single_four",
+      "policy": "ordinary",
+      "shared": false,
+      "unmet": 16,
+      "served": 16,
+      "shortage_days": 4,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 0,
+      "total_cash": 160,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 4,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        }
+      ]
+    },
+    {
+      "scenario": "single_four",
+      "policy": "ordinary",
+      "shared": true,
+      "unmet": 16,
+      "served": 16,
+      "shortage_days": 4,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 0,
+      "total_cash": 160,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 4,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        }
+      ]
+    },
+    {
+      "scenario": "single_four",
+      "policy": "stock_8",
+      "shared": false,
+      "unmet": 8,
+      "served": 24,
+      "shortage_days": 2,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 80,
+      "total_cash": 240,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 80
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 4,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        }
+      ]
+    },
+    {
+      "scenario": "single_four",
+      "policy": "stock_8",
+      "shared": true,
+      "unmet": 8,
+      "served": 24,
+      "shortage_days": 2,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 80,
+      "total_cash": 240,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 80
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 4,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        }
+      ]
+    },
+    {
+      "scenario": "single_four",
+      "policy": "backup_2d",
+      "shared": false,
+      "unmet": 8,
+      "served": 24,
+      "shortage_days": 2,
+      "ending_stock": 8,
+      "ordered": 16,
+      "received_backup": 16,
+      "preparedness_cash": 260,
+      "total_cash": 420,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 140
+        },
+        {
+          "day": 4,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 200
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 260
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 260
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 260
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 260
+        }
+      ]
+    },
+    {
+      "scenario": "single_four",
+      "policy": "backup_2d",
+      "shared": true,
+      "unmet": 16,
+      "served": 16,
+      "shortage_days": 4,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 20,
+      "total_cash": 180,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 4,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        }
+      ]
+    },
+    {
+      "scenario": "single_four",
+      "policy": "stock_4_backup_2d",
+      "shared": false,
+      "unmet": 4,
+      "served": 28,
+      "shortage_days": 1,
+      "ending_stock": 8,
+      "ordered": 16,
+      "received_backup": 16,
+      "preparedness_cash": 300,
+      "total_cash": 460,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 120
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 180
+        },
+        {
+          "day": 4,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 240
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 300
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 300
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 300
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 300
+        }
+      ]
+    },
+    {
+      "scenario": "single_four",
+      "policy": "stock_4_backup_2d",
+      "shared": true,
+      "unmet": 12,
+      "served": 20,
+      "shortage_days": 3,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 60,
+      "total_cash": 220,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 4,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        }
+      ]
+    },
+    {
+      "scenario": "single_four",
+      "policy": "stock_8_backup_2d",
+      "shared": false,
+      "unmet": 0,
+      "served": 32,
+      "shortage_days": 0,
+      "ending_stock": 8,
+      "ordered": 16,
+      "received_backup": 16,
+      "preparedness_cash": 340,
+      "total_cash": 500,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 160
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 220
+        },
+        {
+          "day": 4,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 280
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 340
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 340
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 340
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 340
+        }
+      ]
+    },
+    {
+      "scenario": "single_four",
+      "policy": "stock_8_backup_2d",
+      "shared": true,
+      "unmet": 8,
+      "served": 24,
+      "shortage_days": 2,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 100,
+      "total_cash": 260,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 100
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 4,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        }
+      ]
+    },
+    {
+      "scenario": "single_four",
+      "policy": "stock_4_backup_1d",
+      "shared": false,
+      "unmet": 0,
+      "served": 32,
+      "shortage_days": 0,
+      "ending_stock": 4,
+      "ordered": 16,
+      "received_backup": 16,
+      "preparedness_cash": 300,
+      "total_cash": 460,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 120
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 180
+        },
+        {
+          "day": 4,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 240
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 300
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 300
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 300
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 300
+        }
+      ]
+    },
+    {
+      "scenario": "single_four",
+      "policy": "stock_4_backup_1d",
+      "shared": true,
+      "unmet": 12,
+      "served": 20,
+      "shortage_days": 3,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 60,
+      "total_cash": 220,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 4,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        }
+      ]
+    },
+    {
+      "scenario": "single_four",
+      "policy": "stock_8_backup_2d_cash_160",
+      "shared": false,
+      "unmet": 4,
+      "served": 28,
+      "shortage_days": 1,
+      "ending_stock": 0,
+      "ordered": 4,
+      "received_backup": 4,
+      "preparedness_cash": 160,
+      "total_cash": 320,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 160
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 160
+        },
+        {
+          "day": 4,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 160
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 160
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 160
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 160
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 160
+        }
+      ]
+    },
+    {
+      "scenario": "single_four",
+      "policy": "stock_8_backup_2d_cash_160",
+      "shared": true,
+      "unmet": 8,
+      "served": 24,
+      "shortage_days": 2,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 100,
+      "total_cash": 260,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 100
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 4,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 6,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 7,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        }
+      ]
+    },
+    {
+      "scenario": "split_four",
+      "policy": "ordinary",
+      "shared": false,
+      "unmet": 16,
+      "served": 16,
+      "shortage_days": 4,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 0,
+      "total_cash": 160,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        }
+      ]
+    },
+    {
+      "scenario": "split_four",
+      "policy": "ordinary",
+      "shared": true,
+      "unmet": 16,
+      "served": 16,
+      "shortage_days": 4,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 0,
+      "total_cash": 160,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        }
+      ]
+    },
+    {
+      "scenario": "split_four",
+      "policy": "stock_8",
+      "shared": false,
+      "unmet": 8,
+      "served": 24,
+      "shortage_days": 2,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 80,
+      "total_cash": 240,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 80
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        }
+      ]
+    },
+    {
+      "scenario": "split_four",
+      "policy": "stock_8",
+      "shared": true,
+      "unmet": 8,
+      "served": 24,
+      "shortage_days": 2,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 80,
+      "total_cash": 240,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 80
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        }
+      ]
+    },
+    {
+      "scenario": "split_four",
+      "policy": "backup_2d",
+      "shared": false,
+      "unmet": 8,
+      "served": 24,
+      "shortage_days": 2,
+      "ending_stock": 4,
+      "ordered": 12,
+      "received_backup": 12,
+      "preparedness_cash": 200,
+      "total_cash": 360,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 140
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 140
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 140
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 200
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 200
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 200
+        }
+      ]
+    },
+    {
+      "scenario": "split_four",
+      "policy": "backup_2d",
+      "shared": true,
+      "unmet": 16,
+      "served": 16,
+      "shortage_days": 4,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 20,
+      "total_cash": 180,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        }
+      ]
+    },
+    {
+      "scenario": "split_four",
+      "policy": "stock_4_backup_2d",
+      "shared": false,
+      "unmet": 4,
+      "served": 28,
+      "shortage_days": 1,
+      "ending_stock": 4,
+      "ordered": 12,
+      "received_backup": 12,
+      "preparedness_cash": 240,
+      "total_cash": 400,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 120
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 180
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 180
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 180
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 240
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 240
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 240
+        }
+      ]
+    },
+    {
+      "scenario": "split_four",
+      "policy": "stock_4_backup_2d",
+      "shared": true,
+      "unmet": 12,
+      "served": 20,
+      "shortage_days": 3,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 60,
+      "total_cash": 220,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        }
+      ]
+    },
+    {
+      "scenario": "split_four",
+      "policy": "stock_8_backup_2d",
+      "shared": false,
+      "unmet": 0,
+      "served": 32,
+      "shortage_days": 0,
+      "ending_stock": 4,
+      "ordered": 12,
+      "received_backup": 12,
+      "preparedness_cash": 280,
+      "total_cash": 440,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 160
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 220
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 220
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 220
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 280
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 280
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 280
+        }
+      ]
+    },
+    {
+      "scenario": "split_four",
+      "policy": "stock_8_backup_2d",
+      "shared": true,
+      "unmet": 8,
+      "served": 24,
+      "shortage_days": 2,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 100,
+      "total_cash": 260,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 100
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        }
+      ]
+    },
+    {
+      "scenario": "split_four",
+      "policy": "stock_4_backup_1d",
+      "shared": false,
+      "unmet": 0,
+      "served": 32,
+      "shortage_days": 0,
+      "ending_stock": 4,
+      "ordered": 16,
+      "received_backup": 16,
+      "preparedness_cash": 300,
+      "total_cash": 460,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 120
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 180
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 180
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 180
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 240
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 300
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 300
+        }
+      ]
+    },
+    {
+      "scenario": "split_four",
+      "policy": "stock_4_backup_1d",
+      "shared": true,
+      "unmet": 12,
+      "served": 20,
+      "shortage_days": 3,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 60,
+      "total_cash": 220,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        }
+      ]
+    },
+    {
+      "scenario": "split_four",
+      "policy": "stock_8_backup_2d_cash_160",
+      "shared": false,
+      "unmet": 4,
+      "served": 28,
+      "shortage_days": 1,
+      "ending_stock": 0,
+      "ordered": 4,
+      "received_backup": 4,
+      "preparedness_cash": 160,
+      "total_cash": 320,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 160
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 160
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 160
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 160
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 160
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 160
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 160
+        }
+      ]
+    },
+    {
+      "scenario": "split_four",
+      "policy": "stock_8_backup_2d_cash_160",
+      "shared": true,
+      "unmet": 8,
+      "served": 24,
+      "shortage_days": 2,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 100,
+      "total_cash": 260,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 100
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 5,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        }
+      ]
+    },
+    {
+      "scenario": "late_four",
+      "policy": "ordinary",
+      "shared": false,
+      "unmet": 16,
+      "served": 16,
+      "shortage_days": 4,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 0,
+      "total_cash": 160,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 8,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        }
+      ]
+    },
+    {
+      "scenario": "late_four",
+      "policy": "ordinary",
+      "shared": true,
+      "unmet": 16,
+      "served": 16,
+      "shortage_days": 4,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 0,
+      "total_cash": 160,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 8,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        }
+      ]
+    },
+    {
+      "scenario": "late_four",
+      "policy": "stock_8",
+      "shared": false,
+      "unmet": 8,
+      "served": 24,
+      "shortage_days": 2,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 80,
+      "total_cash": 240,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 80
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 8,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        }
+      ]
+    },
+    {
+      "scenario": "late_four",
+      "policy": "stock_8",
+      "shared": true,
+      "unmet": 8,
+      "served": 24,
+      "shortage_days": 2,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 80,
+      "total_cash": 240,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 80
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 80
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 8,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        }
+      ]
+    },
+    {
+      "scenario": "late_four",
+      "policy": "backup_2d",
+      "shared": false,
+      "unmet": 8,
+      "served": 24,
+      "shortage_days": 2,
+      "ending_stock": 0,
+      "ordered": 8,
+      "received_backup": 8,
+      "preparedness_cash": 140,
+      "total_cash": 300,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 140
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 140
+        },
+        {
+          "day": 8,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 140
+        }
+      ]
+    },
+    {
+      "scenario": "late_four",
+      "policy": "backup_2d",
+      "shared": true,
+      "unmet": 16,
+      "served": 16,
+      "shortage_days": 4,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 20,
+      "total_cash": 180,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 8,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 20
+        }
+      ]
+    },
+    {
+      "scenario": "late_four",
+      "policy": "stock_4_backup_2d",
+      "shared": false,
+      "unmet": 4,
+      "served": 28,
+      "shortage_days": 1,
+      "ending_stock": 0,
+      "ordered": 8,
+      "received_backup": 8,
+      "preparedness_cash": 180,
+      "total_cash": 340,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 120
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 180
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 180
+        },
+        {
+          "day": 8,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 180
+        }
+      ]
+    },
+    {
+      "scenario": "late_four",
+      "policy": "stock_4_backup_2d",
+      "shared": true,
+      "unmet": 12,
+      "served": 20,
+      "shortage_days": 3,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 60,
+      "total_cash": 220,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 8,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        }
+      ]
+    },
+    {
+      "scenario": "late_four",
+      "policy": "stock_8_backup_2d",
+      "shared": false,
+      "unmet": 0,
+      "served": 32,
+      "shortage_days": 0,
+      "ending_stock": 0,
+      "ordered": 8,
+      "received_backup": 8,
+      "preparedness_cash": 220,
+      "total_cash": 380,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 160
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 220
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 220
+        },
+        {
+          "day": 8,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 220
+        }
+      ]
+    },
+    {
+      "scenario": "late_four",
+      "policy": "stock_8_backup_2d",
+      "shared": true,
+      "unmet": 8,
+      "served": 24,
+      "shortage_days": 2,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 100,
+      "total_cash": 260,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 100
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 8,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 100
+        }
+      ]
+    },
+    {
+      "scenario": "late_four",
+      "policy": "stock_4_backup_1d",
+      "shared": false,
+      "unmet": 0,
+      "served": 32,
+      "shortage_days": 0,
+      "ending_stock": 0,
+      "ordered": 12,
+      "received_backup": 12,
+      "preparedness_cash": 240,
+      "total_cash": 400,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 120
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 180
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 240
+        },
+        {
+          "day": 8,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 240
+        }
+      ]
+    },
+    {
+      "scenario": "late_four",
+      "policy": "stock_4_backup_1d",
+      "shared": true,
+      "unmet": 12,
+      "served": 20,
+      "shortage_days": 3,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 60,
+      "total_cash": 220,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 60
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 8,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        }
+      ]
+    },
+    {
+      "scenario": "late_four",
+      "policy": "stock_8_backup_2d_cash_160",
+      "shared": false,
+      "unmet": 4,
+      "served": 28,
+      "shortage_days": 1,
+      "ending_stock": 0,
+      "ordered": 4,
+      "received_backup": 4,
+      "preparedness_cash": 160,
+      "total_cash": 320,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 160
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 160
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 160
+        },
+        {
+          "day": 8,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 160
+        }
+      ]
+    },
+    {
+      "scenario": "late_four",
+      "policy": "stock_8_backup_2d_cash_160",
+      "shared": true,
+      "unmet": 8,
+      "served": 24,
+      "shortage_days": 2,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 100,
+      "total_cash": 260,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 2,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 3,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 8,
+          "committed": 100
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 100
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 8,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 100
+        }
+      ]
+    },
+    {
+      "scenario": "repeated_six",
+      "policy": "ordinary",
+      "shared": false,
+      "unmet": 24,
+      "served": 8,
+      "shortage_days": 6,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 0,
+      "total_cash": 80,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        }
+      ]
+    },
+    {
+      "scenario": "repeated_six",
+      "policy": "ordinary",
+      "shared": true,
+      "unmet": 24,
+      "served": 8,
+      "shortage_days": 6,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 0,
+      "total_cash": 80,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 0
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 0
+        }
+      ]
+    },
+    {
+      "scenario": "repeated_six",
+      "policy": "stock_8",
+      "shared": false,
+      "unmet": 16,
+      "served": 16,
+      "shortage_days": 4,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 80,
+      "total_cash": 160,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 80
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        }
+      ]
+    },
+    {
+      "scenario": "repeated_six",
+      "policy": "stock_8",
+      "shared": true,
+      "unmet": 16,
+      "served": 16,
+      "shortage_days": 4,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 80,
+      "total_cash": 160,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 80
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 80
+        }
+      ]
+    },
+    {
+      "scenario": "repeated_six",
+      "policy": "backup_2d",
+      "shared": false,
+      "unmet": 8,
+      "served": 24,
+      "shortage_days": 2,
+      "ending_stock": 0,
+      "ordered": 16,
+      "received_backup": 16,
+      "preparedness_cash": 260,
+      "total_cash": 340,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 80
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 140
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 200
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 200
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 260
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 260
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 260
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 260
+        }
+      ]
+    },
+    {
+      "scenario": "repeated_six",
+      "policy": "backup_2d",
+      "shared": true,
+      "unmet": 24,
+      "served": 8,
+      "shortage_days": 6,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 20,
+      "total_cash": 100,
+      "restored_buffer": true,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 20
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 20
+        }
+      ]
+    },
+    {
+      "scenario": "repeated_six",
+      "policy": "stock_4_backup_2d",
+      "shared": false,
+      "unmet": 4,
+      "served": 28,
+      "shortage_days": 1,
+      "ending_stock": 0,
+      "ordered": 16,
+      "received_backup": 16,
+      "preparedness_cash": 300,
+      "total_cash": 380,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 120
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 180
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 240
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 240
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 300
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 300
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 300
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 300
+        }
+      ]
+    },
+    {
+      "scenario": "repeated_six",
+      "policy": "stock_4_backup_2d",
+      "shared": true,
+      "unmet": 20,
+      "served": 12,
+      "shortage_days": 5,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 60,
+      "total_cash": 140,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        }
+      ]
+    },
+    {
+      "scenario": "repeated_six",
+      "policy": "stock_8_backup_2d",
+      "shared": false,
+      "unmet": 0,
+      "served": 32,
+      "shortage_days": 0,
+      "ending_stock": 0,
+      "ordered": 16,
+      "received_backup": 16,
+      "preparedness_cash": 340,
+      "total_cash": 420,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 160
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 220
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 280
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 280
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 340
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 340
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 340
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 340
+        }
+      ]
+    },
+    {
+      "scenario": "repeated_six",
+      "policy": "stock_8_backup_2d",
+      "shared": true,
+      "unmet": 16,
+      "served": 16,
+      "shortage_days": 4,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 100,
+      "total_cash": 180,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 100
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        }
+      ]
+    },
+    {
+      "scenario": "repeated_six",
+      "policy": "stock_4_backup_1d",
+      "shared": false,
+      "unmet": 4,
+      "served": 28,
+      "shortage_days": 1,
+      "ending_stock": 0,
+      "ordered": 16,
+      "received_backup": 16,
+      "preparedness_cash": 300,
+      "total_cash": 380,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 120
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 180
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 240
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 240
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 300
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 300
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 300
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 300
+        }
+      ]
+    },
+    {
+      "scenario": "repeated_six",
+      "policy": "stock_4_backup_1d",
+      "shared": true,
+      "unmet": 20,
+      "served": 12,
+      "shortage_days": 5,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 60,
+      "total_cash": 140,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 60
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 60
+        }
+      ]
+    },
+    {
+      "scenario": "repeated_six",
+      "policy": "stock_8_backup_2d_cash_160",
+      "shared": false,
+      "unmet": 12,
+      "served": 20,
+      "shortage_days": 3,
+      "ending_stock": 0,
+      "ordered": 4,
+      "received_backup": 4,
+      "preparedness_cash": 160,
+      "total_cash": 240,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 4,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 160
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 160
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 4,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 160
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 160
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 160
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 160
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 160
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 160
+        }
+      ]
+    },
+    {
+      "scenario": "repeated_six",
+      "policy": "stock_8_backup_2d_cash_160",
+      "shared": true,
+      "unmet": 16,
+      "served": 16,
+      "shortage_days": 4,
+      "ending_stock": 0,
+      "ordered": 0,
+      "received_backup": 0,
+      "preparedness_cash": 100,
+      "total_cash": 180,
+      "restored_buffer": false,
+      "days": [
+        {
+          "day": 1,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 4,
+          "committed": 100
+        },
+        {
+          "day": 2,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 3,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 4,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 5,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 6,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 7,
+          "ordinary": 0,
+          "backup": 0,
+          "order": 0,
+          "served": 0,
+          "unmet": 4,
+          "inventory": 0,
+          "committed": 100
+        },
+        {
+          "day": 8,
+          "ordinary": 4,
+          "backup": 0,
+          "order": 0,
+          "served": 4,
+          "unmet": 0,
+          "inventory": 0,
+          "committed": 100
+        }
+      ]
+    }
+  ],
+  "realBenefitStatus": "NOT_ESTABLISHED"
+}

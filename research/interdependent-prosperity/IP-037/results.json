@@ -1,0 +1,78 @@
+{
+  "mode": "SYNTHETIC_ACTUAL_MODULES",
+  "passed": 27,
+  "checks": [
+    "intent persists before upstream start and survives reopen",
+    "actual no-offer retains five requested kg despite empty transaction history",
+    "interrupted result recording retains pending intent without automatic retry",
+    "all opt-outs retained as no participation not unmet demand",
+    "positive base quote with failed stress retained separately",
+    "qualified fifty kg is an offer not delivery or real need",
+    "invalid quantities and wrong key fail before write",
+    "stale intake checkpoint and duplicate intent rejected",
+    "signed mismatched proposed input rejected",
+    "signed empty packet cannot substitute for qualifying proposal",
+    "empty transaction packet cannot prove execution of an abstaining request (known boundary)",
+    "direct SQL alteration of signed quantities rejected",
+    "role overlap rejected",
+    "fresh proposed state suppresses accounting",
+    "participant choice change without new decision row detected",
+    "actual reviewed accounting requires live snapshot and matches INR72",
+    "missing or unavailable live source withholds current report",
+    "previous signed response fails fresh nonce",
+    "wrong freshness key rejected",
+    "altered snapshot rejected even with valid prior response",
+    "late live response withheld",
+    "fresh authority detects newer accounting revision with identical upstream",
+    "unimported dispute immediately withholds old INR72 comparison",
+    "imported dispute with fresh check still hides comparison",
+    "old archived database and old pin fail against actual live dispute",
+    "corrected accepted outcome requires new accounting",
+    "new reviewed receipt restores point-in-time comparison INR182"
+  ],
+  "cases": {
+    "noOffer": {
+      "status": "NO_GROUP_OFFER",
+      "reason": "fewer_than_two_eligible_buyers",
+      "requestedKg": 5,
+      "offeredKg": 0,
+      "qualifiedKg": 0,
+      "unqualifiedRequestedKg": 5,
+      "realUnmetNeedStatus": "NOT_ESTABLISHED"
+    },
+    "optOut": {
+      "status": "NO_PARTICIPATION",
+      "reason": "fewer_than_two_eligible_buyers",
+      "requestedKg": 0,
+      "offeredKg": 0,
+      "qualifiedKg": 0,
+      "unqualifiedRequestedKg": 0,
+      "realUnmetNeedStatus": "NOT_ESTABLISHED"
+    },
+    "blocked": {
+      "status": "QUALIFICATION_BLOCKED",
+      "reason": "COMPARABLE_FAIL",
+      "requestedKg": 20,
+      "offeredKg": 20,
+      "qualifiedKg": 0,
+      "unqualifiedRequestedKg": 20,
+      "realUnmetNeedStatus": "NOT_ESTABLISHED"
+    },
+    "qualified": {
+      "status": "QUALIFIED_OFFER",
+      "reason": null,
+      "requestedKg": 50,
+      "offeredKg": 50,
+      "qualifiedKg": 50,
+      "unqualifiedRequestedKg": 0,
+      "realUnmetNeedStatus": "NOT_ESTABLISHED"
+    },
+    "signedUnexecutedAbstentionAccepted": true,
+    "originalDifferencePaise": 7200,
+    "revisedSameUpstreamDifferencePaise": 7000,
+    "dishonestFreshSignerAccepted": true,
+    "correctedDifferencePaise": 18200
+  },
+  "realBenefitStatus": "NOT_ESTABLISHED",
+  "actionAuthority": "NONE"
+}

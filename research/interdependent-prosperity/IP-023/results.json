@@ -1,0 +1,307 @@
+{
+  "node": "v22.16.0",
+  "checks": [
+    "four comparable cycles and four no-offer weeks retained",
+    "cash and valued time reported separately",
+    "whole input pinned against post-freeze alteration",
+    "policy alteration rejected even with fresh input pin",
+    "omitted or reordered week rejected",
+    "week outside calendar",
+    "historical or nonfirm price not admissible",
+    "unverified evidence rejected",
+    "expired offer rejected",
+    "future offer rejected",
+    "grade mismatch",
+    "delivery mismatch",
+    "payment mismatch",
+    "quantity mismatch",
+    "capacity not sufficient",
+    "wrong buyer scope",
+    "missing labor not zero",
+    "missing platform costs not zero",
+    "negative cost rejected",
+    "supplier offers not independent labels",
+    "one supplier offer insufficient",
+    "subsidized entitlement displacement",
+    "supplier viability unknown",
+    "disputed evidence",
+    "nonvoluntary purchase",
+    "cross-cycle reused evidence blocked",
+    "three eligible cycles insufficient",
+    "one loss hidden in group gain blocks",
+    "base pass but stress fails blocks",
+    "cheaper existing supplier defeats pooled offer",
+    "no-offer with hidden quotes blocked",
+    "real mode rejected",
+    "one thousand rounding conservation checks"
+  ],
+  "passed": 33,
+  "independentCases": 32,
+  "baseline": {
+    "status": "SYNTHETIC_SCREEN_PASS",
+    "policyDigest": "471351256e5d7ea0f7bfa45fdfa8ad97dbe4fe8b0ce2ecf497e02f403ab95ac8",
+    "inputDigest": "cf030af454a4dcc0bfc269cea1f0ebab1ce71ee1b8254303b118558e9139e9cc",
+    "eligible": 4,
+    "pass": 4,
+    "rows": [
+      {
+        "week": 1,
+        "status": "COMPARABLE_PASS",
+        "kg": 200,
+        "selected": "Q1G1",
+        "offers": [
+          {
+            "id": "Q1G1",
+            "amount": 720000
+          },
+          {
+            "id": "Q1G2",
+            "amount": 740000
+          }
+        ],
+        "sharedPaise": 50000,
+        "lines": [
+          {
+            "id": "A",
+            "kg": 100,
+            "ordinaryParts": {
+              "cash": 400000,
+              "paid": 3000,
+              "unpaid": 0
+            },
+            "pooledParts": {
+              "cash": 379000,
+              "paid": 6000,
+              "unpaid": 1000
+            },
+            "ordinary": 403000,
+            "pooled": 386000,
+            "cashDifference": 21000,
+            "baseDifference": 17000,
+            "stressDifference": 10500
+          },
+          {
+            "id": "B",
+            "kg": 100,
+            "ordinaryParts": {
+              "cash": 400000,
+              "paid": 3000,
+              "unpaid": 0
+            },
+            "pooledParts": {
+              "cash": 379000,
+              "paid": 6000,
+              "unpaid": 1000
+            },
+            "ordinary": 403000,
+            "pooled": 386000,
+            "cashDifference": 21000,
+            "baseDifference": 17000,
+            "stressDifference": 10500
+          }
+        ],
+        "baseDifference": 34000,
+        "stressDifference": 21000
+      },
+      {
+        "week": 2,
+        "status": "COMPARABLE_PASS",
+        "kg": 200,
+        "selected": "Q2G1",
+        "offers": [
+          {
+            "id": "Q2G1",
+            "amount": 720000
+          },
+          {
+            "id": "Q2G2",
+            "amount": 740000
+          }
+        ],
+        "sharedPaise": 50000,
+        "lines": [
+          {
+            "id": "A",
+            "kg": 100,
+            "ordinaryParts": {
+              "cash": 400000,
+              "paid": 3000,
+              "unpaid": 0
+            },
+            "pooledParts": {
+              "cash": 379000,
+              "paid": 6000,
+              "unpaid": 1000
+            },
+            "ordinary": 403000,
+            "pooled": 386000,
+            "cashDifference": 21000,
+            "baseDifference": 17000,
+            "stressDifference": 10500
+          },
+          {
+            "id": "B",
+            "kg": 100,
+            "ordinaryParts": {
+              "cash": 400000,
+              "paid": 3000,
+              "unpaid": 0
+            },
+            "pooledParts": {
+              "cash": 379000,
+              "paid": 6000,
+              "unpaid": 1000
+            },
+            "ordinary": 403000,
+            "pooled": 386000,
+            "cashDifference": 21000,
+            "baseDifference": 17000,
+            "stressDifference": 10500
+          }
+        ],
+        "baseDifference": 34000,
+        "stressDifference": 21000
+      },
+      {
+        "week": 3,
+        "status": "COMPARABLE_PASS",
+        "kg": 200,
+        "selected": "Q3G1",
+        "offers": [
+          {
+            "id": "Q3G1",
+            "amount": 720000
+          },
+          {
+            "id": "Q3G2",
+            "amount": 740000
+          }
+        ],
+        "sharedPaise": 50000,
+        "lines": [
+          {
+            "id": "A",
+            "kg": 100,
+            "ordinaryParts": {
+              "cash": 400000,
+              "paid": 3000,
+              "unpaid": 0
+            },
+            "pooledParts": {
+              "cash": 379000,
+              "paid": 6000,
+              "unpaid": 1000
+            },
+            "ordinary": 403000,
+            "pooled": 386000,
+            "cashDifference": 21000,
+            "baseDifference": 17000,
+            "stressDifference": 10500
+          },
+          {
+            "id": "B",
+            "kg": 100,
+            "ordinaryParts": {
+              "cash": 400000,
+              "paid": 3000,
+              "unpaid": 0
+            },
+            "pooledParts": {
+              "cash": 379000,
+              "paid": 6000,
+              "unpaid": 1000
+            },
+            "ordinary": 403000,
+            "pooled": 386000,
+            "cashDifference": 21000,
+            "baseDifference": 17000,
+            "stressDifference": 10500
+          }
+        ],
+        "baseDifference": 34000,
+        "stressDifference": 21000
+      },
+      {
+        "week": 4,
+        "status": "COMPARABLE_PASS",
+        "kg": 200,
+        "selected": "Q4G1",
+        "offers": [
+          {
+            "id": "Q4G1",
+            "amount": 720000
+          },
+          {
+            "id": "Q4G2",
+            "amount": 740000
+          }
+        ],
+        "sharedPaise": 50000,
+        "lines": [
+          {
+            "id": "A",
+            "kg": 100,
+            "ordinaryParts": {
+              "cash": 400000,
+              "paid": 3000,
+              "unpaid": 0
+            },
+            "pooledParts": {
+              "cash": 379000,
+              "paid": 6000,
+              "unpaid": 1000
+            },
+            "ordinary": 403000,
+            "pooled": 386000,
+            "cashDifference": 21000,
+            "baseDifference": 17000,
+            "stressDifference": 10500
+          },
+          {
+            "id": "B",
+            "kg": 100,
+            "ordinaryParts": {
+              "cash": 400000,
+              "paid": 3000,
+              "unpaid": 0
+            },
+            "pooledParts": {
+              "cash": 379000,
+              "paid": 6000,
+              "unpaid": 1000
+            },
+            "ordinary": 403000,
+            "pooled": 386000,
+            "cashDifference": 21000,
+            "baseDifference": 17000,
+            "stressDifference": 10500
+          }
+        ],
+        "baseDifference": 34000,
+        "stressDifference": 21000
+      },
+      {
+        "week": 5,
+        "status": "NO_OFFER",
+        "reason": "Fictional supplier unavailable"
+      },
+      {
+        "week": 6,
+        "status": "NO_OFFER",
+        "reason": "Fictional supplier unavailable"
+      },
+      {
+        "week": 7,
+        "status": "NO_OFFER",
+        "reason": "Fictional supplier unavailable"
+      },
+      {
+        "week": 8,
+        "status": "NO_OFFER",
+        "reason": "Fictional supplier unavailable"
+      }
+    ],
+    "realBenefitStatus": "NOT_ESTABLISHED"
+  },
+  "realBenefitStatus": "NOT_ESTABLISHED"
+}

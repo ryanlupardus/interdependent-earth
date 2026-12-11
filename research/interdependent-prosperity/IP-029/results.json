@@ -1,0 +1,203 @@
+{
+  "mode": "SYNTHETIC_EXACT_ONLY",
+  "checks": [
+    "blind optimum",
+    "frozen signal policy",
+    "accurate signal gross cost",
+    "accurate signal net gain",
+    "uninformative frozen signal loss",
+    "break even accuracy",
+    "inverted signal cannot force production",
+    "adapted policy no worse excluding information fee",
+    "closed form frozen expected cost across 101 points",
+    "equal means",
+    "independent cost optimum",
+    "common shock cost optimum",
+    "zero-demand probabilities",
+    "surplus tail at full production",
+    "shared shock cap binds",
+    "common shock expected costs",
+    "full service material accounting",
+    "risk cap both regimes",
+    "fallback comparator"
+  ],
+  "unit_costs": {
+    "early": 7,
+    "fallback": 12,
+    "salvage": 1,
+    "information_fee": 30
+  },
+  "blind_quantity": 40,
+  "blind_cost": 640,
+  "frozen_policy": {
+    "low": 40,
+    "high": 100
+  },
+  "break_even_accuracy": 0.6363636363636364,
+  "signal_rows": [
+    {
+      "accuracy": 0.4,
+      "frozen_cost": 718.0,
+      "frozen_gain": -78.0,
+      "best_signal_cost": 652.0,
+      "optional_information_cost": 640.0,
+      "best_quantities": {
+        "low": 100,
+        "high": 40
+      }
+    },
+    {
+      "accuracy": 0.5,
+      "frozen_cost": 685.0,
+      "frozen_gain": -45.0,
+      "best_signal_cost": 670.0,
+      "optional_information_cost": 640.0,
+      "best_quantities": {
+        "low": 40,
+        "high": 40
+      }
+    },
+    {
+      "accuracy": 0.6,
+      "frozen_cost": 652.0,
+      "frozen_gain": -12.0,
+      "best_signal_cost": 652.0,
+      "optional_information_cost": 640.0,
+      "best_quantities": {
+        "low": 40,
+        "high": 100
+      }
+    },
+    {
+      "accuracy": 0.7,
+      "frozen_cost": 619.0,
+      "frozen_gain": 21.0,
+      "best_signal_cost": 619.0,
+      "optional_information_cost": 619.0,
+      "best_quantities": {
+        "low": 40,
+        "high": 100
+      }
+    },
+    {
+      "accuracy": 0.8,
+      "frozen_cost": 586.0,
+      "frozen_gain": 54.0,
+      "best_signal_cost": 586.0,
+      "optional_information_cost": 586.0,
+      "best_quantities": {
+        "low": 40,
+        "high": 100
+      }
+    },
+    {
+      "accuracy": 0.9,
+      "frozen_cost": 553.0,
+      "frozen_gain": 87.0,
+      "best_signal_cost": 553.0,
+      "optional_information_cost": 553.0,
+      "best_quantities": {
+        "low": 40,
+        "high": 100
+      }
+    },
+    {
+      "accuracy": 1.0,
+      "frozen_cost": 520.0,
+      "frozen_gain": 120.0,
+      "best_signal_cost": 520.0,
+      "optional_information_cost": 520.0,
+      "best_quantities": {
+        "low": 40,
+        "high": 100
+      }
+    }
+  ],
+  "cancellation": {
+    "independent": {
+      "produce_announced": {
+        "quantity": 100,
+        "expected_cost": 675.0,
+        "expected_demand": 75.0,
+        "expected_surplus": 25.0,
+        "expected_fallback": 0.0,
+        "chance_zero_demand": 0.00390625,
+        "chance_surplus_at_least_75": 0.05078125,
+        "worst_stranded_net_cost": 600
+      },
+      "min_expected_cost": {
+        "quantity": 75,
+        "expected_cost": 612.01171875,
+        "expected_demand": 75.0,
+        "expected_surplus": 7.91015625,
+        "expected_fallback": 7.91015625,
+        "chance_zero_demand": 0.00390625,
+        "chance_surplus_at_least_75": 0.00390625,
+        "worst_stranded_net_cost": 450
+      },
+      "cap_stranded_300": {
+        "quantity": 50,
+        "expected_cost": 665.0390625,
+        "expected_demand": 75.0,
+        "expected_surplus": 1.3671875,
+        "expected_fallback": 26.3671875,
+        "chance_zero_demand": 0.00390625,
+        "chance_surplus_at_least_75": 0.0,
+        "worst_stranded_net_cost": 300
+      },
+      "all_fallback": {
+        "quantity": 0,
+        "expected_cost": 900.0,
+        "expected_demand": 75.0,
+        "expected_surplus": 0.0,
+        "expected_fallback": 75.0,
+        "chance_zero_demand": 0.00390625,
+        "chance_surplus_at_least_75": 0.0,
+        "worst_stranded_net_cost": 0
+      }
+    },
+    "common_shock": {
+      "produce_announced": {
+        "quantity": 100,
+        "expected_cost": 675.0,
+        "expected_demand": 75.0,
+        "expected_surplus": 25.0,
+        "expected_fallback": 0.0,
+        "chance_zero_demand": 0.25,
+        "chance_surplus_at_least_75": 0.25,
+        "worst_stranded_net_cost": 600
+      },
+      "min_expected_cost": {
+        "quantity": 100,
+        "expected_cost": 675.0,
+        "expected_demand": 75.0,
+        "expected_surplus": 25.0,
+        "expected_fallback": 0.0,
+        "chance_zero_demand": 0.25,
+        "chance_surplus_at_least_75": 0.25,
+        "worst_stranded_net_cost": 600
+      },
+      "cap_stranded_300": {
+        "quantity": 50,
+        "expected_cost": 787.5,
+        "expected_demand": 75.0,
+        "expected_surplus": 12.5,
+        "expected_fallback": 37.5,
+        "chance_zero_demand": 0.25,
+        "chance_surplus_at_least_75": 0.0,
+        "worst_stranded_net_cost": 300
+      },
+      "all_fallback": {
+        "quantity": 0,
+        "expected_cost": 900.0,
+        "expected_demand": 75.0,
+        "expected_surplus": 0.0,
+        "expected_fallback": 75.0,
+        "chance_zero_demand": 0.25,
+        "chance_surplus_at_least_75": 0.0,
+        "worst_stranded_net_cost": 0
+      }
+    }
+  },
+  "realBenefitStatus": "NOT_ESTABLISHED"
+}

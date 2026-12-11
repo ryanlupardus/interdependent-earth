@@ -1,0 +1,43 @@
+{
+  "status": "EXACT_COMMITTED_JS_REPLAY_MATCHED_MOCK_HOST",
+  "ref": "c74f166526fa57c019a6f4678f4ab5ef4d80588a",
+  "blobs": {
+    "engine.cjs": "c1c52887a0170ff02916caae2be42c5a06d2633d",
+    "host.cjs": "d295af340a7df87192579fed6f2cbc08e8cb4499",
+    "test.cjs": "c12dc654f370d452b1c2c1d3c7aea0c0b29c8af1",
+    "cli.cjs": "09702e2a52d1446138a86f9bf9f54f099a8cfb63",
+    "demo-service.json": "73399775bb7030a762a20a01c4a56cec6857735f",
+    "results.json": "423eab86f2478fad3f1e5fa16eb2ce8e26180be5"
+  },
+  "archiveBlobs": {
+    "../IP-006/results.json": "6d5163607152db3050f984ba55c8a367e81a3226",
+    "../IP-007/summary.json": "d5f509588960c5aa12c6124a2b857449b6bac6c0",
+    "../IP-008/results.json": "479213a055eec82368cc8401c44c9cf1bb3ca459",
+    "../IP-010/summary.json": "6f0e1053f4d798e0f572531f2e2f3cd1c3861948",
+    "../IP-011/results.json": "97e7762f693190364d836a585701c4aed1e457cc"
+  },
+  "coreTests": 43,
+  "additionalChecks": [
+    {
+      "name": "test source replays retained results",
+      "pass": true
+    },
+    {
+      "name": "retained demo equals built-in fixture",
+      "pass": true
+    },
+    {
+      "name": "CLI archive replay",
+      "pass": true
+    },
+    {
+      "name": "CLI demo replay",
+      "pass": true
+    },
+    {
+      "name": "CLI invalid command",
+      "pass": true
+    }
+  ],
+  "limitations": "Connector returned blob IDs checked against pins and exact content replayed. Native Node filesystem/crypto host not executed. No independent cryptographic byte verification, production qualification or empirical evidence."
+}

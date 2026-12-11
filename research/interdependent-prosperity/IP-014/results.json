@@ -1,0 +1,1090 @@
+{
+  "passed": 42,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "all six valid",
+      "pass": true
+    },
+    {
+      "name": "baseline sales and GVA",
+      "pass": true
+    },
+    {
+      "name": "baseline wages and residual",
+      "pass": true
+    },
+    {
+      "name": "pass-through gross sales rises not GVA",
+      "pass": true
+    },
+    {
+      "name": "reseller margin not sale receipts",
+      "pass": true
+    },
+    {
+      "name": "resale acquisition not double counted",
+      "pass": true
+    },
+    {
+      "name": "price-only raises nominal GVA",
+      "pass": true
+    },
+    {
+      "name": "coordination nominal GVA and payments",
+      "pass": true
+    },
+    {
+      "name": "coordination wage preservation and residual reduction",
+      "pass": true
+    },
+    {
+      "name": "outsourcing GVA and wages",
+      "pass": true
+    },
+    {
+      "name": "funding not additional output",
+      "pass": true
+    },
+    {
+      "name": "all boundary identities",
+      "pass": true
+    },
+    {
+      "name": "negative residual retained",
+      "pass": true
+    },
+    {
+      "name": "resale item mismatch rejected",
+      "pass": true
+    },
+    {
+      "name": "missing amount invalid",
+      "pass": true
+    },
+    {
+      "name": "unsupported tax field",
+      "pass": true
+    },
+    {
+      "name": "unsupported mode",
+      "pass": true
+    },
+    {
+      "name": "duplicate sale rejected",
+      "pass": true
+    },
+    {
+      "name": "self sale rejected",
+      "pass": true
+    },
+    {
+      "name": "unknown seller rejected",
+      "pass": true
+    },
+    {
+      "name": "funding mismatch rejected",
+      "pass": true
+    },
+    {
+      "name": "cycle rejected",
+      "pass": true
+    },
+    {
+      "name": "pass through equal listed measures",
+      "pass": true
+    },
+    {
+      "name": "price-only dominated",
+      "pass": true
+    },
+    {
+      "name": "coordination tradeoff",
+      "pass": true
+    },
+    {
+      "name": "outsourcing tradeoff despite unknown",
+      "pass": true
+    },
+    {
+      "name": "funded dominates listed measures only",
+      "pass": true
+    },
+    {
+      "name": "unknown blocks confident dominance",
+      "pass": true
+    },
+    {
+      "name": "zero not unknown",
+      "pass": true
+    },
+    {
+      "name": "overlap blocks confident comparison",
+      "pass": true
+    },
+    {
+      "name": "touching uncertain bounds no strict gain",
+      "pass": true
+    },
+    {
+      "name": "disjoint interval gain",
+      "pass": true
+    },
+    {
+      "name": "scope mismatch",
+      "pass": true
+    },
+    {
+      "name": "window mismatch",
+      "pass": true
+    },
+    {
+      "name": "boundary mismatch",
+      "pass": true
+    },
+    {
+      "name": "consent missing",
+      "pass": true
+    },
+    {
+      "name": "short delivery",
+      "pass": true
+    },
+    {
+      "name": "uncertain completion",
+      "pass": true
+    },
+    {
+      "name": "late service",
+      "pass": true
+    },
+    {
+      "name": "unknown quality",
+      "pass": true
+    },
+    {
+      "name": "inverted interval invalid",
+      "pass": true
+    },
+    {
+      "name": "no score or real benefit",
+      "pass": true
+    }
+  ],
+  "records": {
+    "baseline": {
+      "status": "SYNTHETIC_ACCOUNT",
+      "caseId": "baseline",
+      "rows": [
+        {
+          "firm": "A",
+          "role": "producer",
+          "grossSales": 5000,
+          "output": 5000,
+          "resaleAcquisition": 0,
+          "intermediate": 2000,
+          "gva": 3000,
+          "localWages": 2000,
+          "residual": 1000
+        },
+        {
+          "firm": "B",
+          "role": "producer",
+          "grossSales": 10000,
+          "output": 10000,
+          "resaleAcquisition": 0,
+          "intermediate": 6500,
+          "gva": 3500,
+          "localWages": 2000,
+          "residual": 1500
+        }
+      ],
+      "total": {
+        "grossSales": 15000,
+        "output": 15000,
+        "resaleAcquisition": 0,
+        "intermediate": 8500,
+        "gva": 6500,
+        "localWages": 4000,
+        "residual": 2500
+      },
+      "finalInvoice": 10000,
+      "userPayments": 10000,
+      "thirdPartyFunding": 0,
+      "externalIntermediate": 3500,
+      "vector": {
+        "mode": "SYNTHETIC",
+        "scope": "fictional_service",
+        "window": "period_1",
+        "boundary": "local_establishments",
+        "spec": "service",
+        "requiredUnits": 100,
+        "permission": true,
+        "quality": true,
+        "timely": true,
+        "metrics": {
+          "userPayments": [
+            10000,
+            10000
+          ],
+          "usableUnits": [
+            100,
+            100
+          ],
+          "localWages": [
+            4000,
+            4000
+          ],
+          "unpaidHours": [
+            10,
+            10
+          ],
+          "energyKWh": [
+            100,
+            100
+          ],
+          "wasteKg": [
+            5,
+            5
+          ]
+        }
+      },
+      "unmeasured": [
+        "outside_worker_outcomes",
+        "owner_residence_and_retained_income",
+        "agency",
+        "trust",
+        "ecosystem_condition",
+        "distribution_within_roles"
+      ],
+      "realBenefitStatus": "NOT_ESTABLISHED"
+    },
+    "pass_through": {
+      "status": "SYNTHETIC_ACCOUNT",
+      "caseId": "pass_through",
+      "rows": [
+        {
+          "firm": "A",
+          "role": "producer",
+          "grossSales": 5000,
+          "output": 5000,
+          "resaleAcquisition": 0,
+          "intermediate": 2000,
+          "gva": 3000,
+          "localWages": 2000,
+          "residual": 1000
+        },
+        {
+          "firm": "B",
+          "role": "producer",
+          "grossSales": 10000,
+          "output": 10000,
+          "resaleAcquisition": 0,
+          "intermediate": 6500,
+          "gva": 3500,
+          "localWages": 2000,
+          "residual": 1500
+        },
+        {
+          "firm": "R",
+          "role": "reseller",
+          "grossSales": 5000,
+          "output": 0,
+          "resaleAcquisition": 5000,
+          "intermediate": 0,
+          "gva": 0,
+          "localWages": 0,
+          "residual": 0
+        }
+      ],
+      "total": {
+        "grossSales": 20000,
+        "output": 15000,
+        "resaleAcquisition": 5000,
+        "intermediate": 8500,
+        "gva": 6500,
+        "localWages": 4000,
+        "residual": 2500
+      },
+      "finalInvoice": 10000,
+      "userPayments": 10000,
+      "thirdPartyFunding": 0,
+      "externalIntermediate": 3500,
+      "vector": {
+        "mode": "SYNTHETIC",
+        "scope": "fictional_service",
+        "window": "period_1",
+        "boundary": "local_establishments",
+        "spec": "service",
+        "requiredUnits": 100,
+        "permission": true,
+        "quality": true,
+        "timely": true,
+        "metrics": {
+          "userPayments": [
+            10000,
+            10000
+          ],
+          "usableUnits": [
+            100,
+            100
+          ],
+          "localWages": [
+            4000,
+            4000
+          ],
+          "unpaidHours": [
+            10,
+            10
+          ],
+          "energyKWh": [
+            100,
+            100
+          ],
+          "wasteKg": [
+            5,
+            5
+          ]
+        }
+      },
+      "unmeasured": [
+        "outside_worker_outcomes",
+        "owner_residence_and_retained_income",
+        "agency",
+        "trust",
+        "ecosystem_condition",
+        "distribution_within_roles"
+      ],
+      "realBenefitStatus": "NOT_ESTABLISHED"
+    },
+    "price_only": {
+      "status": "SYNTHETIC_ACCOUNT",
+      "caseId": "price_only",
+      "rows": [
+        {
+          "firm": "A",
+          "role": "producer",
+          "grossSales": 5000,
+          "output": 5000,
+          "resaleAcquisition": 0,
+          "intermediate": 2000,
+          "gva": 3000,
+          "localWages": 2000,
+          "residual": 1000
+        },
+        {
+          "firm": "B",
+          "role": "producer",
+          "grossSales": 12000,
+          "output": 12000,
+          "resaleAcquisition": 0,
+          "intermediate": 6500,
+          "gva": 5500,
+          "localWages": 2000,
+          "residual": 3500
+        }
+      ],
+      "total": {
+        "grossSales": 17000,
+        "output": 17000,
+        "resaleAcquisition": 0,
+        "intermediate": 8500,
+        "gva": 8500,
+        "localWages": 4000,
+        "residual": 4500
+      },
+      "finalInvoice": 12000,
+      "userPayments": 12000,
+      "thirdPartyFunding": 0,
+      "externalIntermediate": 3500,
+      "vector": {
+        "mode": "SYNTHETIC",
+        "scope": "fictional_service",
+        "window": "period_1",
+        "boundary": "local_establishments",
+        "spec": "service",
+        "requiredUnits": 100,
+        "permission": true,
+        "quality": true,
+        "timely": true,
+        "metrics": {
+          "userPayments": [
+            12000,
+            12000
+          ],
+          "usableUnits": [
+            100,
+            100
+          ],
+          "localWages": [
+            4000,
+            4000
+          ],
+          "unpaidHours": [
+            10,
+            10
+          ],
+          "energyKWh": [
+            100,
+            100
+          ],
+          "wasteKg": [
+            5,
+            5
+          ]
+        }
+      },
+      "unmeasured": [
+        "outside_worker_outcomes",
+        "owner_residence_and_retained_income",
+        "agency",
+        "trust",
+        "ecosystem_condition",
+        "distribution_within_roles"
+      ],
+      "realBenefitStatus": "NOT_ESTABLISHED"
+    },
+    "coordinated": {
+      "status": "SYNTHETIC_ACCOUNT",
+      "caseId": "coordinated",
+      "rows": [
+        {
+          "firm": "A",
+          "role": "producer",
+          "grossSales": 5000,
+          "output": 5000,
+          "resaleAcquisition": 0,
+          "intermediate": 2000,
+          "gva": 3000,
+          "localWages": 2000,
+          "residual": 1000
+        },
+        {
+          "firm": "B",
+          "role": "producer",
+          "grossSales": 9000,
+          "output": 9000,
+          "resaleAcquisition": 0,
+          "intermediate": 5800,
+          "gva": 3200,
+          "localWages": 2000,
+          "residual": 1200
+        }
+      ],
+      "total": {
+        "grossSales": 14000,
+        "output": 14000,
+        "resaleAcquisition": 0,
+        "intermediate": 7800,
+        "gva": 6200,
+        "localWages": 4000,
+        "residual": 2200
+      },
+      "finalInvoice": 9000,
+      "userPayments": 9000,
+      "thirdPartyFunding": 0,
+      "externalIntermediate": 2800,
+      "vector": {
+        "mode": "SYNTHETIC",
+        "scope": "fictional_service",
+        "window": "period_1",
+        "boundary": "local_establishments",
+        "spec": "service",
+        "requiredUnits": 100,
+        "permission": true,
+        "quality": true,
+        "timely": true,
+        "metrics": {
+          "userPayments": [
+            9000,
+            9000
+          ],
+          "usableUnits": [
+            100,
+            100
+          ],
+          "localWages": [
+            4000,
+            4000
+          ],
+          "unpaidHours": [
+            14,
+            14
+          ],
+          "energyKWh": [
+            80,
+            80
+          ],
+          "wasteKg": [
+            3,
+            3
+          ]
+        }
+      },
+      "unmeasured": [
+        "outside_worker_outcomes",
+        "owner_residence_and_retained_income",
+        "agency",
+        "trust",
+        "ecosystem_condition",
+        "distribution_within_roles"
+      ],
+      "realBenefitStatus": "NOT_ESTABLISHED"
+    },
+    "outsourced": {
+      "status": "SYNTHETIC_ACCOUNT",
+      "caseId": "outsourced",
+      "rows": [
+        {
+          "firm": "B",
+          "role": "producer",
+          "grossSales": 9000,
+          "output": 9000,
+          "resaleAcquisition": 0,
+          "intermediate": 6500,
+          "gva": 2500,
+          "localWages": 1200,
+          "residual": 1300
+        }
+      ],
+      "total": {
+        "grossSales": 9000,
+        "output": 9000,
+        "resaleAcquisition": 0,
+        "intermediate": 6500,
+        "gva": 2500,
+        "localWages": 1200,
+        "residual": 1300
+      },
+      "finalInvoice": 9000,
+      "userPayments": 9000,
+      "thirdPartyFunding": 0,
+      "externalIntermediate": 6500,
+      "vector": {
+        "mode": "SYNTHETIC",
+        "scope": "fictional_service",
+        "window": "period_1",
+        "boundary": "local_establishments",
+        "spec": "service",
+        "requiredUnits": 100,
+        "permission": true,
+        "quality": true,
+        "timely": true,
+        "metrics": {
+          "userPayments": [
+            9000,
+            9000
+          ],
+          "usableUnits": [
+            100,
+            100
+          ],
+          "localWages": [
+            1200,
+            1200
+          ],
+          "unpaidHours": [
+            10,
+            10
+          ],
+          "energyKWh": null,
+          "wasteKg": null
+        }
+      },
+      "unmeasured": [
+        "outside_worker_outcomes",
+        "owner_residence_and_retained_income",
+        "agency",
+        "trust",
+        "ecosystem_condition",
+        "distribution_within_roles"
+      ],
+      "realBenefitStatus": "NOT_ESTABLISHED"
+    },
+    "funded": {
+      "status": "SYNTHETIC_ACCOUNT",
+      "caseId": "funded",
+      "rows": [
+        {
+          "firm": "A",
+          "role": "producer",
+          "grossSales": 5000,
+          "output": 5000,
+          "resaleAcquisition": 0,
+          "intermediate": 2000,
+          "gva": 3000,
+          "localWages": 2000,
+          "residual": 1000
+        },
+        {
+          "firm": "B",
+          "role": "producer",
+          "grossSales": 10000,
+          "output": 10000,
+          "resaleAcquisition": 0,
+          "intermediate": 6500,
+          "gva": 3500,
+          "localWages": 2000,
+          "residual": 1500
+        }
+      ],
+      "total": {
+        "grossSales": 15000,
+        "output": 15000,
+        "resaleAcquisition": 0,
+        "intermediate": 8500,
+        "gva": 6500,
+        "localWages": 4000,
+        "residual": 2500
+      },
+      "finalInvoice": 10000,
+      "userPayments": 9000,
+      "thirdPartyFunding": 1000,
+      "externalIntermediate": 3500,
+      "vector": {
+        "mode": "SYNTHETIC",
+        "scope": "fictional_service",
+        "window": "period_1",
+        "boundary": "local_establishments",
+        "spec": "service",
+        "requiredUnits": 100,
+        "permission": true,
+        "quality": true,
+        "timely": true,
+        "metrics": {
+          "userPayments": [
+            9000,
+            9000
+          ],
+          "usableUnits": [
+            100,
+            100
+          ],
+          "localWages": [
+            4000,
+            4000
+          ],
+          "unpaidHours": [
+            10,
+            10
+          ],
+          "energyKWh": [
+            100,
+            100
+          ],
+          "wasteKg": [
+            5,
+            5
+          ]
+        }
+      },
+      "unmeasured": [
+        "outside_worker_outcomes",
+        "owner_residence_and_retained_income",
+        "agency",
+        "trust",
+        "ecosystem_condition",
+        "distribution_within_roles"
+      ],
+      "realBenefitStatus": "NOT_ESTABLISHED"
+    }
+  },
+  "comparisons": {
+    "baseline": {
+      "status": "EQUAL_ON_RECORDED_METRICS",
+      "dimensions": [
+        {
+          "metric": "userPayments",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "usableUnits",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "localWages",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "unpaidHours",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "energyKWh",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "wasteKg",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        }
+      ],
+      "unmeasured": [
+        "agency",
+        "trust",
+        "distribution_within_roles",
+        "ecosystem_condition",
+        "outside_costs"
+      ],
+      "limitations": [
+        "Only supplied criteria and bounds; not preference, social welfare or decision authority.",
+        "Nominal local wages are not total income or freedom.",
+        "Synthetic inputs only."
+      ],
+      "realBenefitStatus": "NOT_ESTABLISHED"
+    },
+    "pass_through": {
+      "status": "EQUAL_ON_RECORDED_METRICS",
+      "dimensions": [
+        {
+          "metric": "userPayments",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "usableUnits",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "localWages",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "unpaidHours",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "energyKWh",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "wasteKg",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        }
+      ],
+      "unmeasured": [
+        "agency",
+        "trust",
+        "distribution_within_roles",
+        "ecosystem_condition",
+        "outside_costs"
+      ],
+      "limitations": [
+        "Only supplied criteria and bounds; not preference, social welfare or decision authority.",
+        "Nominal local wages are not total income or freedom.",
+        "Synthetic inputs only."
+      ],
+      "realBenefitStatus": "NOT_ESTABLISHED"
+    },
+    "price_only": {
+      "status": "ROBUST_DOMINATED",
+      "dimensions": [
+        {
+          "metric": "userPayments",
+          "relation": "WORSE",
+          "noWorse": false,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": true
+        },
+        {
+          "metric": "usableUnits",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "localWages",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "unpaidHours",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "energyKWh",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "wasteKg",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        }
+      ],
+      "unmeasured": [
+        "agency",
+        "trust",
+        "distribution_within_roles",
+        "ecosystem_condition",
+        "outside_costs"
+      ],
+      "limitations": [
+        "Only supplied criteria and bounds; not preference, social welfare or decision authority.",
+        "Nominal local wages are not total income or freedom.",
+        "Synthetic inputs only."
+      ],
+      "realBenefitStatus": "NOT_ESTABLISHED"
+    },
+    "coordinated": {
+      "status": "TRADE_OFF",
+      "dimensions": [
+        {
+          "metric": "userPayments",
+          "relation": "BETTER",
+          "noWorse": true,
+          "noBetter": false,
+          "strictGain": true,
+          "strictLoss": false
+        },
+        {
+          "metric": "usableUnits",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "localWages",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "unpaidHours",
+          "relation": "WORSE",
+          "noWorse": false,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": true
+        },
+        {
+          "metric": "energyKWh",
+          "relation": "BETTER",
+          "noWorse": true,
+          "noBetter": false,
+          "strictGain": true,
+          "strictLoss": false
+        },
+        {
+          "metric": "wasteKg",
+          "relation": "BETTER",
+          "noWorse": true,
+          "noBetter": false,
+          "strictGain": true,
+          "strictLoss": false
+        }
+      ],
+      "unmeasured": [
+        "agency",
+        "trust",
+        "distribution_within_roles",
+        "ecosystem_condition",
+        "outside_costs"
+      ],
+      "limitations": [
+        "Only supplied criteria and bounds; not preference, social welfare or decision authority.",
+        "Nominal local wages are not total income or freedom.",
+        "Synthetic inputs only."
+      ],
+      "realBenefitStatus": "NOT_ESTABLISHED"
+    },
+    "outsourced": {
+      "status": "TRADE_OFF",
+      "dimensions": [
+        {
+          "metric": "userPayments",
+          "relation": "BETTER",
+          "noWorse": true,
+          "noBetter": false,
+          "strictGain": true,
+          "strictLoss": false
+        },
+        {
+          "metric": "usableUnits",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "localWages",
+          "relation": "WORSE",
+          "noWorse": false,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": true
+        },
+        {
+          "metric": "unpaidHours",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "energyKWh",
+          "relation": "UNKNOWN",
+          "noWorse": false,
+          "noBetter": false,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "wasteKg",
+          "relation": "UNKNOWN",
+          "noWorse": false,
+          "noBetter": false,
+          "strictGain": false,
+          "strictLoss": false
+        }
+      ],
+      "unmeasured": [
+        "agency",
+        "trust",
+        "distribution_within_roles",
+        "ecosystem_condition",
+        "outside_costs"
+      ],
+      "limitations": [
+        "Only supplied criteria and bounds; not preference, social welfare or decision authority.",
+        "Nominal local wages are not total income or freedom.",
+        "Synthetic inputs only."
+      ],
+      "realBenefitStatus": "NOT_ESTABLISHED"
+    },
+    "funded": {
+      "status": "ROBUST_DOMINATES",
+      "dimensions": [
+        {
+          "metric": "userPayments",
+          "relation": "BETTER",
+          "noWorse": true,
+          "noBetter": false,
+          "strictGain": true,
+          "strictLoss": false
+        },
+        {
+          "metric": "usableUnits",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "localWages",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "unpaidHours",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "energyKWh",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        },
+        {
+          "metric": "wasteKg",
+          "relation": "EQUAL_POINT",
+          "noWorse": true,
+          "noBetter": true,
+          "strictGain": false,
+          "strictLoss": false
+        }
+      ],
+      "unmeasured": [
+        "agency",
+        "trust",
+        "distribution_within_roles",
+        "ecosystem_condition",
+        "outside_costs"
+      ],
+      "limitations": [
+        "Only supplied criteria and bounds; not preference, social welfare or decision authority.",
+        "Nominal local wages are not total income or freedom.",
+        "Synthetic inputs only."
+      ],
+      "realBenefitStatus": "NOT_ESTABLISHED"
+    }
+  }
+}

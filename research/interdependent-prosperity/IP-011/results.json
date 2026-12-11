@@ -1,0 +1,614 @@
+{
+  "checks": 47,
+  "sectors": {
+    "rural": {
+      "totalINR": 5824.67,
+      "foodINR": 2605.6,
+      "foodSharePct": 44.7339,
+      "foodItemRoundingINR": 0.01,
+      "nonfoodItemRoundingINR": -0.01,
+      "totalRoundingINR": 0,
+      "groups": [
+        {
+          "category": "staples",
+          "INR": 525.9,
+          "sharePct": 9.0288
+        },
+        {
+          "category": "other_food",
+          "INR": 2079.7,
+          "sharePct": 35.705
+        },
+        {
+          "category": "fuel_light",
+          "INR": 330.63,
+          "sharePct": 5.6764
+        },
+        {
+          "category": "education",
+          "INR": 234.23,
+          "sharePct": 4.0213
+        },
+        {
+          "category": "medical",
+          "INR": 403.13,
+          "sharePct": 6.9211
+        },
+        {
+          "category": "conveyance",
+          "INR": 421.77,
+          "sharePct": 7.2411
+        },
+        {
+          "category": "rent",
+          "INR": 88.25,
+          "sharePct": 1.5151
+        },
+        {
+          "category": "durables",
+          "INR": 386.28,
+          "sharePct": 6.6318
+        },
+        {
+          "category": "household_consumables",
+          "INR": 362.48,
+          "sharePct": 6.2232
+        },
+        {
+          "category": "consumer_services",
+          "INR": 357.63,
+          "sharePct": 6.1399
+        },
+        {
+          "category": "clothing_footwear",
+          "INR": 433.94,
+          "sharePct": 7.45
+        },
+        {
+          "category": "intoxicants",
+          "INR": 156.31,
+          "sharePct": 2.6836
+        },
+        {
+          "category": "entertainment",
+          "INR": 39.48,
+          "sharePct": 0.6778
+        },
+        {
+          "category": "taxes",
+          "INR": 4.95,
+          "sharePct": 0.085
+        },
+        {
+          "category": "rounding_residual",
+          "INR": -0.01,
+          "sharePct": -0.0002
+        }
+      ],
+      "exposure": [
+        {
+          "scope": "staples",
+          "INR": 525.9,
+          "sharePct": 9.0288,
+          "target": [
+            {
+              "totalTargetPct": 5,
+              "targetINR": 291.23,
+              "scopeReductionPct": 55.3781,
+              "exceeds100": false
+            },
+            {
+              "totalTargetPct": 10,
+              "targetINR": 582.47,
+              "scopeReductionPct": 110.7562,
+              "exceeds100": true
+            },
+            {
+              "totalTargetPct": 20,
+              "targetINR": 1164.93,
+              "scopeReductionPct": 221.5125,
+              "exceeds100": true
+            }
+          ],
+          "conditional": [
+            {
+              "scopeReductionPct": 5,
+              "consumptionValueEquivalentINR": 26.3,
+              "totalShareEquivalentPct": 0.4514
+            },
+            {
+              "scopeReductionPct": 10,
+              "consumptionValueEquivalentINR": 52.59,
+              "totalShareEquivalentPct": 0.9029
+            },
+            {
+              "scopeReductionPct": 20,
+              "consumptionValueEquivalentINR": 105.18,
+              "totalShareEquivalentPct": 1.8058
+            }
+          ]
+        },
+        {
+          "scope": "staples_fuel_transport_durables",
+          "INR": 1664.58,
+          "sharePct": 28.5781,
+          "target": [
+            {
+              "totalTargetPct": 5,
+              "targetINR": 291.23,
+              "scopeReductionPct": 17.4959,
+              "exceeds100": false
+            },
+            {
+              "totalTargetPct": 10,
+              "targetINR": 582.47,
+              "scopeReductionPct": 34.9918,
+              "exceeds100": false
+            },
+            {
+              "totalTargetPct": 20,
+              "targetINR": 1164.93,
+              "scopeReductionPct": 69.9837,
+              "exceeds100": false
+            }
+          ],
+          "conditional": [
+            {
+              "scopeReductionPct": 5,
+              "consumptionValueEquivalentINR": 83.23,
+              "totalShareEquivalentPct": 1.4289
+            },
+            {
+              "scopeReductionPct": 10,
+              "consumptionValueEquivalentINR": 166.46,
+              "totalShareEquivalentPct": 2.8578
+            },
+            {
+              "scopeReductionPct": 20,
+              "consumptionValueEquivalentINR": 332.92,
+              "totalShareEquivalentPct": 5.7156
+            }
+          ]
+        },
+        {
+          "scope": "all_food",
+          "INR": 2605.6,
+          "sharePct": 44.7339,
+          "target": [
+            {
+              "totalTargetPct": 5,
+              "targetINR": 291.23,
+              "scopeReductionPct": 11.1772,
+              "exceeds100": false
+            },
+            {
+              "totalTargetPct": 10,
+              "targetINR": 582.47,
+              "scopeReductionPct": 22.3544,
+              "exceeds100": false
+            },
+            {
+              "totalTargetPct": 20,
+              "targetINR": 1164.93,
+              "scopeReductionPct": 44.7089,
+              "exceeds100": false
+            }
+          ],
+          "conditional": [
+            {
+              "scopeReductionPct": 5,
+              "consumptionValueEquivalentINR": 130.28,
+              "totalShareEquivalentPct": 2.2367
+            },
+            {
+              "scopeReductionPct": 10,
+              "consumptionValueEquivalentINR": 260.56,
+              "totalShareEquivalentPct": 4.4734
+            },
+            {
+              "scopeReductionPct": 20,
+              "consumptionValueEquivalentINR": 521.12,
+              "totalShareEquivalentPct": 8.9468
+            }
+          ]
+        },
+        {
+          "scope": "broad_access",
+          "INR": 4469.89,
+          "sharePct": 76.7407,
+          "target": [
+            {
+              "totalTargetPct": 5,
+              "targetINR": 291.23,
+              "scopeReductionPct": 6.5155,
+              "exceeds100": false
+            },
+            {
+              "totalTargetPct": 10,
+              "targetINR": 582.47,
+              "scopeReductionPct": 13.0309,
+              "exceeds100": false
+            },
+            {
+              "totalTargetPct": 20,
+              "targetINR": 1164.93,
+              "scopeReductionPct": 26.0618,
+              "exceeds100": false
+            }
+          ],
+          "conditional": [
+            {
+              "scopeReductionPct": 5,
+              "consumptionValueEquivalentINR": 223.49,
+              "totalShareEquivalentPct": 3.837
+            },
+            {
+              "scopeReductionPct": 10,
+              "consumptionValueEquivalentINR": 446.99,
+              "totalShareEquivalentPct": 7.6741
+            },
+            {
+              "scopeReductionPct": 20,
+              "consumptionValueEquivalentINR": 893.98,
+              "totalShareEquivalentPct": 15.3481
+            }
+          ]
+        }
+      ],
+      "physical": [
+        {
+          "people": 100,
+          "monthlyRiceKg": 389.7,
+          "monthlyWheatKg": 570.1,
+          "monthlyTotalKg": 997.3,
+          "annualTotalKg": 11967.6
+        },
+        {
+          "people": 1000,
+          "monthlyRiceKg": 3897,
+          "monthlyWheatKg": 5701,
+          "monthlyTotalKg": 9973,
+          "annualTotalKg": 119676
+        }
+      ],
+      "entitlementToObservedCerealMassPct": 50.14,
+      "fourPersonIllustrationINR": 23298.68
+    },
+    "urban": {
+      "totalINR": 9223,
+      "foodINR": 3495.64,
+      "foodSharePct": 37.9013,
+      "foodItemRoundingINR": -0.01,
+      "nonfoodItemRoundingINR": 0.01,
+      "totalRoundingINR": -0.01,
+      "groups": [
+        {
+          "category": "staples",
+          "INR": 593.21,
+          "sharePct": 6.4319
+        },
+        {
+          "category": "other_food",
+          "INR": 2902.43,
+          "sharePct": 31.4695
+        },
+        {
+          "category": "fuel_light",
+          "INR": 408.15,
+          "sharePct": 4.4253
+        },
+        {
+          "category": "education",
+          "INR": 658.11,
+          "sharePct": 7.1355
+        },
+        {
+          "category": "medical",
+          "INR": 441.79,
+          "sharePct": 4.7901
+        },
+        {
+          "category": "conveyance",
+          "INR": 579.39,
+          "sharePct": 6.282
+        },
+        {
+          "category": "rent",
+          "INR": 832.19,
+          "sharePct": 9.023
+        },
+        {
+          "category": "durables",
+          "INR": 564.58,
+          "sharePct": 6.1214
+        },
+        {
+          "category": "household_consumables",
+          "INR": 529.93,
+          "sharePct": 5.7457
+        },
+        {
+          "category": "consumer_services",
+          "INR": 541.47,
+          "sharePct": 5.8709
+        },
+        {
+          "category": "clothing_footwear",
+          "INR": 714.48,
+          "sharePct": 7.7467
+        },
+        {
+          "category": "intoxicants",
+          "INR": 313.94,
+          "sharePct": 3.4039
+        },
+        {
+          "category": "entertainment",
+          "INR": 128.33,
+          "sharePct": 1.3914
+        },
+        {
+          "category": "taxes",
+          "INR": 15,
+          "sharePct": 0.1626
+        },
+        {
+          "category": "rounding_residual",
+          "INR": 0,
+          "sharePct": 0
+        }
+      ],
+      "exposure": [
+        {
+          "scope": "staples",
+          "INR": 593.21,
+          "sharePct": 6.4319,
+          "target": [
+            {
+              "totalTargetPct": 5,
+              "targetINR": 461.15,
+              "scopeReductionPct": 77.7381,
+              "exceeds100": false
+            },
+            {
+              "totalTargetPct": 10,
+              "targetINR": 922.3,
+              "scopeReductionPct": 155.4761,
+              "exceeds100": true
+            },
+            {
+              "totalTargetPct": 20,
+              "targetINR": 1844.6,
+              "scopeReductionPct": 310.9523,
+              "exceeds100": true
+            }
+          ],
+          "conditional": [
+            {
+              "scopeReductionPct": 5,
+              "consumptionValueEquivalentINR": 29.66,
+              "totalShareEquivalentPct": 0.3216
+            },
+            {
+              "scopeReductionPct": 10,
+              "consumptionValueEquivalentINR": 59.32,
+              "totalShareEquivalentPct": 0.6432
+            },
+            {
+              "scopeReductionPct": 20,
+              "consumptionValueEquivalentINR": 118.64,
+              "totalShareEquivalentPct": 1.2864
+            }
+          ]
+        },
+        {
+          "scope": "staples_fuel_transport_durables",
+          "INR": 2145.33,
+          "sharePct": 23.2607,
+          "target": [
+            {
+              "totalTargetPct": 5,
+              "targetINR": 461.15,
+              "scopeReductionPct": 21.4955,
+              "exceeds100": false
+            },
+            {
+              "totalTargetPct": 10,
+              "targetINR": 922.3,
+              "scopeReductionPct": 42.9911,
+              "exceeds100": false
+            },
+            {
+              "totalTargetPct": 20,
+              "targetINR": 1844.6,
+              "scopeReductionPct": 85.9821,
+              "exceeds100": false
+            }
+          ],
+          "conditional": [
+            {
+              "scopeReductionPct": 5,
+              "consumptionValueEquivalentINR": 107.27,
+              "totalShareEquivalentPct": 1.163
+            },
+            {
+              "scopeReductionPct": 10,
+              "consumptionValueEquivalentINR": 214.53,
+              "totalShareEquivalentPct": 2.3261
+            },
+            {
+              "scopeReductionPct": 20,
+              "consumptionValueEquivalentINR": 429.07,
+              "totalShareEquivalentPct": 4.6521
+            }
+          ]
+        },
+        {
+          "scope": "all_food",
+          "INR": 3495.64,
+          "sharePct": 37.9013,
+          "target": [
+            {
+              "totalTargetPct": 5,
+              "targetINR": 461.15,
+              "scopeReductionPct": 13.1921,
+              "exceeds100": false
+            },
+            {
+              "totalTargetPct": 10,
+              "targetINR": 922.3,
+              "scopeReductionPct": 26.3843,
+              "exceeds100": false
+            },
+            {
+              "totalTargetPct": 20,
+              "targetINR": 1844.6,
+              "scopeReductionPct": 52.7686,
+              "exceeds100": false
+            }
+          ],
+          "conditional": [
+            {
+              "scopeReductionPct": 5,
+              "consumptionValueEquivalentINR": 174.78,
+              "totalShareEquivalentPct": 1.8951
+            },
+            {
+              "scopeReductionPct": 10,
+              "consumptionValueEquivalentINR": 349.56,
+              "totalShareEquivalentPct": 3.7901
+            },
+            {
+              "scopeReductionPct": 20,
+              "consumptionValueEquivalentINR": 699.13,
+              "totalShareEquivalentPct": 7.5803
+            }
+          ]
+        },
+        {
+          "scope": "broad_access",
+          "INR": 6979.85,
+          "sharePct": 75.6787,
+          "target": [
+            {
+              "totalTargetPct": 5,
+              "targetINR": 461.15,
+              "scopeReductionPct": 6.6069,
+              "exceeds100": false
+            },
+            {
+              "totalTargetPct": 10,
+              "targetINR": 922.3,
+              "scopeReductionPct": 13.2138,
+              "exceeds100": false
+            },
+            {
+              "totalTargetPct": 20,
+              "targetINR": 1844.6,
+              "scopeReductionPct": 26.4275,
+              "exceeds100": false
+            }
+          ],
+          "conditional": [
+            {
+              "scopeReductionPct": 5,
+              "consumptionValueEquivalentINR": 348.99,
+              "totalShareEquivalentPct": 3.7839
+            },
+            {
+              "scopeReductionPct": 10,
+              "consumptionValueEquivalentINR": 697.99,
+              "totalShareEquivalentPct": 7.5679
+            },
+            {
+              "scopeReductionPct": 20,
+              "consumptionValueEquivalentINR": 1395.97,
+              "totalShareEquivalentPct": 15.1357
+            }
+          ]
+        }
+      ],
+      "physical": [
+        {
+          "people": 100,
+          "monthlyRiceKg": 338.3,
+          "monthlyWheatKg": 527.8,
+          "monthlyTotalKg": 873.4,
+          "annualTotalKg": 10480.8
+        },
+        {
+          "people": 1000,
+          "monthlyRiceKg": 3383,
+          "monthlyWheatKg": 5278,
+          "monthlyTotalKg": 8734,
+          "annualTotalKg": 104808
+        }
+      ],
+      "entitlementToObservedCerealMassPct": 57.25,
+      "fourPersonIllustrationINR": 36892
+    }
+  },
+  "funding": [
+    {
+      "caseId": "retain_fee",
+      "before": 100000,
+      "after": 80000,
+      "fee": 100000,
+      "transfer": 0,
+      "surplus": 20000,
+      "householdReduction": 0,
+      "realCostReduction": 20000
+    },
+    {
+      "caseId": "cost_recovery",
+      "before": 100000,
+      "after": 80000,
+      "fee": 80000,
+      "transfer": 0,
+      "surplus": 0,
+      "householdReduction": 20000,
+      "realCostReduction": 20000
+    },
+    {
+      "caseId": "partial_public_funding",
+      "before": 100000,
+      "after": 80000,
+      "fee": 50000,
+      "transfer": 30000,
+      "surplus": 0,
+      "householdReduction": 50000,
+      "realCostReduction": 20000
+    },
+    {
+      "caseId": "free_at_point_of_use",
+      "before": 100000,
+      "after": 80000,
+      "fee": 0,
+      "transfer": 80000,
+      "surplus": 0,
+      "householdReduction": 100000,
+      "realCostReduction": 20000
+    },
+    {
+      "caseId": "unfunded",
+      "before": 100000,
+      "after": 80000,
+      "fee": 50000,
+      "transfer": 0,
+      "surplus": -30000,
+      "householdReduction": 50000,
+      "realCostReduction": 20000
+    }
+  ],
+  "pds": {
+    "asOf": "2024-12-31",
+    "cooperativeShops": 3387,
+    "totalShops": 5330,
+    "cooperativeSharePct": 63.55,
+    "nextIndexedSurvey": {
+      "cooperativeShops": 3395,
+      "totalShops": 5389,
+      "cooperativeSharePct": 63
+    }
+  }
+}

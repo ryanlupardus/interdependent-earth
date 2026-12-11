@@ -1,0 +1,1184 @@
+{
+  "version": "IP027-v1",
+  "scope": "Selected public institution-level self-descriptions; only positive reported capability categories. No physical asset inventory, personnel list, capacity, demand, permission, exact site locations, or confirmed transactions. Not a census of all Tibetan economic activity.",
+  "retrieved": "2026-12-10",
+  "taxonomy": {
+    "retail": "Reported consumer, craft or other sales shop/showroom operated by member; rental-only premises excluded",
+    "craft": "Explicit handicraft, carpet/weaving or artisan production activity; standalone incense excluded",
+    "machinery": "Explicit tractor, agricultural equipment or hiring service/section; no availability inferred",
+    "workshop": "Explicit workshop section associated with machinery or tractor; no repair of unrelated equipment inferred",
+    "milling": "Explicit mill or milling service; product not inferred if unspecified",
+    "incense": "Explicit incense activity; no production volume inferred",
+    "lodging": "Explicit guesthouse or hotel activity; not room availability",
+    "oil": "Explicit oil extraction",
+    "noodles": "Explicit noodle manufacture",
+    "dairy": "Explicit dairy farm; not processing or sale",
+    "paper": "Explicit handmade paper or papermaking; does not imply recycled feedstock",
+    "farm": "Explicit agricultural section, crop procurement/advisory, orchard or plantation operation; crops grown in settlement alone excluded",
+    "rental": "Explicit leasing of premises or community hall",
+    "print": "Explicit photocopy or screen printing; distinct processes, not fungible",
+    "paper_recovery": "Explicit waste paper recovery and recycled goods",
+    "training": "Explicit instruction or vocational program; not available qualified labor",
+    "export": "Explicit collective marketing/export channel",
+    "booking": "Explicit public accommodation booking channel"
+  },
+  "sources": [
+    {
+      "id": "roster",
+      "url": "https://www.nyamdel.com/about/tibetan-co-operatives-in-india/",
+      "access": "INDEXED",
+      "note": "15-member roster; region classifications as publisher's groups",
+      "retrieved": "2026-12-10",
+      "standing": "PUBLISHER_SELF_DESCRIPTION"
+    },
+    {
+      "id": "south",
+      "url": "https://www.nyamdel.com/about/tibetan-co-operatives-in-india/5-in-south/",
+      "access": "INDEXED_DIRECT_OPEN_FAILED",
+      "note": "five member profile sections; undated operational descriptions",
+      "retrieved": "2026-12-10",
+      "standing": "PUBLISHER_SELF_DESCRIPTION"
+    },
+    {
+      "id": "central",
+      "url": "https://www.nyamdel.com/about/tibetan-co-operatives-in-india/3-in-central/",
+      "access": "PAGE_TEXT_AND_INDEXED",
+      "note": "three member sections; text reopened; Odisha membership date March 2022, no uniform operational as-of date",
+      "retrieved": "2026-12-10",
+      "standing": "PUBLISHER_SELF_DESCRIPTION"
+    },
+    {
+      "id": "north",
+      "url": "https://www.nyamdel.com/about/tibetan-co-operatives-in-india/2-in-north/",
+      "access": "INDEXED_DIRECT_OPEN_FAILED",
+      "note": "two member sections",
+      "retrieved": "2026-12-10",
+      "standing": "PUBLISHER_SELF_DESCRIPTION"
+    },
+    {
+      "id": "ne",
+      "url": "https://www.nyamdel.com/about/tibetan-co-operatives-in-india/5-in-northeast/",
+      "access": "INDEXED_DIRECT_OPEN_FAILED",
+      "note": "five member sections; Tenzin-Gang section count inconsistent with list; no unit totals inferred",
+      "retrieved": "2026-12-10",
+      "standing": "PUBLISHER_SELF_DESCRIPTION"
+    },
+    {
+      "id": "dhasa",
+      "url": "https://www.nyamdel.com/about/tibetan-co-operatives-in-india/2-in-north/dharamsala/",
+      "access": "INDEXED_DIRECT_OPEN_FAILED",
+      "note": "detailed cooperative profile",
+      "retrieved": "2026-12-10",
+      "standing": "PUBLISHER_SELF_DESCRIPTION"
+    },
+    {
+      "id": "units",
+      "url": "https://www.nyamdel.com/our-units/",
+      "access": "INDEXED_DIRECT_OPEN_FAILED",
+      "note": "Delhi export and Bylakuppe branch product descriptions",
+      "retrieved": "2026-12-10",
+      "standing": "PUBLISHER_SELF_DESCRIPTION"
+    },
+    {
+      "id": "hotels",
+      "url": "https://ftcihotels.org/",
+      "access": "INDEXED",
+      "note": "federation direct accommodation booking channel; no prices retained",
+      "retrieved": "2026-12-10",
+      "standing": "PUBLISHER_SELF_DESCRIPTION"
+    },
+    {
+      "id": "norbulingka",
+      "url": "https://norbulingka.org/pages/establishments-norbulingka-institute",
+      "access": "PAGE_TEXT_AND_INDEXED",
+      "note": "institute studio descriptions; older holiday notices on page; no uniform as-of date",
+      "retrieved": "2026-12-10",
+      "standing": "PUBLISHER_SELF_DESCRIPTION"
+    },
+    {
+      "id": "lha",
+      "url": "https://lhasocialwork.org/livelihood-training/",
+      "access": "INDEXED_DIRECT_OPEN_FAILED",
+      "note": "training offerings, not independently licensed or available workers",
+      "retrieved": "2026-12-10",
+      "standing": "PUBLISHER_SELF_DESCRIPTION"
+    },
+    {
+      "id": "cudp",
+      "url": "https://www.cudp1994.org/home",
+      "access": "INDEXED_DIRECT_OPEN_FAILED",
+      "note": "paper recovery and product descriptions",
+      "retrieved": "2026-12-10",
+      "standing": "PUBLISHER_SELF_DESCRIPTION"
+    },
+    {
+      "id": "oldcentral",
+      "url": "https://www.nyamdel.com/handicraft-production-farming-and-service-co-operartive-ltd/",
+      "access": "INDEXED",
+      "note": "older consolidated member descriptions, excluded from counts; conflicts with later descriptions",
+      "retrieved": "2026-12-10",
+      "standing": "PUBLISHER_SELF_DESCRIPTION"
+    }
+  ],
+  "actors": [
+    {
+      "id": "lugsung",
+      "label": "Lugsung Samdupling, Bylakuppe",
+      "group": "South",
+      "kind": "MEMBER",
+      "claims": [
+        {
+          "capability": "farm",
+          "source": "south",
+          "locator": "Lugsung Samdupling, Bylakuppe",
+          "basis": "Agricultural unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "retail",
+          "source": "south",
+          "locator": "Lugsung Samdupling, Bylakuppe",
+          "basis": "Consumer service and shopping facilities",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "craft",
+          "source": "south",
+          "locator": "Lugsung Samdupling, Bylakuppe",
+          "basis": "Handicraft unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "machinery",
+          "source": "south",
+          "locator": "Lugsung Samdupling, Bylakuppe",
+          "basis": "Tractor unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "workshop",
+          "source": "south",
+          "locator": "Lugsung Samdupling, Bylakuppe",
+          "basis": "Tractor workshop",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "lodging",
+          "source": "south",
+          "locator": "Lugsung Samdupling, Bylakuppe",
+          "basis": "Guesthouse",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "print",
+          "source": "south",
+          "locator": "Lugsung Samdupling, Bylakuppe",
+          "basis": "Photocopy service",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        }
+      ]
+    },
+    {
+      "id": "doeguling",
+      "label": "Doeguling, Mundgod",
+      "group": "South",
+      "kind": "MEMBER",
+      "claims": [
+        {
+          "capability": "farm",
+          "source": "south",
+          "locator": "Doeguling, Mundgod",
+          "basis": "Agriculture and horticulture units",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "retail",
+          "source": "south",
+          "locator": "Doeguling, Mundgod",
+          "basis": "Consumer store",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "craft",
+          "source": "south",
+          "locator": "Doeguling, Mundgod",
+          "basis": "Handicraft unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "machinery",
+          "source": "south",
+          "locator": "Doeguling, Mundgod",
+          "basis": "Tractor unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "workshop",
+          "source": "south",
+          "locator": "Doeguling, Mundgod",
+          "basis": "Workshop unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "incense",
+          "source": "south",
+          "locator": "Doeguling, Mundgod",
+          "basis": "Incense unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        }
+      ]
+    },
+    {
+      "id": "dickey",
+      "label": "Dickey Larsoe, Bylakuppe",
+      "group": "South",
+      "kind": "MEMBER",
+      "claims": [
+        {
+          "capability": "farm",
+          "source": "south",
+          "locator": "Dickey Larsoe, Bylakuppe",
+          "basis": "Agricultural unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "retail",
+          "source": "south",
+          "locator": "Dickey Larsoe, Bylakuppe",
+          "basis": "Consumer service unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "craft",
+          "source": "south",
+          "locator": "Dickey Larsoe, Bylakuppe",
+          "basis": "Handicraft unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "machinery",
+          "source": "south",
+          "locator": "Dickey Larsoe, Bylakuppe",
+          "basis": "Tractor unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "workshop",
+          "source": "south",
+          "locator": "Dickey Larsoe, Bylakuppe",
+          "basis": "Associated workshop",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "milling",
+          "source": "south",
+          "locator": "Dickey Larsoe, Bylakuppe",
+          "basis": "Flour milling",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "lodging",
+          "source": "south",
+          "locator": "Dickey Larsoe, Bylakuppe",
+          "basis": "Guesthouse",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        }
+      ]
+    },
+    {
+      "id": "dhondenling",
+      "label": "Dhondenling, Kollegal",
+      "group": "South",
+      "kind": "MEMBER",
+      "claims": [
+        {
+          "capability": "farm",
+          "source": "south",
+          "locator": "Dhondenling, Kollegal",
+          "basis": "Agriculture and farm inputs",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "retail",
+          "source": "south",
+          "locator": "Dhondenling, Kollegal",
+          "basis": "Consumer store",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "machinery",
+          "source": "south",
+          "locator": "Dhondenling, Kollegal",
+          "basis": "Tractor unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "workshop",
+          "source": "south",
+          "locator": "Dhondenling, Kollegal",
+          "basis": "Associated workshop",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "incense",
+          "source": "south",
+          "locator": "Dhondenling, Kollegal",
+          "basis": "Incense production",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        }
+      ]
+    },
+    {
+      "id": "rabgayling",
+      "label": "Rabgayling, Hunsur",
+      "group": "South",
+      "kind": "MEMBER",
+      "claims": [
+        {
+          "capability": "farm",
+          "source": "south",
+          "locator": "Rabgayling, Hunsur",
+          "basis": "Agricultural unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "machinery",
+          "source": "south",
+          "locator": "Rabgayling, Hunsur",
+          "basis": "Tractor unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        }
+      ]
+    },
+    {
+      "id": "phuntsokling",
+      "label": "Phuntsokling, Odisha",
+      "group": "Central",
+      "kind": "MEMBER",
+      "claims": [
+        {
+          "capability": "farm",
+          "source": "central",
+          "locator": "Phuntsokling, Odisha",
+          "basis": "Crop marketing, storage and farm advisory",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "retail",
+          "source": "central",
+          "locator": "Phuntsokling, Odisha",
+          "basis": "Supermarket",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "machinery",
+          "source": "central",
+          "locator": "Phuntsokling, Odisha",
+          "basis": "Farm equipment hire",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "milling",
+          "source": "central",
+          "locator": "Phuntsokling, Odisha",
+          "basis": "Milling services",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "oil",
+          "source": "central",
+          "locator": "Phuntsokling, Odisha",
+          "basis": "Oil extraction",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "lodging",
+          "source": "central",
+          "locator": "Phuntsokling, Odisha",
+          "basis": "Guesthouse",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        }
+      ]
+    },
+    {
+      "id": "phendeyling",
+      "label": "Phendeyling, Mainpat",
+      "group": "Central",
+      "kind": "MEMBER",
+      "claims": [
+        {
+          "capability": "retail",
+          "source": "central",
+          "locator": "Phendeyling, Mainpat",
+          "basis": "Consumer shop",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "craft",
+          "source": "central",
+          "locator": "Phendeyling, Mainpat",
+          "basis": "Handicraft unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "machinery",
+          "source": "central",
+          "locator": "Phendeyling, Mainpat",
+          "basis": "Tractor unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "workshop",
+          "source": "central",
+          "locator": "Phendeyling, Mainpat",
+          "basis": "Associated workshop",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "milling",
+          "source": "central",
+          "locator": "Phendeyling, Mainpat",
+          "basis": "Flour mill",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "print",
+          "source": "central",
+          "locator": "Phendeyling, Mainpat",
+          "basis": "Photocopy service",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        }
+      ]
+    },
+    {
+      "id": "norgyeling",
+      "label": "Norgyeling, Maharashtra",
+      "group": "Central",
+      "kind": "MEMBER",
+      "claims": [
+        {
+          "capability": "farm",
+          "source": "central",
+          "locator": "Norgyeling, Maharashtra",
+          "basis": "Paddy and fertilizer units",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "retail",
+          "source": "central",
+          "locator": "Norgyeling, Maharashtra",
+          "basis": "Shop unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "craft",
+          "source": "central",
+          "locator": "Norgyeling, Maharashtra",
+          "basis": "Handicraft unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "incense",
+          "source": "central",
+          "locator": "Norgyeling, Maharashtra",
+          "basis": "Incense unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "milling",
+          "source": "central",
+          "locator": "Norgyeling, Maharashtra",
+          "basis": "Rice and flour milling",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        }
+      ]
+    },
+    {
+      "id": "sonamling",
+      "label": "Sonamling, Leh",
+      "group": "North",
+      "kind": "MEMBER",
+      "claims": [
+        {
+          "capability": "retail",
+          "source": "north",
+          "locator": "Sonamling, Leh",
+          "basis": "Consumer shop",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        }
+      ]
+    },
+    {
+      "id": "dharamshala",
+      "label": "Dharamshala Handicraft Cooperative",
+      "group": "North",
+      "kind": "MEMBER",
+      "claims": [
+        {
+          "capability": "retail",
+          "source": "dhasa",
+          "locator": "Dharamshala Handicraft Cooperative",
+          "basis": "Craft sales outlets",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "craft",
+          "source": "dhasa",
+          "locator": "Dharamshala Handicraft Cooperative",
+          "basis": "Handwoven carpets and tailoring",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        }
+      ]
+    },
+    {
+      "id": "choepheling",
+      "label": "Choepheling, Miao",
+      "group": "NorthEast",
+      "kind": "MEMBER",
+      "claims": [
+        {
+          "capability": "farm",
+          "source": "ne",
+          "locator": "Choepheling, Miao",
+          "basis": "Tea plantation",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "retail",
+          "source": "ne",
+          "locator": "Choepheling, Miao",
+          "basis": "Departmental and other retail units",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "craft",
+          "source": "ne",
+          "locator": "Choepheling, Miao",
+          "basis": "Handicraft centre",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "machinery",
+          "source": "ne",
+          "locator": "Choepheling, Miao",
+          "basis": "Tractor unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "workshop",
+          "source": "ne",
+          "locator": "Choepheling, Miao",
+          "basis": "Associated workshop",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "milling",
+          "source": "ne",
+          "locator": "Choepheling, Miao",
+          "basis": "Mill; unspecified type",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "lodging",
+          "source": "ne",
+          "locator": "Choepheling, Miao",
+          "basis": "Hotel",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        }
+      ]
+    },
+    {
+      "id": "tenzingang",
+      "label": "Tenzin-Gang",
+      "group": "NorthEast",
+      "kind": "MEMBER",
+      "claims": [
+        {
+          "capability": "farm",
+          "source": "ne",
+          "locator": "Tenzin-Gang",
+          "basis": "Apple and kiwi orchard",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "retail",
+          "source": "ne",
+          "locator": "Tenzin-Gang",
+          "basis": "General store",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "craft",
+          "source": "ne",
+          "locator": "Tenzin-Gang",
+          "basis": "Handicraft centre",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "milling",
+          "source": "ne",
+          "locator": "Tenzin-Gang",
+          "basis": "Flour mill",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "oil",
+          "source": "ne",
+          "locator": "Tenzin-Gang",
+          "basis": "Oil extraction",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "paper",
+          "source": "ne",
+          "locator": "Tenzin-Gang",
+          "basis": "Handmade paper unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "dairy",
+          "source": "ne",
+          "locator": "Tenzin-Gang",
+          "basis": "Dairy farm",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        }
+      ]
+    },
+    {
+      "id": "dargyeling",
+      "label": "Dargyeling, Tezu",
+      "group": "NorthEast",
+      "kind": "MEMBER",
+      "claims": [
+        {
+          "capability": "retail",
+          "source": "ne",
+          "locator": "Dargyeling, Tezu",
+          "basis": "General store and gift shop",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "machinery",
+          "source": "ne",
+          "locator": "Dargyeling, Tezu",
+          "basis": "Tractor unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "noodles",
+          "source": "ne",
+          "locator": "Dargyeling, Tezu",
+          "basis": "Noodle production unit",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        }
+      ]
+    },
+    {
+      "id": "kunphenling",
+      "label": "Kunphenling, Ravangla",
+      "group": "NorthEast",
+      "kind": "MEMBER",
+      "claims": [
+        {
+          "capability": "retail",
+          "source": "ne",
+          "locator": "Kunphenling, Ravangla",
+          "basis": "Consumer store and showroom",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "craft",
+          "source": "ne",
+          "locator": "Kunphenling, Ravangla",
+          "basis": "Carpet manufacture and weaving",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "training",
+          "source": "ne",
+          "locator": "Kunphenling, Ravangla",
+          "basis": "IT education centre",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        }
+      ]
+    },
+    {
+      "id": "tashiling",
+      "label": "Tashiling, Sonada",
+      "group": "NorthEast",
+      "kind": "MEMBER",
+      "claims": [
+        {
+          "capability": "rental",
+          "source": "ne",
+          "locator": "Tashiling, Sonada",
+          "basis": "Leases shops/quarters and community hall",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "lodging",
+          "source": "ne",
+          "locator": "Tashiling, Sonada",
+          "basis": "Guesthouse",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "dairy",
+          "source": "ne",
+          "locator": "Tashiling, Sonada",
+          "basis": "Dairy farm",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        }
+      ]
+    },
+    {
+      "id": "norbulingka",
+      "label": "Norbulingka Institute, Dharamshala",
+      "group": "LocalContext",
+      "kind": "OTHER_INSTITUTION",
+      "claims": [
+        {
+          "capability": "craft",
+          "source": "norbulingka",
+          "locator": "Norbulingka Institute, Dharamshala",
+          "basis": "Art studios, textiles, sculpture and wood craft",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "paper",
+          "source": "norbulingka",
+          "locator": "Norbulingka Institute, Dharamshala",
+          "basis": "Papermaking studio",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "print",
+          "source": "norbulingka",
+          "locator": "Norbulingka Institute, Dharamshala",
+          "basis": "Screen printing",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "training",
+          "source": "norbulingka",
+          "locator": "Norbulingka Institute, Dharamshala",
+          "basis": "Arts training and workshops",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        }
+      ]
+    },
+    {
+      "id": "lha",
+      "label": "Lha Charitable Trust, Dharamshala",
+      "group": "LocalContext",
+      "kind": "OTHER_INSTITUTION",
+      "claims": [
+        {
+          "capability": "training",
+          "source": "lha",
+          "locator": "Lha Charitable Trust, Dharamshala",
+          "basis": "Hospitality, bakery, carpentry, electrician and solar vocational courses; no worker availability inferred",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        }
+      ]
+    },
+    {
+      "id": "cudp",
+      "label": "Clean Upper Dharamsala Programme",
+      "group": "LocalContext",
+      "kind": "OTHER_INSTITUTION",
+      "claims": [
+        {
+          "capability": "paper_recovery",
+          "source": "cudp",
+          "locator": "Clean Upper Dharamsala Programme",
+          "basis": "Waste paper recovery into stationery and boxes",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        }
+      ]
+    },
+    {
+      "id": "ftci-delhi",
+      "label": "FTCI Delhi export unit",
+      "group": "FederationChannel",
+      "kind": "FEDERATION_UNIT",
+      "claims": [
+        {
+          "capability": "export",
+          "source": "units",
+          "locator": "FTCI Delhi export unit",
+          "basis": "Marketing channel lists food, ritual goods, incense, noodles and accessories",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        }
+      ]
+    },
+    {
+      "id": "ftci-bylakuppe",
+      "label": "FTCI Bylakuppe branch",
+      "group": "FederationChannel",
+      "kind": "FEDERATION_UNIT",
+      "claims": [
+        {
+          "capability": "incense",
+          "source": "units",
+          "locator": "FTCI Bylakuppe branch",
+          "basis": "Incense manufacturing and wholesale",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        },
+        {
+          "capability": "lodging",
+          "source": "units",
+          "locator": "FTCI Bylakuppe branch",
+          "basis": "Hotel operations",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        }
+      ]
+    },
+    {
+      "id": "ftci-hotels",
+      "label": "FTCI accommodation booking channel",
+      "group": "FederationChannel",
+      "kind": "FEDERATION_CHANNEL",
+      "claims": [
+        {
+          "capability": "booking",
+          "source": "hotels",
+          "locator": "FTCI accommodation booking channel",
+          "basis": "Direct booking requests for multiple federation hospitality properties",
+          "standing": "PUBLISHER_REPORTED",
+          "asOf": null,
+          "availability": null,
+          "quantity": null,
+          "permission": "NOT_OBTAINED"
+        }
+      ]
+    }
+  ],
+  "sourceCautions": [
+    {
+      "source": "oldcentral",
+      "note": "Older profile describes Odisha activities including noodles and milk processing, not in selected central profile; older Dharamshala headcounts and dates differ. Do not silently combine or infer cessation."
+    },
+    {
+      "source": "ne",
+      "note": "Tenzin-Gang declared number of units disagrees with enumerated units. Counts are distinct coded institution-category pairs, not equipment or unit totals."
+    }
+  ],
+  "realBenefitStatus": "NOT_ESTABLISHED"
+}

@@ -1,0 +1,46 @@
+{
+  "mode": "SYNTHETIC_ACTUAL_MODULES_HTTP",
+  "passed": 23,
+  "checks": [
+    "initial browser page has three views, explicit synthetic notice, no current amounts",
+    "origin and token checks reject direct posts",
+    "unknown extra fields and fractional quantity rejected",
+    "need recorded before evaluation and historical export retains intent",
+    "stale form cannot evaluate or duplicate intake",
+    "qualified original quote and stress displayed separately from outcome",
+    "direct authorization cannot bypass approvals",
+    "duplicate approval rejected; supplier only after all four choices",
+    "adverse observation accepted but accounting unavailable before synchronization",
+    "synchronized adverse outcome requires separate accounting review",
+    "actual full accounting displayed with losses, outstanding amount and unsettled remedy",
+    "unimported dispute suppresses old current result immediately",
+    "imported dispute suppresses current result and retains historical receipt",
+    "corrected accepted outcome cannot reuse earlier accounting",
+    "fresh corrected accounting and original adverse receipt both retained",
+    "duplicate sync and repeat accounting reject without replacing records",
+    "no group offer retains five kg and hides approval forms",
+    "zero requests retained as opt-out",
+    "positive base but negative stress blocks server and visible approval",
+    "participant decline revokes proposal",
+    "authorized participant withdrawal cannot create delivery",
+    "short delivery cannot produce comparable full accounting",
+    "body bound and host guard reject without intake"
+  ],
+  "cases": {
+    "qualifiedKg": 50,
+    "adverse": {
+      "differencePaise": 7200,
+      "outstandingPaise": 58100,
+      "losses": [
+        -2700,
+        -1200
+      ],
+      "settledPaise": 0
+    },
+    "correctedDifferencePaise": 18200,
+    "noOfferRequestedKg": 5,
+    "blockedRequestedKg": 20
+  },
+  "realBenefitStatus": "NOT_ESTABLISHED",
+  "actionAuthority": "NONE"
+}

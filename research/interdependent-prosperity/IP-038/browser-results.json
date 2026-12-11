@@ -1,0 +1,8 @@
+{
+  "mode": "SYNTHETIC_CHROMIUM_LOCAL",
+  "status": "BLOCKED_BEFORE_NAVIGATION",
+  "passed": 0,
+  "reason": "Chromium page.goto returned net::ERR_BLOCKED_BY_ADMINISTRATOR at loopback HTTP URL",
+  "graphicalWorkflowQualified": false,
+  "realBenefitStatus": "NOT_ESTABLISHED"
+}

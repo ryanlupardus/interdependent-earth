@@ -1,0 +1,13 @@
+{
+  "mode": "SYNTHETIC_LOOPBACK_HTTP",
+  "checks": [
+    "origin rejects without recording intent",
+    "direct approval bypass rejects",
+    "interrupted review returns pending and no comparison",
+    "stale review and premature accounting reject",
+    "explicit recovery then separate accounting produces same modeled result",
+    "one dispute submission synchronizes and retains history"
+  ],
+  "passed": 6,
+  "realBenefitStatus": "NOT_ESTABLISHED"
+}

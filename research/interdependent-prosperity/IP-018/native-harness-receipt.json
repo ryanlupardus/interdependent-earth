@@ -1,0 +1,50 @@
+{
+  "nativeNode": "v22.16.0",
+  "platform": "linux",
+  "fixtureCommit": "0380ec537a6046ccd429c836ae44cf14db9e9974",
+  "fixtureNotOriginalCommit": true,
+  "results": [
+    {
+      "phase": "IP-006",
+      "status": "NATIVE_JSON_REPLAY_MATCH",
+      "sourceCommit": "0380ec537a6046ccd429c836ae44cf14db9e9974",
+      "files": {
+        "IP-006/test.cjs": "68b351f4de3a44a786c23da9dfe1b42ebbe3dbb8",
+        "IP-006/engine.cjs": "22d0963ed18c04cde22cd8b3ada4a9f8829f64e6",
+        "IP-006/fixture.cjs": "8b4fd7425ede03d3a5d64bac2e502fb55e40ed2b",
+        "IP-006/cli.cjs": "cb511a73c2a106d8678dea996fc3b9fda1a5d1c5",
+        "IP-006/results.json": "6d5163607152db3050f984ba55c8a367e81a3226"
+      },
+      "outputBlob": "6d5163607152db3050f984ba55c8a367e81a3226",
+      "retainedByteMatch": true,
+      "reportedChecks": 40,
+      "extra": [
+        "cli_demo",
+        "cli_plan",
+        "cli_reconcile",
+        "cli_invalid_exit"
+      ]
+    },
+    {
+      "phase": "IP-011",
+      "status": "NATIVE_JSON_REPLAY_MATCH",
+      "sourceCommit": "0380ec537a6046ccd429c836ae44cf14db9e9974",
+      "files": {
+        "IP-011/screen.cjs": "a169e6297e6af874bd198fac61baf3af5e2dba0b",
+        "IP-011/state-aggregate.json": "8af12444cd94b06aaef34f0c5db8653e4374ceae",
+        "IP-011/results.json": "97e7762f693190364d836a585701c4aed1e457cc"
+      },
+      "outputBlob": "97e7762f693190364d836a585701c4aed1e457cc",
+      "retainedByteMatch": true,
+      "reportedChecks": 47,
+      "extra": []
+    }
+  ],
+  "harnessChecks": {
+    "twoExactReplays": true,
+    "ignoresDirtyWorktree": true,
+    "missingPhaseFails": true,
+    "missingOriginalCommitFails": true
+  },
+  "scope": "Local fixture contains byte-identical transferred source/data and native outputs matching connector-reported Git blobs. Complete original repository commit unavailable."
+}

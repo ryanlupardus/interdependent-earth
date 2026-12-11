@@ -1,0 +1,22 @@
+{
+  "passed": 14,
+  "checks": [
+    "initial form and fictional disclaimer",
+    "offer rendered with exact projected difference",
+    "server rejects premature authorization",
+    "cross-origin action rejected",
+    "invalid form token rejected",
+    "authorization follows buyer and supplier choices",
+    "unreviewed observation suppresses comparison",
+    "reviewed result, individual loss and unpaid invoice visible",
+    "separate demo pin restores export",
+    "export has four journal rows, four choices and no private key",
+    "disputed outcome is suppressed",
+    "correction waits for acceptance",
+    "corrected outcome retains seven events",
+    "decline cancels and hides authorization"
+  ],
+  "transport": "native Node loopback HTTP",
+  "browserNavigation": "BLOCKED_BY_ADMINISTRATOR",
+  "realBenefitStatus": "NOT_ESTABLISHED"
+}

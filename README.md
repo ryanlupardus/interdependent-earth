@@ -21,6 +21,17 @@ Money is a claim on resources, not a substitute for them. Automation can expand 
 - [IEI-001: resource accounting](research/IEI-001.md) — first executable research component.
 - [Interactive calculator](docs/index.html) — open locally in a browser; suitable for GitHub Pages once enabled.
 
+## Interdependent Prosperity: 43 research phases
+
+The complementary research program now has a public historical snapshot covering IP-001–IP-043, from philosophical foundations and procurement economics to editable signed participation and accounting.
+
+- [Complete research index](research/interdependent-prosperity/INDEX.md) — every phase, evidence classification, finding and limitations.
+- [Integrated synthesis](research/interdependent-prosperity/SYNTHESIS.md) — connections between material access, productive capacity, economic cooperation, human agency and ecological limits.
+- [Publication and reproduction notes](research/interdependent-prosperity/PUBLICATION.md) — 296 exact imported files, provenance, nine intentional exclusions and integrity verification.
+- [Latest participant workspace](research/interdependent-prosperity/IP-043/README.md) — local, fictional reference application; not an operational service.
+
+All 43 phase reports are represented. The underlying research includes bounded public-source discovery and synthetic calculations; no actual economic benefit or community partnership has been established. IEI and IP identifiers remain distinct.
+
 ## First executable model: Earth Ledger
 
 Python 3.10+; standard library only. From the repository root:
@@ -39,12 +50,12 @@ The [retained example](results/global_illustration.json) is an arithmetic demons
 | Component | Purpose | Status |
 | --- | --- | --- |
 | Earth Ledger | Biophysical resource and infrastructure accounting | Initial arithmetic prototype |
-| Prosperity Atlas | Evidence on material access, tradeoffs and regional variation | Proposed |
-| Human Access Engine | Voluntary access coordination and shared infrastructure | Proposed here; existing work not imported or audited |
-| Interdependent Economy | Ownership, financing, incentives and transition pathways | Proposed |
+| Prosperity Atlas | Evidence on material access, tradeoffs and regional variation | Public capability mapping and state aggregate screen; regional resource model proposed |
+| Human Access Engine | Voluntary access coordination and shared infrastructure | Historical IP-012 and IP-043 synthetic prototypes published; operational qualification pending |
+| Interdependent Economy | Ownership, financing, incentives and transition pathways | Retained analytical and synthetic research; empirical evaluation pending |
 
 ## Contribute
 
 Start with [CONTRIBUTING.md](CONTRIBUTING.md). Corrections, counterexamples, negative findings and replication are welcome. No private or personal data should be contributed without permission. No community or institution is represented as a partner without consent.
 
-**Release status:** v0.1.0 public research draft. No global feasibility, real-world outcomes or partnerships have been established. See [publication checklist](PUBLICATION_CHECKLIST.md).
+**Release status:** v0.1.0 public research draft with IP-001–IP-043 research snapshot. No global feasibility, real-world outcomes or partnerships have been established. See [publication checklist](PUBLICATION_CHECKLIST.md).

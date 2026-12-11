@@ -1,0 +1,3 @@
+# IP-015 — Public research boundary
+
+The protocol, prior-art review, study-pack design, result report and retained QA receipts are public. Eight original case-bank, instrument/scorer, packet generator, example packet and test files are intentionally excluded to avoid disclosing assessment and answer-generating material. The old commands in the historical phase report cannot fully run from this public snapshot. No real participant data or responses exist in the retained research. Public descriptions should not be used as a ready-to-administer human assessment; an independently reviewed and redesigned instrument with appropriate permissions and ethics safeguards would be needed before any human study.

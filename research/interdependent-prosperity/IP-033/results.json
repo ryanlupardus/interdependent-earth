@@ -1,0 +1,64 @@
+{
+  "mode": "SYNTHETIC_ONLY",
+  "checks": [
+    "exact current proposal costs and membership match",
+    "no authorization before all choices",
+    "positive quote but stress failure blocks approval",
+    "single capacity-eligible offer blocks",
+    "no offer is not signed evidence",
+    "decline stops whole purchase",
+    "withdrawal before delivery blocks observation",
+    "unreviewed outcome not comparable",
+    "group gain does not conceal individual loss or unpaid invoice",
+    "dispute suppresses result and stale packet rejected",
+    "correction retains history and does not claim benefit",
+    "modified qualification proof rejected even if digest refreshed",
+    "substituted packet from another session rejected",
+    "short delivery abstains",
+    "unpaid alone not qualified",
+    "legacy bypass is rejected at wrapper verification boundary",
+    "local initial page warns fictional",
+    "blocked web offer hides approval",
+    "direct blocked HTTP action rejected",
+    "cross-origin rejected",
+    "invalid token rejected",
+    "qualified page shows stressed result",
+    "reviewed web page exposes adverse outcome",
+    "HTTP export verifies against separate demo pin",
+    "web correction retains seven events"
+  ],
+  "passed": 25,
+  "anchor": {
+    "kg": 50,
+    "basePaise": 18200,
+    "stressPaise": 12700,
+    "individualStressPaise": [
+      1750,
+      2700,
+      3650,
+      4600
+    ]
+  },
+  "adverse": {
+    "status": "ADVERSE_INDIVIDUAL_LOSS",
+    "groupDifferencePaise": 15200,
+    "individualLosses": [
+      {
+        "requestId": "R1",
+        "differencePaise": -700
+      }
+    ],
+    "allMarkedPaid": false,
+    "actualFullCostQualified": false,
+    "realBenefitStatus": "NOT_ESTABLISHED"
+  },
+  "corrected": {
+    "status": "POSITIVE_RECORDED_DIFFERENCE_ONLY",
+    "groupDifferencePaise": 18200,
+    "individualLosses": [],
+    "allMarkedPaid": true,
+    "actualFullCostQualified": false,
+    "realBenefitStatus": "NOT_ESTABLISHED"
+  },
+  "realBenefitStatus": "NOT_ESTABLISHED"
+}

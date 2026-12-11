@@ -1,0 +1,48 @@
+'use strict';
+function test(engine,fixture){
+const {plan,reconcile,allocate}=engine,copy=x=>JSON.parse(JSON.stringify(x)),out=[];function check(name,f){try{if(f()!==true)throw Error("assertion failed");out.push({name,pass:true})}catch(e){out.push({name,pass:false,error:String(e.message)})}}
+const I=fixture.input,R=fixture.record,p=plan(I),r=reconcile(I,R);
+const edit=(f)=>{const x=copy(I);f(x);return plan(x)},rec=f=>{const x=copy(R);f(x);return reconcile(I,x)},reason=(v,s)=>v.excluded?.some(x=>x.reason===s)??false;
+check("manual baseline",()=>p.proposal.baselinePaise===3630000);
+check("manual pooled cost",()=>p.proposal.groupPaise===3444000);
+check("manual savings",()=>p.proposal.savingsPaise===186000);
+check("quantity allocation",()=>JSON.stringify(p.proposal.lines.map(l=>l.sharedPaise))==="[3000,6000,9000]");
+check("remainder tie order",()=>JSON.stringify(allocate(2,[1,1,1],["C","A","B"]))==="[0,1,1]");
+check("allocation conservation wide integer",()=>allocate(9999999999,[100000,99999],["A","B"]).reduce((a,b)=>a+b,0)===9999999999);
+check("all buyer gains positive",()=>p.proposal.lines.every(l=>l.savingsPaise>0));
+check("missing evidence",()=>reason(edit(x=>x.groupQuotes[0].evidenceRef=""),"missing_or_invalid_text"));
+check("missing cost",()=>reason(edit(x=>delete x.groupQuotes[0].extra.freight),"missing_or_unknown_fields"));
+check("unknown field",()=>reason(edit(x=>x.groupQuotes[0].extra.magic=1),"missing_or_unknown_fields"));
+check("invalid quantity",()=>reason(edit(x=>x.requests[0].kg=1.5),"invalid_integer"));
+check("unsupported unit",()=>edit(x=>x.terms.unit="quintal").status==="INVALID_INPUT");
+check("terms mismatch",()=>reason(edit(x=>x.groupQuotes[0].terms.grade="B"),"terms_mismatch"));
+check("duplicate request",()=>edit(x=>x.requests[1].id=x.requests[0].id).reason==="duplicate_id");
+check("duplicate buyer",()=>edit(x=>x.requests[1].buyerId=x.requests[0].buyerId).reason==="duplicate_id");
+check("duplicate quote",()=>edit(x=>x.groupQuotes[0].id=x.requests[0].baseline.id).reason==="duplicate_id");
+check("expired quote",()=>reason(edit(x=>x.groupQuotes[0].validUntil="2026-12-08T09:30:00Z"),"expired_quote"));
+check("future quote",()=>reason(edit(x=>x.groupQuotes[0].issuedAt="2026-12-08T11:00:00Z"),"future_quote"));
+check("invalid calendar timestamp",()=>edit(x=>x.asOf="2026-02-30T10:00:00Z").reason==="invalid_utc_timestamp");
+check("capacity limits",()=>edit(x=>x.groupQuotes[0].maxKg=299).status==="ABSTAIN");
+check("minimum order",()=>edit(x=>{x.groupQuotes[0].minKg=601;x.groupQuotes[0].maxKg=700}).status==="ABSTAIN");
+check("nonconsent excluded",()=>!edit(x=>x.requests[0].optIn=false).proposal.requestIds.includes("R1"));
+check("protect buyer from loss",()=>!edit(x=>x.requests[0].groupExtraPaise=100000).proposal.requestIds.includes("R1"));
+check("no positive gain",()=>edit(x=>x.groupQuotes[0].unitPaise=7000).status==="ABSTAIN");
+check("reject public nonfirm quote",()=>reason(edit(x=>x.groupQuotes[0].firm=false),"not_firm_quote"));
+check("reject unsupported mode",()=>edit(x=>x.mode="LIVE").reason==="unsupported_mode");
+check("deterministic quote tie",()=>edit(x=>{const q=copy(x.groupQuotes[0]);q.id="A";x.groupQuotes.push(q)}).proposal.quoteId==="A");
+check("baseline scope",()=>reason(edit(x=>x.requests[0].baseline.buyerId="B2"),"quote_scope_mismatch"));
+check("actual hand calculation",()=>r.actualPaise===3450000&&r.observedVsBaselinePaise===180000&&r.planVariancePaise===6000);
+check("unpaid status retained",()=>r.allMarkedPaid===false&&r.lines[2].paymentStatus==="unpaid");
+check("missing approval",()=>rec(x=>x.outcomes[0].buyerApprovalRef="").status==="ABSTAIN");
+check("duplicate invoice",()=>rec(x=>x.outcomes[1].invoiceId=x.outcomes[0].invoiceId).reason==="duplicate_id");
+check("short delivery",()=>rec(x=>x.outcomes[0].fulfilledKg=99).reason==="noncomparable_fulfillment");
+check("actual terms mismatch",()=>rec(x=>x.outcomes[0].terms.deliveryDay="2026-12-16").reason==="actual_terms_mismatch");
+check("missing quality",()=>rec(x=>x.outcomes[0].qualityConfirmed=false).reason==="quality_not_confirmed");
+check("missing payment proof",()=>rec(x=>x.outcomes[0].paymentEvidenceRef=null).status==="ABSTAIN");
+check("substituted quote",()=>rec(x=>x.quoteId="G2").reason==="proposal_mismatch");
+check("missing invoice cost",()=>rec(x=>delete x.outcomes[0].costs.time).status==="ABSTAIN");
+check("actual negative gain retained",()=>rec(x=>x.outcomes[0].costs.replacement=300000).observedVsBaselinePaise<0);
+check("credit conservation",()=>edit(x=>{x.groupQuotes[0].extra.credits=3000}).proposal.groupPaise===3441000);
+return {tests:out,passed:out.filter(x=>x.pass).length,failed:out.filter(x=>!x.pass).length,proposal:p,reconciliation:r};
+}
+const e=require('./engine.cjs'),f=require('./fixture.cjs');const a=test(e,f()),b=test(e,f());if(JSON.stringify(a)!==JSON.stringify(b))throw Error('non deterministic');console.log(JSON.stringify(a,null,2));if(a.failed)process.exitCode=1;

@@ -1,0 +1,18 @@
+# IP-015 — Relational decision interface instrument QA
+
+2026-12-08. **FEASIBILITY_INSTRUMENT_CONSTRUCTED_AND_SOFTWARE_QA_PASSED / HUMAN_EFFECT_UNTESTED**.
+Parent IP-014 df098f6a7e6162f71e2b2591e344e6bcf39a1f97; protocol commit ca0588d98f8461a255797c4726e0573e478e1535 preceded construction. No authorized human trial, enrollment, simulated human responses, actual behavioral evidence, contact or economic action.
+
+## Output
+Four parallel conditions, four exposure cases (notebooks, meeting room, packaging, print), two shared novel transfer cases (maintenance consumables, workshop access). Four factual questions per case: 16 exposure and 8 transfer. Two offer orders x four rotations x four conditions = 32 variants. Identical transfer content by offer order and identical F/R fact set; R groups facts, F lists them. No grade for option choice. Scoring strictly synthetic QA; no human response analysis. Known facts, not shown and explicitly unverified remain distinct.
+
+## Instrument correction before any study
+Initial 31 checks passed at c888f468211448ee41a6b048e53550b536ee3009, but inspection revealed every exposure price difference was INR 100, the numeric answer was always second, and B cheaper in three of four. Revised E1 prices 1040/900 and E3 prices 970/1100, retained E2 700/800 and E4 850/750, rotated numerical answer positions across cases. Now A and B each cheaper in two exposure cases, three distinct price differences, all four answer positions represented for difference questions. Added three QA checks. This is a documented pre-participant item-design amendment to the original construction, not post-outcome adjustment. Initial artifacts retained in Git history. Further language, distractor and response-position evaluation needed.
+
+## Reproduction
+Run `node test.cjs` and `node packet.cjs R AB 0` with modern Node; no external dependencies. Final 34/34 named checks passed across all 32 variants in two identical executions. Read back exact source, case bank, output and four example packets at 2ab56d2cfab1100a5c69c939ee3c792476fb297c; test source reproduced output exactly, retained case bank matched, four CLI renders matched. Six additional exact-source/replay checks passed (verification.json). Mocked CommonJS and process/console, not native Node. No claim of validated comprehension questions, visual layout, independent psychometric review or research approval. All-correct/all-wrong/missing responses are mechanical QA fixtures, NOT simulated or observed participants.
+
+## Interpretation
+Existing research on information, choice, willful ignorance and decision aids supplies prior art and mixed/conditional effects (EVIDENCE). No efficacy estimated. Four-arm design and shared transfer questions isolate specific comparisons, but differences in text length/reading effort, question cues, ceiling effects, translations, familiarity and demand characteristics remain. The grouped interface changes headings and order together; no component effect claim. The examples are fictional; unit prices, case mix, keys, criteria, sample and completion thresholds authored without participant input. Example participant packets not field-ready until co-designed and independently pretested. No personal moral or compassion score.
+
+The critical research transition is from internal QA to authorized independent human assessment; do not extend the synthetic exercise into claims about human behavior. IP-009 partner gate remains outstanding. STUDY-PACK specifies staged feasibility, provisional N=48, descriptive metrics and later primary contrast, rough power sensitivity only. No actual field research or contacts. Do not recruit or send materials without explicit authorization and approval.

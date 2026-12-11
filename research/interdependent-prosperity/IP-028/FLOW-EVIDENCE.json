@@ -1,0 +1,204 @@
+{
+  "version": "IP028-v1",
+  "retrieved": "2026-12-10",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.nyamdel.com/ftci-concludes-15th-cooperatives-annual-conference-in-dharamsala/",
+      "type": "institution_self_report",
+      "access": "INDEXED_DIRECT_OPEN_FAILED",
+      "publicationDate": null,
+      "period": "FY2025-26 profit; August 2026 conference",
+      "basis": "Reported INR 4,500,000 dividends to 15 members and INR 100,000 scholarship; mixed historical benefits assertion lacks disaggregation.",
+      "limits": "No accounts, individual payment records, origin of funds or onward spending."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.nyamdel.com/ftci-recognises-excellence-among-member-cooperative-societies-and-branches/",
+      "type": "institution_self_report",
+      "access": "INDEXED_DIRECT_OPEN_FAILED",
+      "publicationDate": null,
+      "period": "2026-08-30 ceremony",
+      "basis": "Two branch awards reported, INR 100,000 and INR 50,000.",
+      "limits": "Award not evidence of cash settlement; possible interunit accounting; not added to dividends or other benefits."
+    },
+    {
+      "id": "S3",
+      "url": "https://atws.in/25th-annual-conference-of-the-federation-of-tibetan-co-operatives-in-india-ltd-held-at-atws-dharamshala/",
+      "type": "institution_event_account",
+      "access": "INDEXED",
+      "publicationDate": "2026-08-31",
+      "period": "2026-08-27 to 2026-08-30",
+      "basis": "Member financial statements and activity reports for FY2025-26 reviewed; 2023 cooperative survey discussed.",
+      "limits": "Underlying reports and survey unavailable in reviewed public results."
+    },
+    {
+      "id": "S4",
+      "url": "https://link.springer.com/article/10.1007/s10460-026-10870-0",
+      "type": "qualitative_academic_study",
+      "access": "PAGE_TEXT",
+      "publicationDate": "2026-02-13",
+      "period": "Field visits Aug-Dec 2022 and May-Jun 2023; historical material",
+      "basis": "Dhondenling organic acreage trajectory and constraints; 45 semi-structured farmer interviews in 22 villages, purposive and snowball sampling.",
+      "limits": "Single principal settlement, retrospective histories, nonrepresentative sampling, approximate final acreage, no fresh Dec 2026 measurement."
+    },
+    {
+      "id": "S5",
+      "url": "https://journals.sagepub.com/doi/10.1177/02560909251322565",
+      "type": "qualitative_academic_study",
+      "access": "PAGE_TEXT",
+      "publicationDate": "2025-03-22",
+      "period": "2019-2021 fieldwork, Karnataka and Goa",
+      "basis": "Cross-community commerce and employment interdependence, alongside negotiation and conflict.",
+      "limits": "Qualitative, no monetary flow totals or current Dharamshala inference."
+    },
+    {
+      "id": "S6",
+      "url": "https://www.nyamdel.com/about/tibetan-co-operatives-in-india/3-in-central/",
+      "type": "institution_self_report",
+      "access": "PAGE_TEXT",
+      "publicationDate": null,
+      "period": "Profile contains March 2022 membership date; services undated",
+      "basis": "Phuntsokling lists agricultural input services, crop sales, equipment hire, storage, processing, credit and remittance services.",
+      "limits": "No volumes, prices, actual counterparty relationships or current availability."
+    },
+    {
+      "id": "S7",
+      "url": "https://neweconomics.org/2002/12/the-money-trail",
+      "type": "method_description",
+      "access": "INDEXED",
+      "publicationDate": "2002-12-01",
+      "period": "Method, not Tibetan data",
+      "basis": "NEF Local Multiplier 3 measures initial income and two rounds of local spending.",
+      "limits": "Descriptive expenditure tracing, not value added or welfare; need defined boundary and attributable amounts."
+    },
+    {
+      "id": "S8",
+      "url": "https://sardfund.org/initiation-workshop-on-institutional-development-index-data-management-idi-dm/",
+      "type": "institution_self_report",
+      "access": "INDEXED",
+      "publicationDate": "2025-01-10",
+      "period": "2025-01-08 to 2025-01-09",
+      "basis": "SARD/ICMA data-management workshop covering CTA digitization and departmental data responsibilities.",
+      "limits": "No current implementation or access confirmed."
+    },
+    {
+      "id": "S9",
+      "url": "https://sardfund.org/wp-content/uploads/2026/03/RFQ-PD-Annex-A-IDI-DM-1.pdf",
+      "type": "unqualified_document_pointer",
+      "access": "INDEXED_DIRECT_OPEN_AND_SCREENSHOT_FAILED",
+      "publicationDate": null,
+      "period": null,
+      "basis": "Search index points to an IDI-DM consultancy RFQ.",
+      "limits": "PDF could not be opened/rendered; details excluded from qualified conclusions. No current solicitation or award status inferred."
+    },
+    {
+      "id": "S10",
+      "url": "https://sardfund.org/Our%20Work/economic-livelihood-development/",
+      "type": "institution_self_report",
+      "access": "INDEXED",
+      "publicationDate": null,
+      "period": "Undated programme page",
+      "basis": "Existing farm extension app and livelihood programs identified.",
+      "limits": "No current app capabilities or use verified."
+    },
+    {
+      "id": "S11",
+      "url": "https://www.nyamdel.com/about/tibetan-co-operatives-in-india/5-in-south/dhondenling-kollegal/",
+      "type": "institution_self_report",
+      "access": "INDEXED",
+      "publicationDate": null,
+      "period": "Undated activity profile",
+      "basis": "Describes agricultural input, tractor/workshop, feeds, store and other services.",
+      "limits": "No current volumes or transaction records."
+    }
+  ],
+  "reportedAmounts": [
+    {
+      "id": "F1",
+      "source": "S1",
+      "kind": "dividend_distribution",
+      "amountINR": 4500000,
+      "recipientScope": "15 member societies",
+      "period": "FY2025-26 profit, Aug 2026 conference",
+      "standing": "REPORTED_NOT_RECONCILED",
+      "reusedFrom": "IP-009"
+    },
+    {
+      "id": "F2",
+      "source": "S1",
+      "kind": "education_scholarship_award",
+      "amountINR": 100000,
+      "recipientScope": "one recipient (identity omitted)",
+      "period": "FY2025-26 profit, Aug 2026 conference",
+      "standing": "REPORTED_AWARD_NOT_PAYMENT_VERIFIED"
+    },
+    {
+      "id": "F3",
+      "source": "S2",
+      "kind": "branch_award",
+      "amountINR": 100000,
+      "recipientScope": "FTCI Bylakuppe branch",
+      "period": "2026-08-30",
+      "standing": "REPORTED_AWARD_NOT_PAYMENT_VERIFIED"
+    },
+    {
+      "id": "F4",
+      "source": "S2",
+      "kind": "branch_award",
+      "amountINR": 50000,
+      "recipientScope": "Hotel Tibet Dharamshala",
+      "period": "2026-08-30",
+      "standing": "REPORTED_AWARD_NOT_PAYMENT_VERIFIED"
+    }
+  ],
+  "historicalCase": {
+    "source": "S4",
+    "site": "Dhondenling",
+    "studyPublished": "2026-02-13",
+    "fieldwork": "2022-2023",
+    "farmerInterviews": 45,
+    "organicCultivation": [
+      {
+        "stage": "initial",
+        "acres": 100,
+        "year": null
+      },
+      {
+        "stage": "expanded peak in account",
+        "acres": 500,
+        "year": null
+      },
+      {
+        "stage": "2009",
+        "acres": 54,
+        "year": 2009
+      },
+      {
+        "stage": "study account approximate remaining",
+        "acres": 11,
+        "year": null
+      }
+    ],
+    "calculations": {
+      "peakTo2009DeclinePercent": 89.2,
+      "peakToStudyApproxDeclinePercent": 97.8,
+      "studyApproxShareOfPeakPercent": 2.2,
+      "initialToPeakRatio": 5
+    },
+    "causalEffect": null,
+    "monetaryLossINR": null
+  },
+  "financialAdmission": {
+    "independentlyReconciledTransactions": 0,
+    "initialIncomeForDefinedCirculationCohortINR": null,
+    "attributableFirstRoundSpendingINR": null,
+    "attributableSecondRoundSpendingINR": null,
+    "localMultiplier3": null,
+    "externalExpenseINR": null,
+    "networkRetainedWealthINR": null,
+    "actualIncrementalBenefitINR": null,
+    "status": "NOT_IDENTIFIED",
+    "reason": "No consolidated accounts and matched spending data under a fixed boundary; reported amounts overlap possible organizational scopes and are not a closed flow cohort."
+  }
+}

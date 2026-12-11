@@ -1,0 +1,963 @@
+{
+  "seed": 12082026,
+  "instances": 320,
+  "checks": 880275,
+  "summary": {
+    "efficient": {
+      "individual_price": {
+        "meanBuyer": 965.6875,
+        "meanSurplus": 1426.3625,
+        "meanIncumbentLoss": 1265.625,
+        "active": 80,
+        "negative": 0,
+        "missing": 8,
+        "positive": 80
+      },
+      "single_pool": {
+        "meanBuyer": 963.825,
+        "meanSurplus": 1214.775,
+        "meanIncumbentLoss": 875.9125,
+        "active": 80,
+        "negative": 0,
+        "missing": 4,
+        "positive": 80
+      },
+      "multi_pool_price": {
+        "meanBuyer": 1326.075,
+        "meanSurplus": 1716.3375,
+        "meanIncumbentLoss": 1340.3625,
+        "active": 80,
+        "negative": 0,
+        "missing": 8,
+        "positive": 80
+      },
+      "relational_surplus": {
+        "meanBuyer": 1145.35,
+        "meanSurplus": 1913.225,
+        "meanIncumbentLoss": 1357.775,
+        "active": 80,
+        "negative": 0,
+        "missing": 0,
+        "positive": 80
+      },
+      "comparison": {
+        "meanSurplusDifference": 196.8875,
+        "meanBuyerSavingsSacrificed": 180.725,
+        "relationalLowerSurplus": 3,
+        "relationalHigherSurplus": 63
+      }
+    },
+    "transfer_risk": {
+      "individual_price": {
+        "meanBuyer": 713.4375,
+        "meanSurplus": -1007.0625,
+        "meanIncumbentLoss": 2193.6875,
+        "active": 78,
+        "negative": 76,
+        "missing": 2,
+        "positive": 2
+      },
+      "single_pool": {
+        "meanBuyer": 707.6875,
+        "meanSurplus": -508.6375,
+        "meanIncumbentLoss": 1532.1,
+        "active": 79,
+        "negative": 78,
+        "missing": 3,
+        "positive": 1
+      },
+      "multi_pool_price": {
+        "meanBuyer": 960.5375,
+        "meanSurplus": -920.4875,
+        "meanIncumbentLoss": 2373.3125,
+        "active": 80,
+        "negative": 79,
+        "missing": 3,
+        "positive": 1
+      },
+      "relational_surplus": {
+        "meanBuyer": 32.2375,
+        "meanSurplus": 3.725,
+        "meanIncumbentLoss": 47.4125,
+        "active": 4,
+        "negative": 0,
+        "missing": 0,
+        "positive": 4
+      },
+      "comparison": {
+        "meanSurplusDifference": 924.2125,
+        "meanBuyerSavingsSacrificed": 928.3,
+        "relationalLowerSurplus": 0,
+        "relationalHigherSurplus": 80
+      }
+    },
+    "expensive_coordination": {
+      "individual_price": {
+        "meanBuyer": 94.4,
+        "meanSurplus": 153.5125,
+        "meanIncumbentLoss": 309.1125,
+        "active": 23,
+        "negative": 1,
+        "missing": 2,
+        "positive": 22
+      },
+      "single_pool": {
+        "meanBuyer": 210.725,
+        "meanSurplus": 222.2125,
+        "meanIncumbentLoss": 457.1125,
+        "active": 42,
+        "negative": 10,
+        "missing": 2,
+        "positive": 32
+      },
+      "multi_pool_price": {
+        "meanBuyer": 317.7375,
+        "meanSurplus": 382.325,
+        "meanIncumbentLoss": 717.2375,
+        "active": 49,
+        "negative": 5,
+        "missing": 2,
+        "positive": 44
+      },
+      "relational_surplus": {
+        "meanBuyer": 235.9375,
+        "meanSurplus": 469.8125,
+        "meanIncumbentLoss": 644.9875,
+        "active": 42,
+        "negative": 0,
+        "missing": 0,
+        "positive": 42
+      },
+      "comparison": {
+        "meanSurplusDifference": 87.4875,
+        "meanBuyerSavingsSacrificed": 81.8,
+        "relationalLowerSurplus": 2,
+        "relationalHigherSurplus": 31
+      }
+    },
+    "incomplete_evidence": {
+      "individual_price": {
+        "meanBuyer": 1048.65,
+        "meanSurplus": 1283.475,
+        "meanIncumbentLoss": 1317.7,
+        "active": 79,
+        "negative": 0,
+        "missing": 78,
+        "positive": 79
+      },
+      "single_pool": {
+        "meanBuyer": 1002.5875,
+        "meanSurplus": 1082.6875,
+        "meanIncumbentLoss": 841.15,
+        "active": 80,
+        "negative": 0,
+        "missing": 67,
+        "positive": 80
+      },
+      "multi_pool_price": {
+        "meanBuyer": 1394.5625,
+        "meanSurplus": 1579.575,
+        "meanIncumbentLoss": 1373.725,
+        "active": 80,
+        "negative": 0,
+        "missing": 80,
+        "positive": 80
+      },
+      "relational_surplus": {
+        "meanBuyer": 844.85,
+        "meanSurplus": 1200.4125,
+        "meanIncumbentLoss": 985.8625,
+        "active": 79,
+        "negative": 0,
+        "missing": 0,
+        "positive": 79
+      },
+      "comparison": {
+        "meanSurplusDifference": -379.1625,
+        "meanBuyerSavingsSacrificed": 549.7125,
+        "relationalLowerSurplus": 63,
+        "relationalHigherSurplus": 17
+      }
+    }
+  },
+  "fixtures": [
+    {
+      "input": {
+        "id": "adversarial",
+        "regime": "fixture",
+        "buyers": [
+          {
+            "q": 10,
+            "price": 1000,
+            "incMargin": 400
+          },
+          {
+            "q": 10,
+            "price": 1000,
+            "incMargin": 100
+          },
+          {
+            "q": 10,
+            "price": 1000,
+            "incMargin": 100
+          },
+          {
+            "q": 10,
+            "price": 1000,
+            "incMargin": 100
+          },
+          {
+            "q": 10,
+            "price": 1000,
+            "incMargin": 100
+          }
+        ],
+        "suppliers": [
+          {
+            "capacity": 10,
+            "unitPrice": 80,
+            "variable": 60,
+            "dispatch": 10,
+            "discount": 0,
+            "threshold": 100
+          },
+          {
+            "capacity": 0,
+            "unitPrice": 100,
+            "variable": 90,
+            "dispatch": 10,
+            "discount": 0,
+            "threshold": 100
+          },
+          {
+            "capacity": 0,
+            "unitPrice": 100,
+            "variable": 90,
+            "dispatch": 10,
+            "discount": 0,
+            "threshold": 100
+          }
+        ],
+        "edges": [
+          [
+            {
+              "compatible": true,
+              "evidence": true
+            },
+            {
+              "compatible": false,
+              "evidence": true
+            },
+            {
+              "compatible": false,
+              "evidence": true
+            }
+          ],
+          [
+            {
+              "compatible": false,
+              "evidence": true
+            },
+            {
+              "compatible": false,
+              "evidence": true
+            },
+            {
+              "compatible": false,
+              "evidence": true
+            }
+          ],
+          [
+            {
+              "compatible": false,
+              "evidence": true
+            },
+            {
+              "compatible": false,
+              "evidence": true
+            },
+            {
+              "compatible": false,
+              "evidence": true
+            }
+          ],
+          [
+            {
+              "compatible": false,
+              "evidence": true
+            },
+            {
+              "compatible": false,
+              "evidence": true
+            },
+            {
+              "compatible": false,
+              "evidence": true
+            }
+          ],
+          [
+            {
+              "compatible": false,
+              "evidence": true
+            },
+            {
+              "compatible": false,
+              "evidence": true
+            },
+            {
+              "compatible": false,
+              "evidence": true
+            }
+          ]
+        ],
+        "fixed": 10,
+        "perBuyer": 10
+      },
+      "outcomes": {
+        "individual_price": {
+          "assignment": [
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "active": 1,
+          "B": 180,
+          "S": 190,
+          "L": 400,
+          "W": -30,
+          "fee": 20,
+          "missing": 0,
+          "buyerSavings": [
+            180,
+            0,
+            0,
+            0,
+            0
+          ],
+          "supplierMargins": [
+            190,
+            0,
+            0
+          ],
+          "compensationCeiling": 370,
+          "uncoveredLoss": 30,
+          "feasible": 2
+        },
+        "single_pool": {
+          "assignment": [
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "active": 1,
+          "B": 180,
+          "S": 190,
+          "L": 400,
+          "W": -30,
+          "fee": 20,
+          "missing": 0,
+          "buyerSavings": [
+            180,
+            0,
+            0,
+            0,
+            0
+          ],
+          "supplierMargins": [
+            190,
+            0,
+            0
+          ],
+          "compensationCeiling": 370,
+          "uncoveredLoss": 30,
+          "feasible": 2
+        },
+        "multi_pool_price": {
+          "assignment": [
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "active": 1,
+          "B": 180,
+          "S": 190,
+          "L": 400,
+          "W": -30,
+          "fee": 20,
+          "missing": 0,
+          "buyerSavings": [
+            180,
+            0,
+            0,
+            0,
+            0
+          ],
+          "supplierMargins": [
+            190,
+            0,
+            0
+          ],
+          "compensationCeiling": 370,
+          "uncoveredLoss": 30,
+          "feasible": 2
+        },
+        "relational_surplus": {
+          "assignment": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "active": 0,
+          "B": 0,
+          "S": 0,
+          "L": 0,
+          "W": 0,
+          "fee": 0,
+          "missing": 0,
+          "buyerSavings": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "supplierMargins": [
+            0,
+            0,
+            0
+          ],
+          "compensationCeiling": 0,
+          "uncoveredLoss": 0,
+          "feasible": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "id": "adversarial",
+        "regime": "fixture",
+        "buyers": [
+          {
+            "q": 10,
+            "price": 1000,
+            "incMargin": 100
+          },
+          {
+            "q": 10,
+            "price": 1000,
+            "incMargin": 100
+          },
+          {
+            "q": 10,
+            "price": 1000,
+            "incMargin": 100
+          },
+          {
+            "q": 10,
+            "price": 1000,
+            "incMargin": 100
+          },
+          {
+            "q": 10,
+            "price": 1000,
+            "incMargin": 100
+          }
+        ],
+        "suppliers": [
+          {
+            "capacity": 10,
+            "unitPrice": 80,
+            "variable": 60,
+            "dispatch": 10,
+            "discount": 0,
+            "threshold": 100
+          },
+          {
+            "capacity": 0,
+            "unitPrice": 100,
+            "variable": 90,
+            "dispatch": 10,
+            "discount": 0,
+            "threshold": 100
+          },
+          {
+            "capacity": 0,
+            "unitPrice": 100,
+            "variable": 90,
+            "dispatch": 10,
+            "discount": 0,
+            "threshold": 100
+          }
+        ],
+        "edges": [
+          [
+            {
+              "compatible": true,
+              "evidence": false
+            },
+            {
+              "compatible": false,
+              "evidence": false
+            },
+            {
+              "compatible": false,
+              "evidence": false
+            }
+          ],
+          [
+            {
+              "compatible": false,
+              "evidence": false
+            },
+            {
+              "compatible": false,
+              "evidence": false
+            },
+            {
+              "compatible": false,
+              "evidence": false
+            }
+          ],
+          [
+            {
+              "compatible": false,
+              "evidence": false
+            },
+            {
+              "compatible": false,
+              "evidence": false
+            },
+            {
+              "compatible": false,
+              "evidence": false
+            }
+          ],
+          [
+            {
+              "compatible": false,
+              "evidence": false
+            },
+            {
+              "compatible": false,
+              "evidence": false
+            },
+            {
+              "compatible": false,
+              "evidence": false
+            }
+          ],
+          [
+            {
+              "compatible": false,
+              "evidence": false
+            },
+            {
+              "compatible": false,
+              "evidence": false
+            },
+            {
+              "compatible": false,
+              "evidence": false
+            }
+          ]
+        ],
+        "fixed": 10,
+        "perBuyer": 10
+      },
+      "outcomes": {
+        "individual_price": {
+          "assignment": [
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "active": 1,
+          "B": 180,
+          "S": 190,
+          "L": 100,
+          "W": 270,
+          "fee": 20,
+          "missing": 1,
+          "buyerSavings": [
+            180,
+            0,
+            0,
+            0,
+            0
+          ],
+          "supplierMargins": [
+            190,
+            0,
+            0
+          ],
+          "compensationCeiling": 100,
+          "uncoveredLoss": 0,
+          "feasible": 2
+        },
+        "single_pool": {
+          "assignment": [
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "active": 1,
+          "B": 180,
+          "S": 190,
+          "L": 100,
+          "W": 270,
+          "fee": 20,
+          "missing": 1,
+          "buyerSavings": [
+            180,
+            0,
+            0,
+            0,
+            0
+          ],
+          "supplierMargins": [
+            190,
+            0,
+            0
+          ],
+          "compensationCeiling": 100,
+          "uncoveredLoss": 0,
+          "feasible": 2
+        },
+        "multi_pool_price": {
+          "assignment": [
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "active": 1,
+          "B": 180,
+          "S": 190,
+          "L": 100,
+          "W": 270,
+          "fee": 20,
+          "missing": 1,
+          "buyerSavings": [
+            180,
+            0,
+            0,
+            0,
+            0
+          ],
+          "supplierMargins": [
+            190,
+            0,
+            0
+          ],
+          "compensationCeiling": 100,
+          "uncoveredLoss": 0,
+          "feasible": 2
+        },
+        "relational_surplus": {
+          "assignment": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "active": 0,
+          "B": 0,
+          "S": 0,
+          "L": 0,
+          "W": 0,
+          "fee": 0,
+          "missing": 0,
+          "buyerSavings": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "supplierMargins": [
+            0,
+            0,
+            0
+          ],
+          "compensationCeiling": 0,
+          "uncoveredLoss": 0,
+          "feasible": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "id": "adversarial",
+        "regime": "fixture",
+        "buyers": [
+          {
+            "q": 10,
+            "price": 1000,
+            "incMargin": 100
+          },
+          {
+            "q": 10,
+            "price": 1000,
+            "incMargin": 100
+          },
+          {
+            "q": 10,
+            "price": 1000,
+            "incMargin": 100
+          },
+          {
+            "q": 10,
+            "price": 1000,
+            "incMargin": 100
+          },
+          {
+            "q": 10,
+            "price": 1000,
+            "incMargin": 100
+          }
+        ],
+        "suppliers": [
+          {
+            "capacity": 10,
+            "unitPrice": 80,
+            "variable": 60,
+            "dispatch": 10,
+            "discount": 0,
+            "threshold": 100
+          },
+          {
+            "capacity": 0,
+            "unitPrice": 100,
+            "variable": 90,
+            "dispatch": 10,
+            "discount": 0,
+            "threshold": 100
+          },
+          {
+            "capacity": 0,
+            "unitPrice": 100,
+            "variable": 90,
+            "dispatch": 10,
+            "discount": 0,
+            "threshold": 100
+          }
+        ],
+        "edges": [
+          [
+            {
+              "compatible": true,
+              "evidence": true
+            },
+            {
+              "compatible": false,
+              "evidence": true
+            },
+            {
+              "compatible": false,
+              "evidence": true
+            }
+          ],
+          [
+            {
+              "compatible": false,
+              "evidence": true
+            },
+            {
+              "compatible": false,
+              "evidence": true
+            },
+            {
+              "compatible": false,
+              "evidence": true
+            }
+          ],
+          [
+            {
+              "compatible": false,
+              "evidence": true
+            },
+            {
+              "compatible": false,
+              "evidence": true
+            },
+            {
+              "compatible": false,
+              "evidence": true
+            }
+          ],
+          [
+            {
+              "compatible": false,
+              "evidence": true
+            },
+            {
+              "compatible": false,
+              "evidence": true
+            },
+            {
+              "compatible": false,
+              "evidence": true
+            }
+          ],
+          [
+            {
+              "compatible": false,
+              "evidence": true
+            },
+            {
+              "compatible": false,
+              "evidence": true
+            },
+            {
+              "compatible": false,
+              "evidence": true
+            }
+          ]
+        ],
+        "fixed": 10,
+        "perBuyer": 10
+      },
+      "outcomes": {
+        "individual_price": {
+          "assignment": [
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "active": 1,
+          "B": 180,
+          "S": 190,
+          "L": 100,
+          "W": 270,
+          "fee": 20,
+          "missing": 0,
+          "buyerSavings": [
+            180,
+            0,
+            0,
+            0,
+            0
+          ],
+          "supplierMargins": [
+            190,
+            0,
+            0
+          ],
+          "compensationCeiling": 100,
+          "uncoveredLoss": 0,
+          "feasible": 2
+        },
+        "single_pool": {
+          "assignment": [
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "active": 1,
+          "B": 180,
+          "S": 190,
+          "L": 100,
+          "W": 270,
+          "fee": 20,
+          "missing": 0,
+          "buyerSavings": [
+            180,
+            0,
+            0,
+            0,
+            0
+          ],
+          "supplierMargins": [
+            190,
+            0,
+            0
+          ],
+          "compensationCeiling": 100,
+          "uncoveredLoss": 0,
+          "feasible": 2
+        },
+        "multi_pool_price": {
+          "assignment": [
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "active": 1,
+          "B": 180,
+          "S": 190,
+          "L": 100,
+          "W": 270,
+          "fee": 20,
+          "missing": 0,
+          "buyerSavings": [
+            180,
+            0,
+            0,
+            0,
+            0
+          ],
+          "supplierMargins": [
+            190,
+            0,
+            0
+          ],
+          "compensationCeiling": 100,
+          "uncoveredLoss": 0,
+          "feasible": 2
+        },
+        "relational_surplus": {
+          "assignment": [
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "active": 1,
+          "B": 180,
+          "S": 190,
+          "L": 100,
+          "W": 270,
+          "fee": 20,
+          "missing": 0,
+          "buyerSavings": [
+            180,
+            0,
+            0,
+            0,
+            0
+          ],
+          "supplierMargins": [
+            190,
+            0,
+            0
+          ],
+          "compensationCeiling": 100,
+          "uncoveredLoss": 0,
+          "feasible": 2
+        }
+      }
+    }
+  ],
+  "deterministicReplay": true
+}

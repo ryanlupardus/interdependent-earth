@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Interdependent Prosperity | IP-006 demo</title>
+<style>
+:root{font:16px/1.55 system-ui,sans-serif;color:#203332;background:#f3f6f4}body{max-width:860px;margin:0 auto;padding:24px}h1{font-size:clamp(1.6rem,5vw,2.3rem);line-height:1.2;margin:12px 0}h2{font-size:1.15rem;margin:0 0 12px}p{margin:8px 0 12px}.kicker{color:#38665f;letter-spacing:.08em;font-size:.8rem;font-weight:700}.panel{background:white;border:1px solid #d8e4df;border-radius:12px;padding:20px;margin:16px 0}.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}label{display:block;font-size:.88rem;font-weight:600}input[type=number]{display:block;width:100%;box-sizing:border-box;font:inherit;border:1px solid #a5b8b1;border-radius:6px;padding:8px;margin-top:4px;background:white;color:#203332}button{font:inherit;border:1px solid #28645a;border-radius:6px;background:#28645a;color:white;padding:9px 14px;cursor:pointer}button:focus,input:focus{outline:3px solid #7eb3a8;outline-offset:2px}.small{font-size:.84rem;color:#48605a}.metric{font-size:1.7rem;font-weight:700;margin:5px 0}.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}th,td{padding:8px;border-bottom:1px solid #dde5e1}th:first-child,td:first-child{text-align:left}th{font-size:.85rem}.checks{display:flex;gap:16px;flex-wrap:wrap;margin:10px 0}.checks label{font-weight:400}.status{font-weight:650;color:#28645a}.notice{border-left:3px solid #ad8544;padding-left:12px;color:#594c36}.negative{color:#9c442b}pre{white-space:pre-wrap;word-break:break-word;font-size:.8rem}footer{margin:20px 0;color:#48605a;font-size:.85rem}
+</style></head>
+<body>
+<div class="kicker">INTERDEPENDENT PROSPERITY · IP-006</div>
+<h1>What could we save by purchasing together?</h1>
+<p>An offline demonstration of voluntary cooperative purchasing using fictional institutions. Compare the total cost of separate rice purchases with a shared purchase. No real prices, personal data, transactions, or financial services.</p>
+<section class="panel" aria-labelledby="inputs"><h2 id="inputs">Change the scenario</h2><div class="form">
+<label>Individual price (INR/kg)<input id="individual" type="number" min="1" max="10000" step="1" value="60"></label>
+<label>Group price (INR/kg)<input id="group" type="number" min="1" max="10000" step="1" value="57"></label>
+<label>Common transport (INR)<input id="freight" type="number" min="0" max="100000" step="1" value="120"></label>
+<label>Common coordination (INR)<input id="coord" type="number" min="0" max="100000" step="1" value="60"></label>
+<label>Group capacity (kg)<input id="capacity" type="number" min="1" max="100000" step="1" value="600"></label>
+<label>Individual group handling (INR/buyer)<input id="handling" type="number" min="0" max="100000" step="1" value="20"></label></div>
+<p class="small">Each separate purchase also has INR 100 in additional costs. Demand is fixed at 100, 200 and 300 kg; the engine may choose a subset if beneficial.</p>
+<div class="checks"><label><input type="checkbox" id="a" checked> A opts in</label><label><input type="checkbox" id="b" checked> B opts in</label><label><input type="checkbox" id="c" checked> C opts in</label><label><input type="checkbox" id="firm" checked> Group quote is firm</label></div>
+<button id="reset" type="button">Reset example</button></section>
+<section class="panel" aria-live="polite"><h2>Advisory result</h2><div id="status" class="status"></div><div id="metric" class="metric"></div><p id="details"></p><div class="tablewrap"><table id="table"><thead><tr><th>Buyer</th><th>Quantity (kg)</th><th>Baseline</th><th>Group cost</th><th>Savings</th></tr></thead><tbody id="lines"></tbody></table></div><p id="excluded" class="small"></p><p id="counts" class="small"></p><p class="notice">A lower price does not demonstrate fair supplier margins, human well-being or environmental benefit. An advisory proposal is not an accepted order. Participants may decline; actual results require delivery and invoice evidence.</p></section>
+<section class="panel"><h2>Reconciliation example (fixed original scenario)</h2><p>After the modeled purchase, a replacement expense of INR 60 reduces the projected INR 1,860 saving to an observed cost difference of INR 1,800. One invoice is unpaid. No real transactions are represented.</p><p id="reconcile"></p></section>
+<footer>Runs entirely in the browser with no external dependencies, network requests, storage or tracking. Synthetic demonstration, not production software. Source: IP-006 engine and fixture.</footer>
+<script>
+'use strict';
+function makeEngine(){
+"use strict";
+const LIMIT=1000000000, C=["tax","freight","handling","storage","coordination","time","replacement","credits"], T=["item","grade","unit","deliveryPoint","deliveryDay","paymentTerms","returnTerms"];
+const sum=a=>a.reduce((s,v)=>s+v,0), cmp=(a,b)=>a<b?-1:a>b?1:0;
+function fail(s){throw Error(s)}
+function shape(x,keys){if(!x||typeof x!=="object"||Array.isArray(x)||Object.keys(x).length!==keys.length||keys.some(k=>!Object.prototype.hasOwnProperty.call(x,k)))fail("missing_or_unknown_fields");}
+function str(x){if(typeof x!=="string"||!x.trim()||x.length>160)fail("missing_or_invalid_text");return x}
+function id(x){if(typeof x!=="string"||!/^[A-Za-z0-9_-]{1,60}$/.test(x))fail("invalid_id");return x}
+function num(x,min=0,max=LIMIT){if(!Number.isSafeInteger(x)||x<min||x>max)fail("invalid_integer");return x}
+function iso(x){if(typeof x!=="string"||!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(x))fail("invalid_utc_timestamp");const n=Date.parse(x);if(!Number.isFinite(n)||new Date(n).toISOString()!==x.replace("Z",".000Z"))fail("invalid_utc_timestamp");return n}
+function day(x){if(typeof x!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(x))fail("invalid_delivery_day");iso(x+"T00:00:00Z");return x}
+function terms(x){shape(x,T);T.forEach(k=>str(x[k]));if(x.unit!=="kg")fail("unsupported_unit");day(x.deliveryDay);return x}
+function equal(a,b){return T.every(k=>a[k]===b[k])}
+function costs(x,actual=false){shape(x,actual?["item",...C]:C);for(const v of Object.values(x))num(v);const total=sum(Object.entries(x).map(([k,v])=>k==="credits"?-v:v));if(total<0)fail("negative_net_cost");return total}
+function distinct(a){if(new Set(a).size!==a.length)fail("duplicate_id")}
+function attempt(f){try{return {value:f()}}catch(e){return {reason:String(e.message)}}}
+function quote(q,asOf,t,scope,buyer=null){
+shape(q,["id","supplierId","scope","buyerId","terms","issuedAt","validUntil","firm","evidenceRef","minKg","maxKg","unitPaise","extra"]);
+id(q.id);id(q.supplierId);if(q.scope!==scope||q.buyerId!==buyer)fail("quote_scope_mismatch");
+if(!equal(terms(q.terms),t))fail("terms_mismatch");
+if(q.firm!==true)fail("not_firm_quote");str(q.evidenceRef);const i=iso(q.issuedAt),e=iso(q.validUntil);
+if(i>asOf)fail("future_quote");if(e<i||e<asOf)fail("expired_quote");
+num(q.minKg,1,100000);num(q.maxKg,q.minKg,100000);num(q.unitPaise,1,1000000);const extra=costs(q.extra);
+return {q,extra};
+}
+function allocate(total,qty,ids){
+num(total,0,12*LIMIT);qty.forEach(v=>num(v,1,100000));if(qty.length!==ids.length||!qty.length)fail("allocation_shape");distinct(ids);const all=sum(qty);const exact=qty.map(q=>BigInt(total)*BigInt(q));const base=exact.map(v=>Number(v/BigInt(all))),r=total-sum(base);
+const order=ids.map((id,i)=>({id,i,rem:exact[i]%BigInt(all)})).sort((a,b)=>a.rem===b.rem?cmp(a.id,b.id):a.rem>b.rem?-1:1);for(let i=0;i<r;i++)base[order[i].i]++;if(sum(base)!==total)fail("allocation_conservation");return base;
+}
+function plan(input){
+const errors=[],excluded=[],warnings=["Synthetic records only; evidence references are not independently verified.","Advisory single group proposal; no order, payment or capacity reservation.","Buyer cost comparison only; supplier welfare, ecological effects and causal savings unknown."];
+const stop=(reason)=>({status:"INVALID_INPUT",reason,warnings});
+try{
+shape(input,["mode","cycleId","asOf","terms","requests","groupQuotes"]);if(input.mode!=="SYNTHETIC")fail("unsupported_mode");id(input.cycleId);const at=iso(input.asOf),t=terms(input.terms);if(t.deliveryDay<input.asOf.slice(0,10))fail("past_delivery");
+if(!Array.isArray(input.requests)||input.requests.length>8||!input.requests.length||!Array.isArray(input.groupQuotes)||input.groupQuotes.length>16)fail("bounded_input_required");
+const ids=[],buyers=[],qids=[];for(const r of input.requests){if(!r||typeof r!=="object")fail("invalid_request");ids.push(id(r.id));buyers.push(id(r.buyerId));if(r.baseline&&typeof r.baseline.id==="string")qids.push(id(r.baseline.id));}for(const q of input.groupQuotes){if(!q||typeof q!=="object")fail("invalid_quote");qids.push(id(q.id))}
+distinct(ids);distinct(buyers);distinct(qids);
+const eligible=[];
+for(const r of input.requests){const v=attempt(()=>{shape(r,["id","buyerId","kg","optIn","groupExtraPaise","evidenceRef","baseline"]);num(r.kg,1,100000);if(r.optIn!==true)fail("no_opt_in");str(r.evidenceRef);num(r.groupExtraPaise);const b=quote(r.baseline,at,t,"individual",r.buyerId);if(r.kg<b.q.minKg||r.kg>b.q.maxKg)fail("baseline_capacity");return {...r,baselinePaise:r.kg*b.q.unitPaise+b.extra};});if(v.reason)excluded.push({requestId:r.id,reason:v.reason});else eligible.push(v.value)}
+eligible.sort((a,b)=>cmp(a.id,b.id));const valid=[];for(const q of input.groupQuotes){const v=attempt(()=>quote(q,at,t,"group"));if(v.reason)excluded.push({quoteId:q.id,reason:v.reason});else valid.push(v.value)}
+valid.sort((a,b)=>cmp(a.q.id,b.q.id));let best=null;const counts={considered:0,capacity:0,buyerLoss:0,noPositiveGain:0,qualified:0};
+for(const {q,extra} of valid)for(let mask=1;mask<(1<<eligible.length);mask++){const r=eligible.filter((_,i)=>mask&(1<<i));if(r.length<2)continue;counts.considered++;const kg=sum(r.map(x=>x.kg));if(kg<q.minKg||kg>q.maxKg){counts.capacity++;continue}
+const shared=allocate(extra,r.map(x=>x.kg),r.map(x=>x.id));const lines=r.map((x,i)=>{const groupPaise=x.kg*q.unitPaise+shared[i]+x.groupExtraPaise;return {requestId:x.id,buyerId:x.buyerId,kg:x.kg,baselinePaise:x.baselinePaise,groupPaise,sharedPaise:shared[i],individualExtraPaise:x.groupExtraPaise,savingsPaise:x.baselinePaise-groupPaise,baselineQuoteId:x.baseline.id,baselineEvidenceRef:x.baseline.evidenceRef,requestEvidenceRef:x.evidenceRef};});
+const saving=sum(lines.map(l=>l.savingsPaise));if(lines.some(l=>l.savingsPaise<0)){counts.buyerLoss++;continue}if(saving<=0){counts.noPositiveGain++;continue}counts.qualified++;
+const p={cycleId:input.cycleId,quoteId:q.id,supplierId:q.supplierId,quoteEvidenceRef:q.evidenceRef,terms:{...t},requestIds:r.map(x=>x.id),kg,unitPaise:q.unitPaise,commonExpensePaise:extra,baselinePaise:sum(lines.map(l=>l.baselinePaise)),groupPaise:sum(lines.map(l=>l.groupPaise)),savingsPaise:saving,lines};if(p.groupPaise!==kg*q.unitPaise+extra+sum(r.map(x=>x.groupExtraPaise)))fail("cost_conservation");
+if(!best||p.savingsPaise>best.savingsPaise||(p.savingsPaise===best.savingsPaise&&(p.lines.length>best.lines.length||(p.lines.length===best.lines.length&&(cmp(p.quoteId,best.quoteId)<0||(p.quoteId===best.quoteId&&cmp(p.requestIds.join(","),best.requestIds.join(","))<0))))))best=p;
+}
+return {status:best?"PROPOSAL_ONLY":"ABSTAIN",reason:best?null:eligible.length<2?"fewer_than_two_eligible_buyers":!valid.length?"no_valid_group_quote":"no_positive_nonloss_group",excluded,counts,proposal:best,warnings};
+}catch(e){return stop(String(e.message))}
+}
+function reconcile(input,record){
+const p=plan(input);const stop=reason=>({status:"ABSTAIN",reason,limitations:["No comparable realized cost established. Retain original records and investigate."]});
+if(p.status!=="PROPOSAL_ONLY")return stop("no_reproducible_proposal");const z=p.proposal;
+try{
+shape(record,["cycleId","quoteId","requestIds","supplierAcceptanceRef","outcomes"]);if(record.cycleId!==z.cycleId||record.quoteId!==z.quoteId||!Array.isArray(record.requestIds)||JSON.stringify(record.requestIds)!==JSON.stringify(z.requestIds))fail("proposal_mismatch");
+str(record.supplierAcceptanceRef);if(!Array.isArray(record.outcomes)||record.outcomes.length!==z.lines.length)fail("missing_or_extra_outcomes");
+distinct(record.outcomes.map(o=>id(o.requestId)));distinct(record.outcomes.map(o=>id(o.invoiceId)));const results=[];
+for(const l of z.lines){const o=record.outcomes.find(x=>x.requestId===l.requestId);shape(o,["requestId","buyerApprovalRef","invoiceId","invoiceEvidenceRef","deliveryEvidenceRef","terms","fulfilledKg","qualityConfirmed","costs","paymentStatus","paymentEvidenceRef"]);
+str(o.buyerApprovalRef);str(o.invoiceEvidenceRef);str(o.deliveryEvidenceRef);if(!equal(terms(o.terms),z.terms))fail("actual_terms_mismatch");if(o.qualityConfirmed!==true)fail("quality_not_confirmed");if(o.fulfilledKg!==l.kg)fail("noncomparable_fulfillment");
+const actual=costs(o.costs,true);if(o.paymentStatus==="paid")str(o.paymentEvidenceRef);else if(o.paymentStatus!=="unpaid"||o.paymentEvidenceRef!==null)fail("invalid_payment_evidence");
+results.push({requestId:l.requestId,baselinePaise:l.baselinePaise,plannedPaise:l.groupPaise,actualPaise:actual,observedVsBaselinePaise:l.baselinePaise-actual,planVariancePaise:actual-l.groupPaise,invoiceId:o.invoiceId,invoiceEvidenceRef:o.invoiceEvidenceRef,deliveryEvidenceRef:o.deliveryEvidenceRef,buyerApprovalRef:o.buyerApprovalRef,paymentStatus:o.paymentStatus,paymentEvidenceRef:o.paymentEvidenceRef});
+}
+return {status:"COMPARABLE_RECORDED_COSTS",synthetic:true,quoteId:z.quoteId,supplierAcceptanceRef:record.supplierAcceptanceRef,baselinePaise:z.baselinePaise,plannedPaise:z.groupPaise,actualPaise:sum(results.map(r=>r.actualPaise)),observedVsBaselinePaise:sum(results.map(r=>r.observedVsBaselinePaise)),planVariancePaise:sum(results.map(r=>r.planVariancePaise)),allMarkedPaid:results.every(r=>r.paymentStatus==="paid"),lines:results,limitations:["Recorded invoice and other incurred costs, not a cash flow statement.","Evidence and consent references not independently verified; original cycle must be preserved externally.","Comparison to quoted counterfactual, not causal savings or supplier/community welfare."]};
+}catch(e){return stop(String(e.message))}
+}
+return {plan,reconcile,allocate};
+}
+const engine=makeEngine();
+
+'use strict';
+function makeFixture(){
+const terms={item:"Rice",grade:"Synthetic Grade A",unit:"kg",deliveryPoint:"DEMO-HUB",deliveryDay:"2026-12-15",paymentTerms:"net_7_days",returnTerms:"replace_rejected"};
+const extra=(freight=0,coordination=0)=>({tax:0,freight,handling:0,storage:0,coordination,time:0,replacement:0,credits:0});
+const base=(id,buyerId,unitPaise,ex,scope)=>({id,supplierId:"demo-supplier-"+id,scope,buyerId,terms:{...terms},issuedAt:"2026-12-08T09:00:00Z",validUntil:"2026-12-09T09:00:00Z",firm:true,evidenceRef:"synthetic:quote:"+id,minKg:1,maxKg:600,unitPaise,extra:ex});
+const input={mode:"SYNTHETIC",cycleId:"demo-cycle-1",asOf:"2026-12-08T10:00:00Z",terms,requests:[100,200,300].map((kg,i)=>({id:"R"+(i+1),buyerId:"B"+(i+1),kg,optIn:true,groupExtraPaise:2000,evidenceRef:"synthetic:request:"+i,baseline:base("Q"+(i+1),"B"+(i+1),6000,extra(10000),"individual")})),groupQuotes:[base("G1",null,5700,extra(12000,6000),"group")]};
+const record={cycleId:input.cycleId,quoteId:"G1",requestIds:["R1","R2","R3"],supplierAcceptanceRef:"synthetic:acceptance",outcomes:[100,200,300].map((kg,i)=>({requestId:"R"+(i+1),buyerApprovalRef:"synthetic:approval:"+i,invoiceId:"I"+(i+1),invoiceEvidenceRef:"synthetic:invoice:"+i,deliveryEvidenceRef:"synthetic:delivery:"+i,terms:{...terms},fulfilledKg:kg,qualityConfirmed:true,costs:{item:kg*5700,...extra(2000*(i+1),1000*(i+1)),time:2000,replacement:i===0?6000:0},paymentStatus:i===2?"unpaid":"paid",paymentEvidenceRef:i===2?null:"synthetic:payment:"+i}))};
+return {input,record};
+}
+
+
+const el=id=>document.getElementById(id);
+const money=p=>new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR"}).format(p/100);
+const integer=(id,min,max)=>{const node=el(id),v=Number(node.value);if(!node.value||!Number.isSafeInteger(v)||v<min||v>max)throw Error("Enter a whole number in the stated range: "+id);return v};
+function render(){
+const {input}=makeFixture();let p;
+try{const q=input.groupQuotes[0];q.unitPaise=100*integer("group",1,10000);q.extra.freight=100*integer("freight",0,100000);q.extra.coordination=100*integer("coord",0,100000);q.maxKg=integer("capacity",1,100000);q.firm=el("firm").checked;const price=100*integer("individual",1,10000),handling=100*integer("handling",0,100000);input.requests.forEach((r,i)=>{r.baseline.unitPaise=price;r.groupExtraPaise=handling;r.optIn=el(["a","b","c"][i]).checked});p=engine.plan(input);}catch(e){p={status:"INVALID_INPUT",reason:String(e.message)}}
+const z=p.proposal;el("status").textContent=z?"Proposal only — not an order":p.status==="ABSTAIN"?"No qualified proposal":"Invalid scenario";
+el("metric").textContent=z?money(z.savingsPaise)+" projected savings":"";
+el("details").textContent=z?"Baseline "+money(z.baselinePaise)+"; pooled cost "+money(z.groupPaise)+"; "+z.kg+" kg across "+z.lines.length+" buyers.":String(p.reason||"No proposal.");
+el("table").hidden=!z;const body=el("lines");body.replaceChildren();
+if(z)for(const l of z.lines){const tr=document.createElement("tr");for(const val of [l.buyerId,l.kg,money(l.baselinePaise),money(l.groupPaise),money(l.savingsPaise)]){const td=document.createElement("td");td.textContent=String(val);tr.append(td)}body.append(tr)}
+el("excluded").textContent=p.excluded?.length?"Excluded: "+p.excluded.map(x=>(x.requestId||x.quoteId)+": "+x.reason).join("; "):"";
+el("counts").textContent=p.counts?"Candidate groups checked: "+p.counts.considered+"; qualified: "+p.counts.qualified+"; buyer loss: "+p.counts.buyerLoss+"; capacity failures: "+p.counts.capacity+".":"";
+}
+document.querySelectorAll("input").forEach(x=>x.addEventListener("input",render));el("reset").addEventListener("click",()=>{document.querySelectorAll("input").forEach(x=>{if(x.type==="checkbox")x.checked=x.defaultChecked;else x.value=x.defaultValue});render()});
+const original=makeFixture(),r=engine.reconcile(original.input,original.record);
+el("reconcile").textContent="Recorded modeled costs: "+money(r.actualPaise)+"; compared with baseline: "+money(r.observedVsBaselinePaise)+"; all invoices marked paid: "+(r.allMarkedPaid?"yes":"no")+".";
+render();
+</script>
+</body></html>

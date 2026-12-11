@@ -1,0 +1,311 @@
+{
+  "tests": [
+    {
+      "name": "manual baseline",
+      "pass": true
+    },
+    {
+      "name": "manual pooled cost",
+      "pass": true
+    },
+    {
+      "name": "manual savings",
+      "pass": true
+    },
+    {
+      "name": "quantity allocation",
+      "pass": true
+    },
+    {
+      "name": "remainder tie order",
+      "pass": true
+    },
+    {
+      "name": "allocation conservation wide integer",
+      "pass": true
+    },
+    {
+      "name": "all buyer gains positive",
+      "pass": true
+    },
+    {
+      "name": "missing evidence",
+      "pass": true
+    },
+    {
+      "name": "missing cost",
+      "pass": true
+    },
+    {
+      "name": "unknown field",
+      "pass": true
+    },
+    {
+      "name": "invalid quantity",
+      "pass": true
+    },
+    {
+      "name": "unsupported unit",
+      "pass": true
+    },
+    {
+      "name": "terms mismatch",
+      "pass": true
+    },
+    {
+      "name": "duplicate request",
+      "pass": true
+    },
+    {
+      "name": "duplicate buyer",
+      "pass": true
+    },
+    {
+      "name": "duplicate quote",
+      "pass": true
+    },
+    {
+      "name": "expired quote",
+      "pass": true
+    },
+    {
+      "name": "future quote",
+      "pass": true
+    },
+    {
+      "name": "invalid calendar timestamp",
+      "pass": true
+    },
+    {
+      "name": "capacity limits",
+      "pass": true
+    },
+    {
+      "name": "minimum order",
+      "pass": true
+    },
+    {
+      "name": "nonconsent excluded",
+      "pass": true
+    },
+    {
+      "name": "protect buyer from loss",
+      "pass": true
+    },
+    {
+      "name": "no positive gain",
+      "pass": true
+    },
+    {
+      "name": "reject public nonfirm quote",
+      "pass": true
+    },
+    {
+      "name": "reject unsupported mode",
+      "pass": true
+    },
+    {
+      "name": "deterministic quote tie",
+      "pass": true
+    },
+    {
+      "name": "baseline scope",
+      "pass": true
+    },
+    {
+      "name": "actual hand calculation",
+      "pass": true
+    },
+    {
+      "name": "unpaid status retained",
+      "pass": true
+    },
+    {
+      "name": "missing approval",
+      "pass": true
+    },
+    {
+      "name": "duplicate invoice",
+      "pass": true
+    },
+    {
+      "name": "short delivery",
+      "pass": true
+    },
+    {
+      "name": "actual terms mismatch",
+      "pass": true
+    },
+    {
+      "name": "missing quality",
+      "pass": true
+    },
+    {
+      "name": "missing payment proof",
+      "pass": true
+    },
+    {
+      "name": "substituted quote",
+      "pass": true
+    },
+    {
+      "name": "missing invoice cost",
+      "pass": true
+    },
+    {
+      "name": "actual negative gain retained",
+      "pass": true
+    },
+    {
+      "name": "credit conservation",
+      "pass": true
+    }
+  ],
+  "passed": 40,
+  "failed": 0,
+  "proposal": {
+    "status": "PROPOSAL_ONLY",
+    "reason": null,
+    "excluded": [],
+    "counts": {
+      "considered": 4,
+      "capacity": 0,
+      "buyerLoss": 0,
+      "noPositiveGain": 0,
+      "qualified": 4
+    },
+    "proposal": {
+      "cycleId": "demo-cycle-1",
+      "quoteId": "G1",
+      "supplierId": "demo-supplier-G1",
+      "quoteEvidenceRef": "synthetic:quote:G1",
+      "terms": {
+        "item": "Rice",
+        "grade": "Synthetic Grade A",
+        "unit": "kg",
+        "deliveryPoint": "DEMO-HUB",
+        "deliveryDay": "2026-12-15",
+        "paymentTerms": "net_7_days",
+        "returnTerms": "replace_rejected"
+      },
+      "requestIds": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "kg": 600,
+      "unitPaise": 5700,
+      "commonExpensePaise": 18000,
+      "baselinePaise": 3630000,
+      "groupPaise": 3444000,
+      "savingsPaise": 186000,
+      "lines": [
+        {
+          "requestId": "R1",
+          "buyerId": "B1",
+          "kg": 100,
+          "baselinePaise": 610000,
+          "groupPaise": 575000,
+          "sharedPaise": 3000,
+          "individualExtraPaise": 2000,
+          "savingsPaise": 35000,
+          "baselineQuoteId": "Q1",
+          "baselineEvidenceRef": "synthetic:quote:Q1",
+          "requestEvidenceRef": "synthetic:request:0"
+        },
+        {
+          "requestId": "R2",
+          "buyerId": "B2",
+          "kg": 200,
+          "baselinePaise": 1210000,
+          "groupPaise": 1148000,
+          "sharedPaise": 6000,
+          "individualExtraPaise": 2000,
+          "savingsPaise": 62000,
+          "baselineQuoteId": "Q2",
+          "baselineEvidenceRef": "synthetic:quote:Q2",
+          "requestEvidenceRef": "synthetic:request:1"
+        },
+        {
+          "requestId": "R3",
+          "buyerId": "B3",
+          "kg": 300,
+          "baselinePaise": 1810000,
+          "groupPaise": 1721000,
+          "sharedPaise": 9000,
+          "individualExtraPaise": 2000,
+          "savingsPaise": 89000,
+          "baselineQuoteId": "Q3",
+          "baselineEvidenceRef": "synthetic:quote:Q3",
+          "requestEvidenceRef": "synthetic:request:2"
+        }
+      ]
+    },
+    "warnings": [
+      "Synthetic records only; evidence references are not independently verified.",
+      "Advisory single group proposal; no order, payment or capacity reservation.",
+      "Buyer cost comparison only; supplier welfare, ecological effects and causal savings unknown."
+    ]
+  },
+  "reconciliation": {
+    "status": "COMPARABLE_RECORDED_COSTS",
+    "synthetic": true,
+    "quoteId": "G1",
+    "supplierAcceptanceRef": "synthetic:acceptance",
+    "baselinePaise": 3630000,
+    "plannedPaise": 3444000,
+    "actualPaise": 3450000,
+    "observedVsBaselinePaise": 180000,
+    "planVariancePaise": 6000,
+    "allMarkedPaid": false,
+    "lines": [
+      {
+        "requestId": "R1",
+        "baselinePaise": 610000,
+        "plannedPaise": 575000,
+        "actualPaise": 581000,
+        "observedVsBaselinePaise": 29000,
+        "planVariancePaise": 6000,
+        "invoiceId": "I1",
+        "invoiceEvidenceRef": "synthetic:invoice:0",
+        "deliveryEvidenceRef": "synthetic:delivery:0",
+        "buyerApprovalRef": "synthetic:approval:0",
+        "paymentStatus": "paid",
+        "paymentEvidenceRef": "synthetic:payment:0"
+      },
+      {
+        "requestId": "R2",
+        "baselinePaise": 1210000,
+        "plannedPaise": 1148000,
+        "actualPaise": 1148000,
+        "observedVsBaselinePaise": 62000,
+        "planVariancePaise": 0,
+        "invoiceId": "I2",
+        "invoiceEvidenceRef": "synthetic:invoice:1",
+        "deliveryEvidenceRef": "synthetic:delivery:1",
+        "buyerApprovalRef": "synthetic:approval:1",
+        "paymentStatus": "paid",
+        "paymentEvidenceRef": "synthetic:payment:1"
+      },
+      {
+        "requestId": "R3",
+        "baselinePaise": 1810000,
+        "plannedPaise": 1721000,
+        "actualPaise": 1721000,
+        "observedVsBaselinePaise": 89000,
+        "planVariancePaise": 0,
+        "invoiceId": "I3",
+        "invoiceEvidenceRef": "synthetic:invoice:2",
+        "deliveryEvidenceRef": "synthetic:delivery:2",
+        "buyerApprovalRef": "synthetic:approval:2",
+        "paymentStatus": "unpaid",
+        "paymentEvidenceRef": null
+      }
+    ],
+    "limitations": [
+      "Recorded invoice and other incurred costs, not a cash flow statement.",
+      "Evidence and consent references not independently verified; original cycle must be preserved externally.",
+      "Comparison to quoted counterfactual, not causal savings or supplier/community welfare."
+    ]
+  }
+}

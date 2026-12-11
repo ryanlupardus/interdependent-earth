@@ -1,0 +1,365 @@
+{
+  "mode": "SYNTHETIC_EQUAL_INFORMATION_CONTROLLER_COMPARISON",
+  "checks": [
+    "opt-out has no offer or comparison",
+    "one household request persists without a group offer",
+    "positive base difference blocked by stress",
+    "single eligible quote is blocked",
+    "declined proposal has no comparison",
+    "withdrawal before delivery has no comparison",
+    "short delivery is not comparable",
+    "clean outcome matches every worksheet line and total",
+    "adverse and corrected outcomes match worksheet; dispute withholds both before and after sync",
+    "cash-only difference overstates modeled benefit by obligations and unpaid work",
+    "workflow has three explicit synchronization submissions in correction case"
+  ],
+  "cases": [
+    {
+      "name": "opt-out",
+      "requestedKg": 0,
+      "disposition": "NO_PARTICIPATION",
+      "qualifiedKg": 0,
+      "stages": [
+        {
+          "label": "opt-out",
+          "state": "NO_OFFER",
+          "guard": "NO_ARCHIVED_UPSTREAM",
+          "current": false
+        }
+      ],
+      "actions": [
+        "intent",
+        "evaluate"
+      ],
+      "appSubmissions": 2,
+      "syncSubmissions": 0,
+      "manualReviewTasks": 2,
+      "archiveRows": 0
+    },
+    {
+      "name": "no-offer",
+      "requestedKg": 5,
+      "disposition": "NO_GROUP_OFFER",
+      "qualifiedKg": 0,
+      "stages": [
+        {
+          "label": "no-offer",
+          "state": "NO_OFFER",
+          "guard": "NO_ARCHIVED_UPSTREAM",
+          "current": false
+        }
+      ],
+      "actions": [
+        "intent",
+        "evaluate"
+      ],
+      "appSubmissions": 2,
+      "syncSubmissions": 0,
+      "manualReviewTasks": 2,
+      "archiveRows": 0
+    },
+    {
+      "name": "stress-block",
+      "requestedKg": 20,
+      "disposition": "QUALIFICATION_BLOCKED",
+      "qualifiedKg": 0,
+      "stages": [
+        {
+          "label": "stress-block",
+          "state": "QUALIFICATION_BLOCKED",
+          "guard": "NO_ARCHIVED_UPSTREAM",
+          "current": false
+        }
+      ],
+      "actions": [
+        "intent",
+        "evaluate"
+      ],
+      "appSubmissions": 2,
+      "syncSubmissions": 0,
+      "manualReviewTasks": 2,
+      "archiveRows": 0
+    },
+    {
+      "name": "one-quote",
+      "requestedKg": 10,
+      "disposition": "QUALIFICATION_BLOCKED",
+      "qualifiedKg": 0,
+      "stages": [
+        {
+          "label": "one-quote",
+          "state": "QUALIFICATION_BLOCKED",
+          "guard": "NO_ARCHIVED_UPSTREAM",
+          "current": false
+        }
+      ],
+      "actions": [
+        "intent",
+        "evaluate"
+      ],
+      "appSubmissions": 2,
+      "syncSubmissions": 0,
+      "manualReviewTasks": 2,
+      "archiveRows": 0
+    },
+    {
+      "name": "decline",
+      "requestedKg": 50,
+      "disposition": "QUALIFIED_OFFER",
+      "qualifiedKg": 50,
+      "stages": [
+        {
+          "label": "declined",
+          "state": "DECLINED",
+          "guard": "NO_ARCHIVED_UPSTREAM",
+          "current": false
+        }
+      ],
+      "actions": [
+        "intent",
+        "evaluate",
+        "decline"
+      ],
+      "appSubmissions": 3,
+      "syncSubmissions": 0,
+      "manualReviewTasks": 3,
+      "archiveRows": 0
+    },
+    {
+      "name": "withdraw",
+      "requestedKg": 50,
+      "disposition": "QUALIFIED_OFFER",
+      "qualifiedKg": 50,
+      "stages": [
+        {
+          "label": "withdrawn",
+          "state": "WITHDRAWN",
+          "guard": "NO_ARCHIVED_UPSTREAM",
+          "current": false
+        }
+      ],
+      "actions": [
+        "intent",
+        "evaluate",
+        "approve",
+        "approve",
+        "approve",
+        "approve",
+        "supplier",
+        "authorize",
+        "withdraw"
+      ],
+      "appSubmissions": 9,
+      "syncSubmissions": 0,
+      "manualReviewTasks": 9,
+      "archiveRows": 0
+    },
+    {
+      "name": "short",
+      "requestedKg": 50,
+      "disposition": "QUALIFIED_OFFER",
+      "qualifiedKg": 50,
+      "stages": [
+        {
+          "label": "short",
+          "state": "REVIEWED",
+          "guard": "ACCOUNTING_REQUIRED",
+          "current": false
+        }
+      ],
+      "actions": [
+        "intent",
+        "evaluate",
+        "approve",
+        "approve",
+        "approve",
+        "approve",
+        "supplier",
+        "authorize",
+        "observe",
+        "accept",
+        "sync"
+      ],
+      "appSubmissions": 11,
+      "syncSubmissions": 1,
+      "manualReviewTasks": 10,
+      "archiveRows": 1
+    },
+    {
+      "name": "clean",
+      "requestedKg": 50,
+      "disposition": "QUALIFIED_OFFER",
+      "qualifiedKg": 50,
+      "stages": [
+        {
+          "label": "reviewed",
+          "state": "REVIEWED",
+          "guard": "SYNTHETIC_CURRENT_AT_CHECK",
+          "current": true,
+          "manual": {
+            "baselineQuotedPaise": 304000,
+            "legacyIncurredPaise": 285800,
+            "sharedFreightPaise": 10000,
+            "paidMinutes": 0,
+            "wageIncurredPaise": 0,
+            "wagePaidPaise": 0,
+            "unpaidMinutes": 0,
+            "unpaidValuePaise": 0,
+            "incurredPaise": 285800,
+            "cashPaidPaise": 285800,
+            "outstandingPaise": 0,
+            "fullModeledPaise": 285800,
+            "differencePaise": 18200
+          },
+          "losses": [],
+          "cashOnlyDifference": 18200,
+          "incurredOnlyDifference": 18200,
+          "settled": 0
+        }
+      ],
+      "actions": [
+        "intent",
+        "evaluate",
+        "approve",
+        "approve",
+        "approve",
+        "approve",
+        "supplier",
+        "authorize",
+        "observe",
+        "accept",
+        "sync",
+        "account"
+      ],
+      "appSubmissions": 12,
+      "syncSubmissions": 1,
+      "manualReviewTasks": 11,
+      "archiveRows": 2
+    },
+    {
+      "name": "adverse-correction",
+      "requestedKg": 50,
+      "disposition": "QUALIFIED_OFFER",
+      "qualifiedKg": 50,
+      "stages": [
+        {
+          "label": "awaiting sync",
+          "state": "REVIEWED",
+          "guard": "NO_ARCHIVED_UPSTREAM",
+          "current": false
+        },
+        {
+          "label": "adverse reviewed",
+          "state": "REVIEWED",
+          "guard": "SYNTHETIC_CURRENT_AT_CHECK",
+          "current": true,
+          "manual": {
+            "baselineQuotedPaise": 304000,
+            "legacyIncurredPaise": 288800,
+            "sharedFreightPaise": 10000,
+            "paidMinutes": 10,
+            "wageIncurredPaise": 2000,
+            "wagePaidPaise": 1000,
+            "unpaidMinutes": 30,
+            "unpaidValuePaise": 6000,
+            "incurredPaise": 290800,
+            "cashPaidPaise": 232700,
+            "outstandingPaise": 58100,
+            "fullModeledPaise": 296800,
+            "differencePaise": 7200
+          },
+          "losses": [
+            -2700,
+            -1200
+          ],
+          "cashOnlyDifference": 71300,
+          "incurredOnlyDifference": 13200,
+          "settled": 0
+        },
+        {
+          "label": "unimported dispute",
+          "state": "DISPUTED",
+          "guard": "SYNCHRONIZATION_REQUIRED",
+          "current": false
+        },
+        {
+          "label": "imported dispute",
+          "state": "DISPUTED",
+          "guard": "DISPUTED",
+          "current": false
+        },
+        {
+          "label": "correction unsynchronized",
+          "state": "REVIEWED",
+          "guard": "SYNCHRONIZATION_REQUIRED",
+          "current": false
+        },
+        {
+          "label": "new review required",
+          "state": "REVIEWED",
+          "guard": "ACCOUNTING_REQUIRED",
+          "current": false
+        },
+        {
+          "label": "corrected reviewed",
+          "state": "REVIEWED",
+          "guard": "SYNTHETIC_CURRENT_AT_CHECK",
+          "current": true,
+          "manual": {
+            "baselineQuotedPaise": 304000,
+            "legacyIncurredPaise": 285800,
+            "sharedFreightPaise": 10000,
+            "paidMinutes": 0,
+            "wageIncurredPaise": 0,
+            "wagePaidPaise": 0,
+            "unpaidMinutes": 0,
+            "unpaidValuePaise": 0,
+            "incurredPaise": 285800,
+            "cashPaidPaise": 285800,
+            "outstandingPaise": 0,
+            "fullModeledPaise": 285800,
+            "differencePaise": 18200
+          },
+          "losses": [],
+          "cashOnlyDifference": 18200,
+          "incurredOnlyDifference": 18200,
+          "settled": 0
+        }
+      ],
+      "actions": [
+        "intent",
+        "evaluate",
+        "approve",
+        "approve",
+        "approve",
+        "approve",
+        "supplier",
+        "authorize",
+        "observe",
+        "accept",
+        "sync",
+        "account",
+        "dispute",
+        "sync",
+        "correct",
+        "accept",
+        "sync",
+        "account"
+      ],
+      "appSubmissions": 18,
+      "syncSubmissions": 3,
+      "manualReviewTasks": 15,
+      "archiveRows": 5
+    }
+  ],
+  "counts": {
+    "scenarios": 9,
+    "checks": 11,
+    "appSubmissions": 61,
+    "syncSubmissions": 5,
+    "manualTaskDefinition": "same requested decisions and reviews, omit separate archive synchronization; task count constructed, not observed human activity"
+  },
+  "humanTimeSavings": "NOT_MEASURED",
+  "realBenefitStatus": "NOT_ESTABLISHED",
+  "actionAuthority": "NONE"
+}

@@ -1,0 +1,158 @@
+{
+  "memberCount": 15,
+  "contextCount": 6,
+  "memberClaims": 70,
+  "allClaims": 80,
+  "coverage": {
+    "retail": {
+      "count": 13,
+      "memberIds": [
+        "choepheling",
+        "dargyeling",
+        "dharamshala",
+        "dhondenling",
+        "dickey",
+        "doeguling",
+        "kunphenling",
+        "lugsung",
+        "norgyeling",
+        "phendeyling",
+        "phuntsokling",
+        "sonamling",
+        "tenzingang"
+      ]
+    },
+    "craft": {
+      "count": 9,
+      "memberIds": [
+        "choepheling",
+        "dharamshala",
+        "dickey",
+        "doeguling",
+        "kunphenling",
+        "lugsung",
+        "norgyeling",
+        "phendeyling",
+        "tenzingang"
+      ]
+    },
+    "machinery": {
+      "count": 9,
+      "memberIds": [
+        "choepheling",
+        "dargyeling",
+        "dhondenling",
+        "dickey",
+        "doeguling",
+        "lugsung",
+        "phendeyling",
+        "phuntsokling",
+        "rabgayling"
+      ]
+    },
+    "workshop": {
+      "count": 6,
+      "memberIds": [
+        "choepheling",
+        "dhondenling",
+        "dickey",
+        "doeguling",
+        "lugsung",
+        "phendeyling"
+      ]
+    },
+    "milling": {
+      "count": 6,
+      "memberIds": [
+        "choepheling",
+        "dickey",
+        "norgyeling",
+        "phendeyling",
+        "phuntsokling",
+        "tenzingang"
+      ]
+    },
+    "incense": {
+      "count": 3,
+      "memberIds": [
+        "dhondenling",
+        "doeguling",
+        "norgyeling"
+      ]
+    },
+    "lodging": {
+      "count": 5,
+      "memberIds": [
+        "choepheling",
+        "dickey",
+        "lugsung",
+        "phuntsokling",
+        "tashiling"
+      ]
+    },
+    "oil": {
+      "count": 2,
+      "memberIds": [
+        "phuntsokling",
+        "tenzingang"
+      ]
+    },
+    "noodles": {
+      "count": 1,
+      "memberIds": [
+        "dargyeling"
+      ]
+    },
+    "dairy": {
+      "count": 2,
+      "memberIds": [
+        "tashiling",
+        "tenzingang"
+      ]
+    },
+    "paper": {
+      "count": 1,
+      "memberIds": [
+        "tenzingang"
+      ]
+    },
+    "farm": {
+      "count": 9,
+      "memberIds": [
+        "choepheling",
+        "dhondenling",
+        "dickey",
+        "doeguling",
+        "lugsung",
+        "norgyeling",
+        "phuntsokling",
+        "rabgayling",
+        "tenzingang"
+      ]
+    },
+    "rental": {
+      "count": 1,
+      "memberIds": [
+        "tashiling"
+      ]
+    },
+    "print": {
+      "count": 2,
+      "memberIds": [
+        "lugsung",
+        "phendeyling"
+      ]
+    },
+    "training": {
+      "count": 1,
+      "memberIds": [
+        "kunphenling"
+      ]
+    }
+  },
+  "sourceCount": 12,
+  "verifiedSpareCapacity": 0,
+  "verifiedUnmetDemand": 0,
+  "verifiedNewTransactions": 0,
+  "meaningOfZero": "No qualifying records obtained; does not mean none exist."
+}

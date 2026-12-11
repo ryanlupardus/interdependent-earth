@@ -1,0 +1,33 @@
+{
+  "mode": "SYNTHETIC_FULL_STACK_BOUNDARIES",
+  "passed": 11,
+  "checks": [
+    "actual stress-blocked proposal persists without approval or accounting",
+    "actual sole eligible supplier remains qualification blocked",
+    "actual no-offer is not a durable demand observation (known boundary)",
+    "actual decline preserves prior proposal but revokes authority",
+    "actual withdrawal after authorization suppresses current report",
+    "actual short delivery cannot obtain comparable accounting",
+    "actual accounting signature with wrong key rejected by archive",
+    "actual correctly signed but false calculated total rejected",
+    "actual archive key overlap with a participant rejected",
+    "actual unimported dispute leaves archive view stale (known boundary)",
+    "actual historical archive and historical pin still verify (freshness boundary)"
+  ],
+  "states": {
+    "stress": "QUALIFICATION_BLOCKED",
+    "singleSupplier": "QUALIFICATION_BLOCKED",
+    "noOffer": "EMPTY",
+    "decline": "REVOKED",
+    "withdraw": "REVOKED",
+    "shortDelivery": "ACCOUNTING_REQUIRED",
+    "importedDispute": "DISPUTED"
+  },
+  "knownBoundaries": [
+    "NO_OFFER_NOT_DURABLE",
+    "UNIMPORTED_DISPUTE_NOT_DETECTABLE",
+    "OLD_VALID_ARCHIVE_AND_PIN_NOT_FRESHNESS_PROOF"
+  ],
+  "realBenefitStatus": "NOT_ESTABLISHED",
+  "actionAuthority": "NONE"
+}

@@ -1,0 +1,50 @@
+{
+  "mode": "SYNTHETIC_PREVIEW_ONLY",
+  "checks": [
+    "original quote and stress",
+    "original full accounting and adverse costs",
+    "all 26 total fields match retained manual calculations",
+    "changed price selects another supplier",
+    "changed costs retain exact conservation",
+    "opt out and no offer",
+    "stress and one offer gates",
+    "missing and invalid quote fields",
+    "old outcome cannot attach to edited quote",
+    "short or unconfirmed delivery abstains",
+    "reject overpayment, missing labor, overlap, excessive cap",
+    "no signature or real authority",
+    "HTTP blank entry fields",
+    "HTTP editable quote matches reference",
+    "HTTP editable outcome matches reference and export",
+    "HTTP rejects stale and approval submissions",
+    "HTTP edited quote clears old outcome",
+    "HTTP missing field clears obsolete comparison"
+  ],
+  "reference": "IP-039/results.json",
+  "quoteDifferencePaise": 18200,
+  "stressDifferencePaise": 12700,
+  "cleanDifferencePaise": 18200,
+  "adverseTotals": {
+    "baselineQuotedPaise": 304000,
+    "legacyIncurredPaise": 288800,
+    "sharedFreightPaise": 10000,
+    "paidMinutes": 10,
+    "wageIncurredPaise": 2000,
+    "wagePaidPaise": 1000,
+    "unpaidMinutes": 30,
+    "unpaidValuePaise": 6000,
+    "incurredPaise": 290800,
+    "cashPaidPaise": 232700,
+    "outstandingPaise": 58100,
+    "fullModeledPaise": 296800,
+    "differencePaise": 7200
+  },
+  "individualDifferencesPaise": [
+    -2700,
+    -1200,
+    4300,
+    6800
+  ],
+  "actionAuthority": "NONE",
+  "realBenefitStatus": "NOT_ESTABLISHED"
+}

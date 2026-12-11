@@ -1,0 +1,390 @@
+[
+  {
+    "mode": "SYNTHETIC",
+    "caseId": "baseline",
+    "scope": "fictional_service",
+    "window": "period_1",
+    "boundary": "local_establishments",
+    "spec": "service",
+    "requiredUnits": 100,
+    "permission": true,
+    "firms": [
+      {
+        "id": "A",
+        "role": "producer",
+        "localWages": 2000
+      },
+      {
+        "id": "B",
+        "role": "producer",
+        "localWages": 2000
+      }
+    ],
+    "sales": [
+      {
+        "id": "x1",
+        "seller": "EXT",
+        "buyer": "A",
+        "kind": "input",
+        "item": "raw",
+        "amount": 2000
+      },
+      {
+        "id": "l1",
+        "seller": "A",
+        "buyer": "B",
+        "kind": "input",
+        "item": "component",
+        "amount": 5000
+      },
+      {
+        "id": "x2",
+        "seller": "EXT",
+        "buyer": "B",
+        "kind": "input",
+        "item": "other",
+        "amount": 1500
+      },
+      {
+        "id": "f",
+        "seller": "B",
+        "buyer": "USERS",
+        "kind": "final",
+        "item": "service",
+        "amount": 10000
+      }
+    ],
+    "userPayments": 10000,
+    "thirdPartyFunding": 0,
+    "physical": {
+      "usableUnits": 100,
+      "quality": true,
+      "timely": true,
+      "unpaidHours": 10,
+      "energyKWh": 100,
+      "wasteKg": 5
+    }
+  },
+  {
+    "mode": "SYNTHETIC",
+    "caseId": "pass_through",
+    "scope": "fictional_service",
+    "window": "period_1",
+    "boundary": "local_establishments",
+    "spec": "service",
+    "requiredUnits": 100,
+    "permission": true,
+    "firms": [
+      {
+        "id": "A",
+        "role": "producer",
+        "localWages": 2000
+      },
+      {
+        "id": "B",
+        "role": "producer",
+        "localWages": 2000
+      },
+      {
+        "id": "R",
+        "role": "reseller",
+        "localWages": 0
+      }
+    ],
+    "sales": [
+      {
+        "id": "x1",
+        "seller": "EXT",
+        "buyer": "A",
+        "kind": "input",
+        "item": "raw",
+        "amount": 2000
+      },
+      {
+        "id": "l1",
+        "seller": "A",
+        "buyer": "R",
+        "kind": "acquisition",
+        "item": "component",
+        "amount": 5000
+      },
+      {
+        "id": "x2",
+        "seller": "EXT",
+        "buyer": "B",
+        "kind": "input",
+        "item": "other",
+        "amount": 1500
+      },
+      {
+        "id": "f",
+        "seller": "B",
+        "buyer": "USERS",
+        "kind": "final",
+        "item": "service",
+        "amount": 10000
+      },
+      {
+        "id": "r1",
+        "seller": "R",
+        "buyer": "B",
+        "kind": "input",
+        "item": "component",
+        "amount": 5000
+      }
+    ],
+    "userPayments": 10000,
+    "thirdPartyFunding": 0,
+    "physical": {
+      "usableUnits": 100,
+      "quality": true,
+      "timely": true,
+      "unpaidHours": 10,
+      "energyKWh": 100,
+      "wasteKg": 5
+    }
+  },
+  {
+    "mode": "SYNTHETIC",
+    "caseId": "price_only",
+    "scope": "fictional_service",
+    "window": "period_1",
+    "boundary": "local_establishments",
+    "spec": "service",
+    "requiredUnits": 100,
+    "permission": true,
+    "firms": [
+      {
+        "id": "A",
+        "role": "producer",
+        "localWages": 2000
+      },
+      {
+        "id": "B",
+        "role": "producer",
+        "localWages": 2000
+      }
+    ],
+    "sales": [
+      {
+        "id": "x1",
+        "seller": "EXT",
+        "buyer": "A",
+        "kind": "input",
+        "item": "raw",
+        "amount": 2000
+      },
+      {
+        "id": "l1",
+        "seller": "A",
+        "buyer": "B",
+        "kind": "input",
+        "item": "component",
+        "amount": 5000
+      },
+      {
+        "id": "x2",
+        "seller": "EXT",
+        "buyer": "B",
+        "kind": "input",
+        "item": "other",
+        "amount": 1500
+      },
+      {
+        "id": "f",
+        "seller": "B",
+        "buyer": "USERS",
+        "kind": "final",
+        "item": "service",
+        "amount": 12000
+      }
+    ],
+    "userPayments": 12000,
+    "thirdPartyFunding": 0,
+    "physical": {
+      "usableUnits": 100,
+      "quality": true,
+      "timely": true,
+      "unpaidHours": 10,
+      "energyKWh": 100,
+      "wasteKg": 5
+    }
+  },
+  {
+    "mode": "SYNTHETIC",
+    "caseId": "coordinated",
+    "scope": "fictional_service",
+    "window": "period_1",
+    "boundary": "local_establishments",
+    "spec": "service",
+    "requiredUnits": 100,
+    "permission": true,
+    "firms": [
+      {
+        "id": "A",
+        "role": "producer",
+        "localWages": 2000
+      },
+      {
+        "id": "B",
+        "role": "producer",
+        "localWages": 2000
+      }
+    ],
+    "sales": [
+      {
+        "id": "x1",
+        "seller": "EXT",
+        "buyer": "A",
+        "kind": "input",
+        "item": "raw",
+        "amount": 2000
+      },
+      {
+        "id": "l1",
+        "seller": "A",
+        "buyer": "B",
+        "kind": "input",
+        "item": "component",
+        "amount": 5000
+      },
+      {
+        "id": "x2",
+        "seller": "EXT",
+        "buyer": "B",
+        "kind": "input",
+        "item": "other",
+        "amount": 800
+      },
+      {
+        "id": "f",
+        "seller": "B",
+        "buyer": "USERS",
+        "kind": "final",
+        "item": "service",
+        "amount": 9000
+      }
+    ],
+    "userPayments": 9000,
+    "thirdPartyFunding": 0,
+    "physical": {
+      "usableUnits": 100,
+      "quality": true,
+      "timely": true,
+      "unpaidHours": 14,
+      "energyKWh": 80,
+      "wasteKg": 3
+    }
+  },
+  {
+    "mode": "SYNTHETIC",
+    "caseId": "outsourced",
+    "scope": "fictional_service",
+    "window": "period_1",
+    "boundary": "local_establishments",
+    "spec": "service",
+    "requiredUnits": 100,
+    "permission": true,
+    "firms": [
+      {
+        "id": "B",
+        "role": "producer",
+        "localWages": 1200
+      }
+    ],
+    "sales": [
+      {
+        "id": "x",
+        "seller": "EXT",
+        "buyer": "B",
+        "kind": "input",
+        "item": "component",
+        "amount": 6500
+      },
+      {
+        "id": "f",
+        "seller": "B",
+        "buyer": "USERS",
+        "kind": "final",
+        "item": "service",
+        "amount": 9000
+      }
+    ],
+    "userPayments": 9000,
+    "thirdPartyFunding": 0,
+    "physical": {
+      "usableUnits": 100,
+      "quality": true,
+      "timely": true,
+      "unpaidHours": 10,
+      "energyKWh": null,
+      "wasteKg": null
+    }
+  },
+  {
+    "mode": "SYNTHETIC",
+    "caseId": "funded",
+    "scope": "fictional_service",
+    "window": "period_1",
+    "boundary": "local_establishments",
+    "spec": "service",
+    "requiredUnits": 100,
+    "permission": true,
+    "firms": [
+      {
+        "id": "A",
+        "role": "producer",
+        "localWages": 2000
+      },
+      {
+        "id": "B",
+        "role": "producer",
+        "localWages": 2000
+      }
+    ],
+    "sales": [
+      {
+        "id": "x1",
+        "seller": "EXT",
+        "buyer": "A",
+        "kind": "input",
+        "item": "raw",
+        "amount": 2000
+      },
+      {
+        "id": "l1",
+        "seller": "A",
+        "buyer": "B",
+        "kind": "input",
+        "item": "component",
+        "amount": 5000
+      },
+      {
+        "id": "x2",
+        "seller": "EXT",
+        "buyer": "B",
+        "kind": "input",
+        "item": "other",
+        "amount": 1500
+      },
+      {
+        "id": "f",
+        "seller": "B",
+        "buyer": "USERS",
+        "kind": "final",
+        "item": "service",
+        "amount": 10000
+      }
+    ],
+    "userPayments": 9000,
+    "thirdPartyFunding": 1000,
+    "physical": {
+      "usableUnits": 100,
+      "quality": true,
+      "timely": true,
+      "unpaidHours": 10,
+      "energyKWh": 100,
+      "wasteKg": 5
+    }
+  }
+]

@@ -1,0 +1,484 @@
+{
+  "mode": "SYNTHETIC_SENSITIVITY_ONLY",
+  "node": "v22.16.0",
+  "capacity": 500,
+  "base": {
+    "transport": 15000,
+    "variable": 100,
+    "fixedMinutes": 60,
+    "perBuyerMinutes": 3,
+    "rate": 12000
+  },
+  "checks": [
+    "base 10kg minimum at four rupees",
+    "capacity blocks two rupee margin",
+    "strict positive threshold",
+    "existing bulk buyer comparator matters",
+    "negative spread cannot pass",
+    "zero margin cannot pass",
+    "invalid negative costs reject",
+    "all 48 minima checked against exhaustive search",
+    "invoice conservation and exact rounding",
+    "permutation independent rounding",
+    "duplicate parent rejects even altered lines",
+    "wrong scope rejects",
+    "duplicate child rejects",
+    "rounding conservation on 1000 cases",
+    "conditional remedy conserves group difference",
+    "no consent caps means no redistribution",
+    "caps cannot exceed positive gains",
+    "large valid caps supported",
+    "negative group gain cannot be remedied internally"
+  ],
+  "rows": [
+    {
+      "kg": 5,
+      "spread": 200,
+      "variant": "lean",
+      "minBuyers": 17,
+      "quantity": 85,
+      "net": 550
+    },
+    {
+      "kg": 5,
+      "spread": 200,
+      "variant": "base",
+      "minBuyers": null,
+      "quantity": null,
+      "net": null
+    },
+    {
+      "kg": 5,
+      "spread": 200,
+      "variant": "stress",
+      "minBuyers": null,
+      "quantity": null,
+      "net": null
+    },
+    {
+      "kg": 5,
+      "spread": 400,
+      "variant": "lean",
+      "minBuyers": 7,
+      "quantity": 35,
+      "net": 1050
+    },
+    {
+      "kg": 5,
+      "spread": 400,
+      "variant": "base",
+      "minBuyers": 31,
+      "quantity": 155,
+      "net": 900
+    },
+    {
+      "kg": 5,
+      "spread": 400,
+      "variant": "stress",
+      "minBuyers": null,
+      "quantity": null,
+      "net": null
+    },
+    {
+      "kg": 5,
+      "spread": 600,
+      "variant": "lean",
+      "minBuyers": 4,
+      "quantity": 20,
+      "net": 100
+    },
+    {
+      "kg": 5,
+      "spread": 600,
+      "variant": "base",
+      "minBuyers": 15,
+      "quantity": 75,
+      "net": 1500
+    },
+    {
+      "kg": 5,
+      "spread": 600,
+      "variant": "stress",
+      "minBuyers": null,
+      "quantity": null,
+      "net": null
+    },
+    {
+      "kg": 5,
+      "spread": 800,
+      "variant": "lean",
+      "minBuyers": 3,
+      "quantity": 15,
+      "net": 450
+    },
+    {
+      "kg": 5,
+      "spread": 800,
+      "variant": "base",
+      "minBuyers": 10,
+      "quantity": 50,
+      "net": 2000
+    },
+    {
+      "kg": 5,
+      "spread": 800,
+      "variant": "stress",
+      "minBuyers": 56,
+      "quantity": 280,
+      "net": 1200
+    },
+    {
+      "kg": 10,
+      "spread": 200,
+      "variant": "lean",
+      "minBuyers": 8,
+      "quantity": 80,
+      "net": 700
+    },
+    {
+      "kg": 10,
+      "spread": 200,
+      "variant": "base",
+      "minBuyers": null,
+      "quantity": null,
+      "net": null
+    },
+    {
+      "kg": 10,
+      "spread": 200,
+      "variant": "stress",
+      "minBuyers": null,
+      "quantity": null,
+      "net": null
+    },
+    {
+      "kg": 10,
+      "spread": 400,
+      "variant": "lean",
+      "minBuyers": 4,
+      "quantity": 40,
+      "net": 3100
+    },
+    {
+      "kg": 10,
+      "spread": 400,
+      "variant": "base",
+      "minBuyers": 12,
+      "quantity": 120,
+      "net": 1800
+    },
+    {
+      "kg": 10,
+      "spread": 400,
+      "variant": "stress",
+      "minBuyers": null,
+      "quantity": null,
+      "net": null
+    },
+    {
+      "kg": 10,
+      "spread": 600,
+      "variant": "lean",
+      "minBuyers": 2,
+      "quantity": 20,
+      "net": 300
+    },
+    {
+      "kg": 10,
+      "spread": 600,
+      "variant": "base",
+      "minBuyers": 7,
+      "quantity": 70,
+      "net": 3800
+    },
+    {
+      "kg": 10,
+      "spread": 600,
+      "variant": "stress",
+      "minBuyers": 31,
+      "quantity": 310,
+      "net": 2200
+    },
+    {
+      "kg": 10,
+      "spread": 800,
+      "variant": "lean",
+      "minBuyers": 2,
+      "quantity": 20,
+      "net": 4300
+    },
+    {
+      "kg": 10,
+      "spread": 800,
+      "variant": "base",
+      "minBuyers": 5,
+      "quantity": 50,
+      "net": 5000
+    },
+    {
+      "kg": 10,
+      "spread": 800,
+      "variant": "stress",
+      "minBuyers": 16,
+      "quantity": 160,
+      "net": 1200
+    },
+    {
+      "kg": 20,
+      "spread": 200,
+      "variant": "lean",
+      "minBuyers": 4,
+      "quantity": 80,
+      "net": 1100
+    },
+    {
+      "kg": 20,
+      "spread": 200,
+      "variant": "base",
+      "minBuyers": 20,
+      "quantity": 400,
+      "net": 1000
+    },
+    {
+      "kg": 20,
+      "spread": 200,
+      "variant": "stress",
+      "minBuyers": null,
+      "quantity": null,
+      "net": null
+    },
+    {
+      "kg": 20,
+      "spread": 400,
+      "variant": "lean",
+      "minBuyers": 2,
+      "quantity": 40,
+      "net": 3300
+    },
+    {
+      "kg": 20,
+      "spread": 400,
+      "variant": "base",
+      "minBuyers": 6,
+      "quantity": 120,
+      "net": 5400
+    },
+    {
+      "kg": 20,
+      "spread": 400,
+      "variant": "stress",
+      "minBuyers": null,
+      "quantity": null,
+      "net": null
+    },
+    {
+      "kg": 20,
+      "spread": 600,
+      "variant": "lean",
+      "minBuyers": 2,
+      "quantity": 40,
+      "net": 11300
+    },
+    {
+      "kg": 20,
+      "spread": 600,
+      "variant": "base",
+      "minBuyers": 3,
+      "quantity": 60,
+      "net": 1200
+    },
+    {
+      "kg": 20,
+      "spread": 600,
+      "variant": "stress",
+      "minBuyers": 11,
+      "quantity": 220,
+      "net": 2200
+    },
+    {
+      "kg": 20,
+      "spread": 800,
+      "variant": "lean",
+      "minBuyers": 2,
+      "quantity": 40,
+      "net": 19300
+    },
+    {
+      "kg": 20,
+      "spread": 800,
+      "variant": "base",
+      "minBuyers": 3,
+      "quantity": 60,
+      "net": 13200
+    },
+    {
+      "kg": 20,
+      "spread": 800,
+      "variant": "stress",
+      "minBuyers": 7,
+      "quantity": 140,
+      "net": 5400
+    },
+    {
+      "kg": 100,
+      "spread": 200,
+      "variant": "lean",
+      "minBuyers": 2,
+      "quantity": 200,
+      "net": 19300
+    },
+    {
+      "kg": 100,
+      "spread": 200,
+      "variant": "base",
+      "minBuyers": 3,
+      "quantity": 300,
+      "net": 1200
+    },
+    {
+      "kg": 100,
+      "spread": 200,
+      "variant": "stress",
+      "minBuyers": null,
+      "quantity": null,
+      "net": null
+    },
+    {
+      "kg": 100,
+      "spread": 400,
+      "variant": "lean",
+      "minBuyers": 2,
+      "quantity": 200,
+      "net": 59300
+    },
+    {
+      "kg": 100,
+      "spread": 400,
+      "variant": "base",
+      "minBuyers": 2,
+      "quantity": 200,
+      "net": 31800
+    },
+    {
+      "kg": 100,
+      "spread": 400,
+      "variant": "stress",
+      "minBuyers": 4,
+      "quantity": 400,
+      "net": 6800
+    },
+    {
+      "kg": 100,
+      "spread": 600,
+      "variant": "lean",
+      "minBuyers": 2,
+      "quantity": 200,
+      "net": 99300
+    },
+    {
+      "kg": 100,
+      "spread": 600,
+      "variant": "base",
+      "minBuyers": 2,
+      "quantity": 200,
+      "net": 71800
+    },
+    {
+      "kg": 100,
+      "spread": 600,
+      "variant": "stress",
+      "minBuyers": 2,
+      "quantity": 200,
+      "net": 10400
+    },
+    {
+      "kg": 100,
+      "spread": 800,
+      "variant": "lean",
+      "minBuyers": 2,
+      "quantity": 200,
+      "net": 139300
+    },
+    {
+      "kg": 100,
+      "spread": 800,
+      "variant": "base",
+      "minBuyers": 2,
+      "quantity": 200,
+      "net": 111800
+    },
+    {
+      "kg": 100,
+      "spread": 800,
+      "variant": "stress",
+      "minBuyers": 2,
+      "quantity": 200,
+      "net": 50400
+    }
+  ],
+  "allocations": [
+    {
+      "issuer": "S1",
+      "invoiceId": "I1",
+      "amount": 10001,
+      "allocations": [
+        {
+          "id": "H1",
+          "paise": 1000
+        },
+        {
+          "id": "H2",
+          "paise": 2000
+        },
+        {
+          "id": "H3",
+          "paise": 3000
+        },
+        {
+          "id": "H4",
+          "paise": 4001
+        }
+      ]
+    }
+  ],
+  "funded": {
+    "status": "FEASIBLE_IF_AUTHORIZED_AND_PAID",
+    "need": 700,
+    "available": 1590,
+    "net": 15200,
+    "transfers": [
+      {
+        "id": "H1",
+        "before": -700,
+        "transfer": 700,
+        "after": 0
+      },
+      {
+        "id": "H2",
+        "before": 3800,
+        "transfer": -167,
+        "after": 3633
+      },
+      {
+        "id": "H3",
+        "before": 5300,
+        "transfer": -233,
+        "after": 5067
+      },
+      {
+        "id": "H4",
+        "before": 6800,
+        "transfer": -300,
+        "after": 6500
+      }
+    ]
+  },
+  "unfunded": {
+    "status": "UNFUNDED",
+    "need": 700,
+    "available": 0,
+    "net": 15200,
+    "transfers": []
+  },
+  "realBenefitStatus": "NOT_ESTABLISHED"
+}

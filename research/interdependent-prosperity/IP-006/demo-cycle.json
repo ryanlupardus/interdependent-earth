@@ -1,0 +1,170 @@
+{
+  "mode": "SYNTHETIC",
+  "cycleId": "demo-cycle-1",
+  "asOf": "2026-12-08T10:00:00Z",
+  "terms": {
+    "item": "Rice",
+    "grade": "Synthetic Grade A",
+    "unit": "kg",
+    "deliveryPoint": "DEMO-HUB",
+    "deliveryDay": "2026-12-15",
+    "paymentTerms": "net_7_days",
+    "returnTerms": "replace_rejected"
+  },
+  "requests": [
+    {
+      "id": "R1",
+      "buyerId": "B1",
+      "kg": 100,
+      "optIn": true,
+      "groupExtraPaise": 2000,
+      "evidenceRef": "synthetic:request:0",
+      "baseline": {
+        "id": "Q1",
+        "supplierId": "demo-supplier-Q1",
+        "scope": "individual",
+        "buyerId": "B1",
+        "terms": {
+          "item": "Rice",
+          "grade": "Synthetic Grade A",
+          "unit": "kg",
+          "deliveryPoint": "DEMO-HUB",
+          "deliveryDay": "2026-12-15",
+          "paymentTerms": "net_7_days",
+          "returnTerms": "replace_rejected"
+        },
+        "issuedAt": "2026-12-08T09:00:00Z",
+        "validUntil": "2026-12-09T09:00:00Z",
+        "firm": true,
+        "evidenceRef": "synthetic:quote:Q1",
+        "minKg": 1,
+        "maxKg": 600,
+        "unitPaise": 6000,
+        "extra": {
+          "tax": 0,
+          "freight": 10000,
+          "handling": 0,
+          "storage": 0,
+          "coordination": 0,
+          "time": 0,
+          "replacement": 0,
+          "credits": 0
+        }
+      }
+    },
+    {
+      "id": "R2",
+      "buyerId": "B2",
+      "kg": 200,
+      "optIn": true,
+      "groupExtraPaise": 2000,
+      "evidenceRef": "synthetic:request:1",
+      "baseline": {
+        "id": "Q2",
+        "supplierId": "demo-supplier-Q2",
+        "scope": "individual",
+        "buyerId": "B2",
+        "terms": {
+          "item": "Rice",
+          "grade": "Synthetic Grade A",
+          "unit": "kg",
+          "deliveryPoint": "DEMO-HUB",
+          "deliveryDay": "2026-12-15",
+          "paymentTerms": "net_7_days",
+          "returnTerms": "replace_rejected"
+        },
+        "issuedAt": "2026-12-08T09:00:00Z",
+        "validUntil": "2026-12-09T09:00:00Z",
+        "firm": true,
+        "evidenceRef": "synthetic:quote:Q2",
+        "minKg": 1,
+        "maxKg": 600,
+        "unitPaise": 6000,
+        "extra": {
+          "tax": 0,
+          "freight": 10000,
+          "handling": 0,
+          "storage": 0,
+          "coordination": 0,
+          "time": 0,
+          "replacement": 0,
+          "credits": 0
+        }
+      }
+    },
+    {
+      "id": "R3",
+      "buyerId": "B3",
+      "kg": 300,
+      "optIn": true,
+      "groupExtraPaise": 2000,
+      "evidenceRef": "synthetic:request:2",
+      "baseline": {
+        "id": "Q3",
+        "supplierId": "demo-supplier-Q3",
+        "scope": "individual",
+        "buyerId": "B3",
+        "terms": {
+          "item": "Rice",
+          "grade": "Synthetic Grade A",
+          "unit": "kg",
+          "deliveryPoint": "DEMO-HUB",
+          "deliveryDay": "2026-12-15",
+          "paymentTerms": "net_7_days",
+          "returnTerms": "replace_rejected"
+        },
+        "issuedAt": "2026-12-08T09:00:00Z",
+        "validUntil": "2026-12-09T09:00:00Z",
+        "firm": true,
+        "evidenceRef": "synthetic:quote:Q3",
+        "minKg": 1,
+        "maxKg": 600,
+        "unitPaise": 6000,
+        "extra": {
+          "tax": 0,
+          "freight": 10000,
+          "handling": 0,
+          "storage": 0,
+          "coordination": 0,
+          "time": 0,
+          "replacement": 0,
+          "credits": 0
+        }
+      }
+    }
+  ],
+  "groupQuotes": [
+    {
+      "id": "G1",
+      "supplierId": "demo-supplier-G1",
+      "scope": "group",
+      "buyerId": null,
+      "terms": {
+        "item": "Rice",
+        "grade": "Synthetic Grade A",
+        "unit": "kg",
+        "deliveryPoint": "DEMO-HUB",
+        "deliveryDay": "2026-12-15",
+        "paymentTerms": "net_7_days",
+        "returnTerms": "replace_rejected"
+      },
+      "issuedAt": "2026-12-08T09:00:00Z",
+      "validUntil": "2026-12-09T09:00:00Z",
+      "firm": true,
+      "evidenceRef": "synthetic:quote:G1",
+      "minKg": 1,
+      "maxKg": 600,
+      "unitPaise": 5700,
+      "extra": {
+        "tax": 0,
+        "freight": 12000,
+        "handling": 0,
+        "storage": 0,
+        "coordination": 6000,
+        "time": 0,
+        "replacement": 0,
+        "credits": 0
+      }
+    }
+  ]
+}

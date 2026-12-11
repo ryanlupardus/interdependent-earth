@@ -1,0 +1,24 @@
+{
+  "checks": [
+    "31 phase catalog, unique IDs",
+    "25 replayable phases including 14 delegated",
+    "all newer required inputs have fixed pins",
+    "six exact replays required for brief",
+    "common fixture link and cost delta",
+    "separate scopes and no cross-fixture aggregation",
+    "unfunded loss visible",
+    "negative economic counterfactuals retained",
+    "complete service need not imply restored stock",
+    "no authority or real benefit granted",
+    "missing source returns BLOCKED",
+    "missing legacy harness returns BLOCKED",
+    "changed executable rejected before launch",
+    "changed receipt rejected before launch",
+    "runtime output mismatch fails",
+    "missing runtime blocked",
+    "runtime timeout fails",
+    "brief abstains if any replay unavailable"
+  ],
+  "passed": 18,
+  "realBenefitStatus": "NOT_ESTABLISHED"
+}

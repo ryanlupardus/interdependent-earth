@@ -1,0 +1,18 @@
+{
+  "status": "EXACT_COMMITTED_JS_REPLAY_MATCHED",
+  "ref": "b7006bddc54b79e8f487ad5c1650974ccaf1f3f7",
+  "checksPerRun": 8895,
+  "subsetsPerFactor": 255,
+  "cases": 765,
+  "blobs": {
+    "benchmark.cjs": "c713865229353f7866b10fbe5ffc76381bc7ec8b",
+    "summary.json": "17309bee0c46393499eb1248c0ae5b667dc2da6a",
+    "cases-0.json": "cc2bf92ca4d0578f74ad2dc1d3758e1b4a3cd864",
+    "cases-1.json": "1e38c8dd524802fb1b89dae97eec1b7c349165fb",
+    "cases-2.json": "935fa82e2e5e0ec462651688a2b106cf2339887a",
+    "cases-3.json": "36629588f080a9e038c0b5242a195556adacd19e",
+    "cases-4.json": "4f8e878d3c946b564d04a23c37575ca1b02c187a",
+    "cases-5.json": "f8613662e831575babaecf57837131e1d89ed559"
+  },
+  "limitations": "Exact source replay in JS tool runtime; no standalone Node process or independent review. Repeated arithmetic assertions are not independent tests."
+}

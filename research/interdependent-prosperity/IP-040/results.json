@@ -1,0 +1,105 @@
+{
+  "mode": "SYNTHETIC_WORKFLOW_SIMPLIFICATION",
+  "checks": [
+    "same disposition, economics and archive count: opt-out",
+    "same disposition, economics and archive count: no-offer",
+    "same disposition, economics and archive count: stress-block",
+    "same disposition, economics and archive count: one-quote",
+    "same disposition, economics and archive count: decline",
+    "same disposition, economics and archive count: withdraw",
+    "same disposition, economics and archive count: short",
+    "same disposition, economics and archive count: clean",
+    "same disposition, economics and archive count: adverse-correction",
+    "review and account remain distinct; failure before sync requires explicit recovery",
+    "post-sync interruption does not duplicate imported dispute or redisplay old comparison",
+    "a participant can dispute a reviewed outcome despite interrupted synchronization",
+    "invalid upstream review cannot authorize or create pending state"
+  ],
+  "cases": [
+    {
+      "name": "opt-out",
+      "before": 2,
+      "after": 2,
+      "manualTasks": 2,
+      "archiveRows": 0,
+      "differencesPaise": []
+    },
+    {
+      "name": "no-offer",
+      "before": 2,
+      "after": 2,
+      "manualTasks": 2,
+      "archiveRows": 0,
+      "differencesPaise": []
+    },
+    {
+      "name": "stress-block",
+      "before": 2,
+      "after": 2,
+      "manualTasks": 2,
+      "archiveRows": 0,
+      "differencesPaise": []
+    },
+    {
+      "name": "one-quote",
+      "before": 2,
+      "after": 2,
+      "manualTasks": 2,
+      "archiveRows": 0,
+      "differencesPaise": []
+    },
+    {
+      "name": "decline",
+      "before": 3,
+      "after": 3,
+      "manualTasks": 3,
+      "archiveRows": 0,
+      "differencesPaise": []
+    },
+    {
+      "name": "withdraw",
+      "before": 9,
+      "after": 9,
+      "manualTasks": 9,
+      "archiveRows": 0,
+      "differencesPaise": []
+    },
+    {
+      "name": "short",
+      "before": 11,
+      "after": 10,
+      "manualTasks": 10,
+      "archiveRows": 1,
+      "differencesPaise": []
+    },
+    {
+      "name": "clean",
+      "before": 12,
+      "after": 11,
+      "manualTasks": 11,
+      "archiveRows": 2,
+      "differencesPaise": [
+        18200
+      ]
+    },
+    {
+      "name": "adverse-correction",
+      "before": 18,
+      "after": 15,
+      "manualTasks": 15,
+      "archiveRows": 5,
+      "differencesPaise": [
+        7200,
+        18200
+      ]
+    }
+  ],
+  "totals": {
+    "before": 61,
+    "after": 56,
+    "manualTasks": 56
+  },
+  "realBenefitStatus": "NOT_ESTABLISHED",
+  "humanTimeSavings": "NOT_MEASURED",
+  "actionAuthority": "NONE"
+}

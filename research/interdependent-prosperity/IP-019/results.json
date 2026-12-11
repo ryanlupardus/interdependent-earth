@@ -1,0 +1,53 @@
+{
+  "node": "v22.16.0",
+  "passed": 31,
+  "tests": [
+    "native procurement reference and original mutation",
+    "signed procurement matches unchanged reference",
+    "signed access matches unchanged reference and preserves harm",
+    "unsigned baseline mutation rejected",
+    "signed changed procurement baseline rejected",
+    "signed changed access baseline rejected",
+    "inconsistent signed procurement plan rejected",
+    "unapproved history has no result",
+    "unaccepted observation has no result",
+    "wrong approval key rejected",
+    "same authority key rejected",
+    "wrong decision scope rejected",
+    "wrong window rejected",
+    "real mode rejected",
+    "truncated history rejected against host checkpoint",
+    "wrong checkpoint digest rejected",
+    "reordered history rejected",
+    "unsigned outcome amount mutation rejected",
+    "revised proposal requires new approval",
+    "legitimate revision and fresh approval",
+    "dispute withdraws current comparison",
+    "corrected outcome retains old signed history",
+    "unreviewed correction has no result",
+    "duplicate observation rejected",
+    "post-observation proposal revision rejected",
+    "revocation suppresses comparison",
+    "missing evidence retains abstention",
+    "duplicate evidence retains invalid input",
+    "consent missing retains abstention",
+    "duplicate invoice retains abstention",
+    "explicit limit: signed fictional references are not authentic evidence"
+  ],
+  "procurement": {
+    "originalPaise": 180000,
+    "legacyMutatedPaise": 280000,
+    "boundPaise": 180000,
+    "allMarkedPaid": false
+  },
+  "access": {
+    "cashDifferencePaise": 5000000,
+    "providerCostDifferencePaise": 2000000,
+    "unpaidMinutesChange": 300,
+    "adverse": [
+      "unpaid_work_increased"
+    ],
+    "correctedCashDifferencePaise": 4900000
+  },
+  "realBenefitStatus": "NOT_ESTABLISHED"
+}

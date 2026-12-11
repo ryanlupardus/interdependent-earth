@@ -1,0 +1,65 @@
+{
+  "mode": "SYNTHETIC_OFFLINE_QUALIFICATION",
+  "parent": "e1b0e68c228ac0d6af51f572c161e396129fd81d",
+  "runtime": "v22.16.0",
+  "platform": "linux",
+  "verifiedFiles": 18,
+  "requiredFiles": 18,
+  "problems": [],
+  "suites": [
+    {
+      "name": "custody-test-double",
+      "expectedChecks": 31,
+      "runs": [
+        {
+          "status": "EXACT_MATCH",
+          "exitCode": 0,
+          "stdoutSha256": "fbdb42d121af7fcbb5d8c8cb6f8b9f2cdeacc32560b5b4d387d2ad27196694b3"
+        },
+        {
+          "status": "EXACT_MATCH",
+          "exitCode": 0,
+          "stdoutSha256": "fbdb42d121af7fcbb5d8c8cb6f8b9f2cdeacc32560b5b4d387d2ad27196694b3"
+        }
+      ],
+      "status": "MATCHED_TWICE"
+    },
+    {
+      "name": "pinned-full-stack",
+      "expectedChecks": 9,
+      "runs": [
+        {
+          "status": "EXACT_MATCH",
+          "exitCode": 0,
+          "stdoutSha256": "fb288ab957eee917ff704bda87cfd44aba589e5c6f94b32f0408f029f96fca26"
+        },
+        {
+          "status": "EXACT_MATCH",
+          "exitCode": 0,
+          "stdoutSha256": "fb288ab957eee917ff704bda87cfd44aba589e5c6f94b32f0408f029f96fca26"
+        }
+      ],
+      "status": "MATCHED_TWICE"
+    },
+    {
+      "name": "pinned-boundaries",
+      "expectedChecks": 11,
+      "runs": [
+        {
+          "status": "EXACT_MATCH",
+          "exitCode": 0,
+          "stdoutSha256": "a88df1808ba7b0354181f2a10a0ed21cf052b403f30575da2f78550cf568ab87"
+        },
+        {
+          "status": "EXACT_MATCH",
+          "exitCode": 0,
+          "stdoutSha256": "a88df1808ba7b0354181f2a10a0ed21cf052b403f30575da2f78550cf568ab87"
+        }
+      ],
+      "status": "MATCHED_TWICE"
+    }
+  ],
+  "realBenefitStatus": "NOT_ESTABLISHED",
+  "actionAuthority": "NONE",
+  "status": "SYNTHETIC_SLICE_REPLAY_MATCHED"
+}

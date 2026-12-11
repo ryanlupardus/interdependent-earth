@@ -1,0 +1,18 @@
+{
+  "mode": "SYNTHETIC_OFFLINE_QUALIFICATION",
+  "parent": "e1b0e68c228ac0d6af51f572c161e396129fd81d",
+  "runtime": "v22.16.0",
+  "platform": "linux",
+  "verifiedFiles": 17,
+  "requiredFiles": 18,
+  "problems": [
+    {
+      "name": "IP-036/boundaries.json",
+      "status": "BLOB_MISMATCH"
+    }
+  ],
+  "suites": [],
+  "realBenefitStatus": "NOT_ESTABLISHED",
+  "actionAuthority": "NONE",
+  "status": "BLOCKED_SOURCE_VERIFICATION"
+}

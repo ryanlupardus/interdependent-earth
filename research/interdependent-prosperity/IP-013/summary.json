@@ -1,0 +1,1608 @@
+{
+  "checks": 18481,
+  "inputs": {
+    "demand": 10,
+    "groups": {
+      "corridor_N": 12,
+      "material_X": 9,
+      "local_power": 12,
+      "corridor_S": 6,
+      "local_material": 5
+    },
+    "suppliers": [
+      {
+        "id": "A",
+        "local": true,
+        "cap": 8,
+        "cost": 1000,
+        "fee": 100,
+        "uses": [
+          "corridor_N",
+          "material_X",
+          "local_power"
+        ]
+      },
+      {
+        "id": "B",
+        "local": true,
+        "cap": 7,
+        "cost": 1050,
+        "fee": 100,
+        "uses": [
+          "corridor_N",
+          "material_X",
+          "local_power"
+        ]
+      },
+      {
+        "id": "C",
+        "local": false,
+        "cap": 10,
+        "cost": 900,
+        "fee": 200,
+        "uses": [
+          "corridor_N"
+        ]
+      },
+      {
+        "id": "D",
+        "local": false,
+        "cap": 6,
+        "cost": 1250,
+        "fee": 300,
+        "uses": [
+          "corridor_S"
+        ]
+      },
+      {
+        "id": "E",
+        "local": true,
+        "cap": 5,
+        "cost": 1450,
+        "fee": 400,
+        "uses": [
+          "local_material",
+          "local_power"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "normal",
+        "groupsOff": [],
+        "suppliersOff": [],
+        "design": false
+      },
+      {
+        "id": "corridor_N_off",
+        "groupsOff": [
+          "corridor_N"
+        ],
+        "suppliersOff": [],
+        "design": true
+      },
+      {
+        "id": "material_X_off",
+        "groupsOff": [
+          "material_X"
+        ],
+        "suppliersOff": [],
+        "design": true
+      },
+      {
+        "id": "local_power_off",
+        "groupsOff": [
+          "local_power"
+        ],
+        "suppliersOff": [],
+        "design": true
+      },
+      {
+        "id": "corridor_S_off",
+        "groupsOff": [
+          "corridor_S"
+        ],
+        "suppliersOff": [],
+        "design": true
+      },
+      {
+        "id": "local_material_off",
+        "groupsOff": [
+          "local_material"
+        ],
+        "suppliersOff": [],
+        "design": true
+      },
+      {
+        "id": "A_off",
+        "groupsOff": [],
+        "suppliersOff": [
+          "A"
+        ],
+        "design": true
+      },
+      {
+        "id": "B_off",
+        "groupsOff": [],
+        "suppliersOff": [
+          "B"
+        ],
+        "design": true
+      },
+      {
+        "id": "C_off",
+        "groupsOff": [],
+        "suppliersOff": [
+          "C"
+        ],
+        "design": true
+      },
+      {
+        "id": "D_off",
+        "groupsOff": [],
+        "suppliersOff": [
+          "D"
+        ],
+        "design": true
+      },
+      {
+        "id": "E_off",
+        "groupsOff": [],
+        "suppliersOff": [
+          "E"
+        ],
+        "design": true
+      },
+      {
+        "id": "compound_N_power",
+        "groupsOff": [
+          "corridor_N",
+          "local_power"
+        ],
+        "suppliersOff": [],
+        "design": false
+      },
+      {
+        "id": "E_unqualified",
+        "groupsOff": [],
+        "suppliersOff": [
+          "E"
+        ],
+        "design": false
+      },
+      {
+        "id": "N_E_unqualified",
+        "groupsOff": [
+          "corridor_N"
+        ],
+        "suppliersOff": [
+          "E"
+        ],
+        "design": false
+      }
+    ]
+  },
+  "summary": {
+    "policies": [
+      {
+        "name": "least_cost",
+        "mask": 4,
+        "suppliers": [
+          "C"
+        ],
+        "readinessFee": 200,
+        "normal": {
+          "cost": 9200,
+          "q": [
+            0,
+            0,
+            10,
+            0,
+            0
+          ]
+        },
+        "normalPremium": 0,
+        "scenarios": [
+          {
+            "id": "corridor_N_off",
+            "design": true,
+            "physicalLots": 0,
+            "fullCost": null,
+            "fundedLots": 0,
+            "fundedCost": 200,
+            "allocation": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "material_X_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9200,
+            "fundedLots": 10,
+            "fundedCost": 9200,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "local_power_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9200,
+            "fundedLots": 10,
+            "fundedCost": 9200,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "corridor_S_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9200,
+            "fundedLots": 10,
+            "fundedCost": 9200,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "local_material_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9200,
+            "fundedLots": 10,
+            "fundedCost": 9200,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "A_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9200,
+            "fundedLots": 10,
+            "fundedCost": 9200,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "B_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9200,
+            "fundedLots": 10,
+            "fundedCost": 9200,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "C_off",
+            "design": true,
+            "physicalLots": 0,
+            "fullCost": null,
+            "fundedLots": 0,
+            "fundedCost": 200,
+            "allocation": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "D_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9200,
+            "fundedLots": 10,
+            "fundedCost": 9200,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "E_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9200,
+            "fundedLots": 10,
+            "fundedCost": 9200,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "compound_N_power",
+            "design": false,
+            "physicalLots": 0,
+            "fullCost": null,
+            "fundedLots": 0,
+            "fundedCost": 200,
+            "allocation": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "E_unqualified",
+            "design": false,
+            "physicalLots": 10,
+            "fullCost": 9200,
+            "fundedLots": 10,
+            "fundedCost": 9200,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "N_E_unqualified",
+            "design": false,
+            "physicalLots": 0,
+            "fullCost": null,
+            "fundedLots": 0,
+            "fundedCost": 200,
+            "allocation": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          }
+        ],
+        "worstDesignFundedLots": 0,
+        "worstDesignPhysicalLots": 0
+      },
+      {
+        "name": "local_only",
+        "mask": 19,
+        "suppliers": [
+          "A",
+          "B",
+          "E"
+        ],
+        "readinessFee": 600,
+        "normal": {
+          "cost": 11100,
+          "q": [
+            8,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "normalPremium": 1900,
+        "scenarios": [
+          {
+            "id": "corridor_N_off",
+            "design": true,
+            "physicalLots": 5,
+            "fullCost": null,
+            "fundedLots": 5,
+            "fundedCost": 7850,
+            "allocation": [
+              0,
+              0,
+              0,
+              0,
+              5
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "material_X_off",
+            "design": true,
+            "physicalLots": 5,
+            "fullCost": null,
+            "fundedLots": 5,
+            "fundedCost": 7850,
+            "allocation": [
+              0,
+              0,
+              0,
+              0,
+              5
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "local_power_off",
+            "design": true,
+            "physicalLots": 0,
+            "fullCost": null,
+            "fundedLots": 0,
+            "fundedCost": 600,
+            "allocation": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "corridor_S_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 11100,
+            "fundedLots": 10,
+            "fundedCost": 11100,
+            "allocation": [
+              8,
+              1,
+              0,
+              0,
+              1
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "local_material_off",
+            "design": true,
+            "physicalLots": 9,
+            "fullCost": null,
+            "fundedLots": 9,
+            "fundedCost": 9650,
+            "allocation": [
+              8,
+              1,
+              0,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "A_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 12300,
+            "fundedLots": 10,
+            "fundedCost": 12300,
+            "allocation": [
+              0,
+              7,
+              0,
+              0,
+              3
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "B_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 11500,
+            "fundedLots": 10,
+            "fundedCost": 11500,
+            "allocation": [
+              8,
+              0,
+              0,
+              0,
+              2
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "C_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 11100,
+            "fundedLots": 10,
+            "fundedCost": 11100,
+            "allocation": [
+              8,
+              1,
+              0,
+              0,
+              1
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "D_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 11100,
+            "fundedLots": 10,
+            "fundedCost": 11100,
+            "allocation": [
+              8,
+              1,
+              0,
+              0,
+              1
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "E_off",
+            "design": true,
+            "physicalLots": 9,
+            "fullCost": null,
+            "fundedLots": 9,
+            "fundedCost": 9650,
+            "allocation": [
+              8,
+              1,
+              0,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "compound_N_power",
+            "design": false,
+            "physicalLots": 0,
+            "fullCost": null,
+            "fundedLots": 0,
+            "fundedCost": 600,
+            "allocation": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "E_unqualified",
+            "design": false,
+            "physicalLots": 9,
+            "fullCost": null,
+            "fundedLots": 9,
+            "fundedCost": 9650,
+            "allocation": [
+              8,
+              1,
+              0,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "N_E_unqualified",
+            "design": false,
+            "physicalLots": 0,
+            "fullCost": null,
+            "fundedLots": 0,
+            "fundedCost": 600,
+            "allocation": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          }
+        ],
+        "worstDesignFundedLots": 0,
+        "worstDesignPhysicalLots": 0
+      },
+      {
+        "name": "nominal_diversification",
+        "mask": 5,
+        "suppliers": [
+          "A",
+          "C"
+        ],
+        "readinessFee": 300,
+        "normal": {
+          "cost": 9700,
+          "q": [
+            4,
+            0,
+            6,
+            0,
+            0
+          ]
+        },
+        "normalPremium": 500,
+        "scenarios": [
+          {
+            "id": "corridor_N_off",
+            "design": true,
+            "physicalLots": 0,
+            "fullCost": null,
+            "fundedLots": 0,
+            "fundedCost": 300,
+            "allocation": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "material_X_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9300,
+            "fundedLots": 10,
+            "fundedCost": 9300,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "local_power_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9300,
+            "fundedLots": 10,
+            "fundedCost": 9300,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "corridor_S_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9300,
+            "fundedLots": 10,
+            "fundedCost": 9300,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "local_material_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9300,
+            "fundedLots": 10,
+            "fundedCost": 9300,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "A_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9300,
+            "fundedLots": 10,
+            "fundedCost": 9300,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "B_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9300,
+            "fundedLots": 10,
+            "fundedCost": 9300,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "C_off",
+            "design": true,
+            "physicalLots": 8,
+            "fullCost": null,
+            "fundedLots": 8,
+            "fundedCost": 8300,
+            "allocation": [
+              8,
+              0,
+              0,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "D_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9300,
+            "fundedLots": 10,
+            "fundedCost": 9300,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "E_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9300,
+            "fundedLots": 10,
+            "fundedCost": 9300,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "compound_N_power",
+            "design": false,
+            "physicalLots": 0,
+            "fullCost": null,
+            "fundedLots": 0,
+            "fundedCost": 300,
+            "allocation": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "E_unqualified",
+            "design": false,
+            "physicalLots": 10,
+            "fullCost": 9300,
+            "fundedLots": 10,
+            "fundedCost": 9300,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "N_E_unqualified",
+            "design": false,
+            "physicalLots": 0,
+            "fullCost": null,
+            "fundedLots": 0,
+            "fundedCost": 300,
+            "allocation": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          }
+        ],
+        "worstDesignFundedLots": 0,
+        "worstDesignPhysicalLots": 0
+      },
+      {
+        "name": "stress_aware",
+        "mask": 28,
+        "suppliers": [
+          "C",
+          "D",
+          "E"
+        ],
+        "readinessFee": 900,
+        "normal": {
+          "cost": 9900,
+          "q": [
+            0,
+            0,
+            10,
+            0,
+            0
+          ]
+        },
+        "normalPremium": 700,
+        "scenarios": [
+          {
+            "id": "corridor_N_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 14200,
+            "fundedLots": 9,
+            "fundedCost": 12750,
+            "allocation": [
+              0,
+              0,
+              0,
+              6,
+              3
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "material_X_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9900,
+            "fundedLots": 10,
+            "fundedCost": 9900,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "local_power_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9900,
+            "fundedLots": 10,
+            "fundedCost": 9900,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "corridor_S_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9900,
+            "fundedLots": 10,
+            "fundedCost": 9900,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "local_material_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9900,
+            "fundedLots": 10,
+            "fundedCost": 9900,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "A_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9900,
+            "fundedLots": 10,
+            "fundedCost": 9900,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "B_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9900,
+            "fundedLots": 10,
+            "fundedCost": 9900,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "C_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 14200,
+            "fundedLots": 9,
+            "fundedCost": 12750,
+            "allocation": [
+              0,
+              0,
+              0,
+              6,
+              3
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "D_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9900,
+            "fundedLots": 10,
+            "fundedCost": 9900,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "E_off",
+            "design": true,
+            "physicalLots": 10,
+            "fullCost": 9900,
+            "fundedLots": 10,
+            "fundedCost": 9900,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "compound_N_power",
+            "design": false,
+            "physicalLots": 6,
+            "fullCost": null,
+            "fundedLots": 6,
+            "fundedCost": 8400,
+            "allocation": [
+              0,
+              0,
+              0,
+              6,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "E_unqualified",
+            "design": false,
+            "physicalLots": 10,
+            "fullCost": 9900,
+            "fundedLots": 10,
+            "fundedCost": 9900,
+            "allocation": [
+              0,
+              0,
+              10,
+              0,
+              0
+            ],
+            "budgetFeasible": true
+          },
+          {
+            "id": "N_E_unqualified",
+            "design": false,
+            "physicalLots": 6,
+            "fullCost": null,
+            "fundedLots": 6,
+            "fundedCost": 8400,
+            "allocation": [
+              0,
+              0,
+              0,
+              6,
+              0
+            ],
+            "budgetFeasible": true
+          }
+        ],
+        "worstDesignFundedLots": 9,
+        "worstDesignPhysicalLots": 10
+      }
+    ],
+    "grid": [
+      {
+        "normalCap": 9500,
+        "emergencyCap": 10000,
+        "chosen": {
+          "mask": 12,
+          "suppliers": [
+            "C",
+            "D"
+          ],
+          "normalCost": 9500,
+          "worst": 6,
+          "sumLots": 92,
+          "stress": {
+            "corridor_N_off": 6,
+            "material_X_off": 10,
+            "local_power_off": 10,
+            "corridor_S_off": 10,
+            "local_material_off": 10,
+            "A_off": 10,
+            "B_off": 10,
+            "C_off": 6,
+            "D_off": 10,
+            "E_off": 10
+          }
+        }
+      },
+      {
+        "normalCap": 9500,
+        "emergencyCap": 12000,
+        "chosen": {
+          "mask": 12,
+          "suppliers": [
+            "C",
+            "D"
+          ],
+          "normalCost": 9500,
+          "worst": 6,
+          "sumLots": 92,
+          "stress": {
+            "corridor_N_off": 6,
+            "material_X_off": 10,
+            "local_power_off": 10,
+            "corridor_S_off": 10,
+            "local_material_off": 10,
+            "A_off": 10,
+            "B_off": 10,
+            "C_off": 6,
+            "D_off": 10,
+            "E_off": 10
+          }
+        }
+      },
+      {
+        "normalCap": 9500,
+        "emergencyCap": 14000,
+        "chosen": {
+          "mask": 12,
+          "suppliers": [
+            "C",
+            "D"
+          ],
+          "normalCost": 9500,
+          "worst": 6,
+          "sumLots": 92,
+          "stress": {
+            "corridor_N_off": 6,
+            "material_X_off": 10,
+            "local_power_off": 10,
+            "corridor_S_off": 10,
+            "local_material_off": 10,
+            "A_off": 10,
+            "B_off": 10,
+            "C_off": 6,
+            "D_off": 10,
+            "E_off": 10
+          }
+        }
+      },
+      {
+        "normalCap": 9500,
+        "emergencyCap": 16000,
+        "chosen": {
+          "mask": 12,
+          "suppliers": [
+            "C",
+            "D"
+          ],
+          "normalCost": 9500,
+          "worst": 6,
+          "sumLots": 92,
+          "stress": {
+            "corridor_N_off": 6,
+            "material_X_off": 10,
+            "local_power_off": 10,
+            "corridor_S_off": 10,
+            "local_material_off": 10,
+            "A_off": 10,
+            "B_off": 10,
+            "C_off": 6,
+            "D_off": 10,
+            "E_off": 10
+          }
+        }
+      },
+      {
+        "normalCap": 10000,
+        "emergencyCap": 10000,
+        "chosen": {
+          "mask": 28,
+          "suppliers": [
+            "C",
+            "D",
+            "E"
+          ],
+          "normalCost": 9900,
+          "worst": 7,
+          "sumLots": 94,
+          "stress": {
+            "corridor_N_off": 7,
+            "material_X_off": 10,
+            "local_power_off": 10,
+            "corridor_S_off": 10,
+            "local_material_off": 10,
+            "A_off": 10,
+            "B_off": 10,
+            "C_off": 7,
+            "D_off": 10,
+            "E_off": 10
+          }
+        }
+      },
+      {
+        "normalCap": 10000,
+        "emergencyCap": 12000,
+        "chosen": {
+          "mask": 28,
+          "suppliers": [
+            "C",
+            "D",
+            "E"
+          ],
+          "normalCost": 9900,
+          "worst": 8,
+          "sumLots": 96,
+          "stress": {
+            "corridor_N_off": 8,
+            "material_X_off": 10,
+            "local_power_off": 10,
+            "corridor_S_off": 10,
+            "local_material_off": 10,
+            "A_off": 10,
+            "B_off": 10,
+            "C_off": 8,
+            "D_off": 10,
+            "E_off": 10
+          }
+        }
+      },
+      {
+        "normalCap": 10000,
+        "emergencyCap": 14000,
+        "chosen": {
+          "mask": 28,
+          "suppliers": [
+            "C",
+            "D",
+            "E"
+          ],
+          "normalCost": 9900,
+          "worst": 9,
+          "sumLots": 98,
+          "stress": {
+            "corridor_N_off": 9,
+            "material_X_off": 10,
+            "local_power_off": 10,
+            "corridor_S_off": 10,
+            "local_material_off": 10,
+            "A_off": 10,
+            "B_off": 10,
+            "C_off": 9,
+            "D_off": 10,
+            "E_off": 10
+          }
+        }
+      },
+      {
+        "normalCap": 10000,
+        "emergencyCap": 16000,
+        "chosen": {
+          "mask": 28,
+          "suppliers": [
+            "C",
+            "D",
+            "E"
+          ],
+          "normalCost": 9900,
+          "worst": 10,
+          "sumLots": 100,
+          "stress": {
+            "corridor_N_off": 10,
+            "material_X_off": 10,
+            "local_power_off": 10,
+            "corridor_S_off": 10,
+            "local_material_off": 10,
+            "A_off": 10,
+            "B_off": 10,
+            "C_off": 10,
+            "D_off": 10,
+            "E_off": 10
+          }
+        }
+      },
+      {
+        "normalCap": 11000,
+        "emergencyCap": 10000,
+        "chosen": {
+          "mask": 28,
+          "suppliers": [
+            "C",
+            "D",
+            "E"
+          ],
+          "normalCost": 9900,
+          "worst": 7,
+          "sumLots": 94,
+          "stress": {
+            "corridor_N_off": 7,
+            "material_X_off": 10,
+            "local_power_off": 10,
+            "corridor_S_off": 10,
+            "local_material_off": 10,
+            "A_off": 10,
+            "B_off": 10,
+            "C_off": 7,
+            "D_off": 10,
+            "E_off": 10
+          }
+        }
+      },
+      {
+        "normalCap": 11000,
+        "emergencyCap": 12000,
+        "chosen": {
+          "mask": 28,
+          "suppliers": [
+            "C",
+            "D",
+            "E"
+          ],
+          "normalCost": 9900,
+          "worst": 8,
+          "sumLots": 96,
+          "stress": {
+            "corridor_N_off": 8,
+            "material_X_off": 10,
+            "local_power_off": 10,
+            "corridor_S_off": 10,
+            "local_material_off": 10,
+            "A_off": 10,
+            "B_off": 10,
+            "C_off": 8,
+            "D_off": 10,
+            "E_off": 10
+          }
+        }
+      },
+      {
+        "normalCap": 11000,
+        "emergencyCap": 14000,
+        "chosen": {
+          "mask": 28,
+          "suppliers": [
+            "C",
+            "D",
+            "E"
+          ],
+          "normalCost": 9900,
+          "worst": 9,
+          "sumLots": 98,
+          "stress": {
+            "corridor_N_off": 9,
+            "material_X_off": 10,
+            "local_power_off": 10,
+            "corridor_S_off": 10,
+            "local_material_off": 10,
+            "A_off": 10,
+            "B_off": 10,
+            "C_off": 9,
+            "D_off": 10,
+            "E_off": 10
+          }
+        }
+      },
+      {
+        "normalCap": 11000,
+        "emergencyCap": 16000,
+        "chosen": {
+          "mask": 28,
+          "suppliers": [
+            "C",
+            "D",
+            "E"
+          ],
+          "normalCost": 9900,
+          "worst": 10,
+          "sumLots": 100,
+          "stress": {
+            "corridor_N_off": 10,
+            "material_X_off": 10,
+            "local_power_off": 10,
+            "corridor_S_off": 10,
+            "local_material_off": 10,
+            "A_off": 10,
+            "B_off": 10,
+            "C_off": 10,
+            "D_off": 10,
+            "E_off": 10
+          }
+        }
+      },
+      {
+        "normalCap": 12000,
+        "emergencyCap": 10000,
+        "chosen": {
+          "mask": 28,
+          "suppliers": [
+            "C",
+            "D",
+            "E"
+          ],
+          "normalCost": 9900,
+          "worst": 7,
+          "sumLots": 94,
+          "stress": {
+            "corridor_N_off": 7,
+            "material_X_off": 10,
+            "local_power_off": 10,
+            "corridor_S_off": 10,
+            "local_material_off": 10,
+            "A_off": 10,
+            "B_off": 10,
+            "C_off": 7,
+            "D_off": 10,
+            "E_off": 10
+          }
+        }
+      },
+      {
+        "normalCap": 12000,
+        "emergencyCap": 12000,
+        "chosen": {
+          "mask": 28,
+          "suppliers": [
+            "C",
+            "D",
+            "E"
+          ],
+          "normalCost": 9900,
+          "worst": 8,
+          "sumLots": 96,
+          "stress": {
+            "corridor_N_off": 8,
+            "material_X_off": 10,
+            "local_power_off": 10,
+            "corridor_S_off": 10,
+            "local_material_off": 10,
+            "A_off": 10,
+            "B_off": 10,
+            "C_off": 8,
+            "D_off": 10,
+            "E_off": 10
+          }
+        }
+      },
+      {
+        "normalCap": 12000,
+        "emergencyCap": 14000,
+        "chosen": {
+          "mask": 28,
+          "suppliers": [
+            "C",
+            "D",
+            "E"
+          ],
+          "normalCost": 9900,
+          "worst": 9,
+          "sumLots": 98,
+          "stress": {
+            "corridor_N_off": 9,
+            "material_X_off": 10,
+            "local_power_off": 10,
+            "corridor_S_off": 10,
+            "local_material_off": 10,
+            "A_off": 10,
+            "B_off": 10,
+            "C_off": 9,
+            "D_off": 10,
+            "E_off": 10
+          }
+        }
+      },
+      {
+        "normalCap": 12000,
+        "emergencyCap": 16000,
+        "chosen": {
+          "mask": 28,
+          "suppliers": [
+            "C",
+            "D",
+            "E"
+          ],
+          "normalCost": 9900,
+          "worst": 10,
+          "sumLots": 100,
+          "stress": {
+            "corridor_N_off": 10,
+            "material_X_off": 10,
+            "local_power_off": 10,
+            "corridor_S_off": 10,
+            "local_material_off": 10,
+            "A_off": 10,
+            "B_off": 10,
+            "C_off": 10,
+            "D_off": 10,
+            "E_off": 10
+          }
+        }
+      }
+    ],
+    "minFullServiceEmergencyBudget": {
+      "mask": 28,
+      "suppliers": [
+        "C",
+        "D",
+        "E"
+      ],
+      "normalCost": 9900,
+      "minEmergencyCap": 14200
+    },
+    "allFullServicePortfolios": [
+      {
+        "mask": 28,
+        "suppliers": [
+          "C",
+          "D",
+          "E"
+        ],
+        "normalCost": 9900,
+        "minEmergencyCap": 14200
+      },
+      {
+        "mask": 29,
+        "suppliers": [
+          "A",
+          "C",
+          "D",
+          "E"
+        ],
+        "normalCost": 10000,
+        "minEmergencyCap": 14300
+      },
+      {
+        "mask": 30,
+        "suppliers": [
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "normalCost": 10000,
+        "minEmergencyCap": 14300
+      },
+      {
+        "mask": 31,
+        "suppliers": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "normalCost": 10100,
+        "minEmergencyCap": 14400
+      }
+    ],
+    "enumeratedPortfolios": 31,
+    "scenarios": 14,
+    "allocationLeaves": 25955,
+    "feasibleAllocationLeaves": 10402
+  }
+}

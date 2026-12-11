@@ -1,0 +1,5592 @@
+{
+  "status": "SYNTHETIC_ADOPTION_COST_RECOVERY_SCREEN",
+  "checks": 8895,
+  "inputs": {
+    "members": [
+      {
+        "id": "O1",
+        "spend": 20000,
+        "admin": 300,
+        "setup": 600
+      },
+      {
+        "id": "O2",
+        "spend": 30000,
+        "admin": 350,
+        "setup": 900
+      },
+      {
+        "id": "O3",
+        "spend": 40000,
+        "admin": 400,
+        "setup": 1200
+      },
+      {
+        "id": "O4",
+        "spend": 50000,
+        "admin": 450,
+        "setup": 1500
+      },
+      {
+        "id": "O5",
+        "spend": 60000,
+        "admin": 500,
+        "setup": 1800
+      },
+      {
+        "id": "O6",
+        "spend": 80000,
+        "admin": 600,
+        "setup": 2400
+      },
+      {
+        "id": "O7",
+        "spend": 100000,
+        "admin": 700,
+        "setup": 3000
+      },
+      {
+        "id": "O8",
+        "spend": 120000,
+        "admin": 900,
+        "setup": 3600
+      }
+    ],
+    "factors": [
+      50,
+      75,
+      100
+    ],
+    "policies": [
+      "equal",
+      "capacity",
+      "performance"
+    ],
+    "horizonMonths": 6
+  },
+  "summary": [
+    {
+      "factor": 50,
+      "policies": {
+        "equal": {
+          "feasibleSubsets": 0,
+          "maxMembers": 0,
+          "best": null
+        },
+        "capacity": {
+          "feasibleSubsets": 0,
+          "maxMembers": 0,
+          "best": null
+        },
+        "performance": {
+          "feasibleSubsets": 0,
+          "maxMembers": 0,
+          "best": null
+        }
+      },
+      "fullCohort": {
+        "context": {
+          "mask": 255,
+          "factor": 50,
+          "n": 8,
+          "spend": 500000,
+          "bps": 500,
+          "recurring": 8000,
+          "K": 10500,
+          "openingCash": 23000,
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 500,
+              "G": 200,
+              "setupMonthly": 100,
+              "H": 0
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 750,
+              "G": 400,
+              "setupMonthly": 150,
+              "H": 150
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 1000,
+              "G": 600,
+              "setupMonthly": 200,
+              "H": 300
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 1250,
+              "G": 800,
+              "setupMonthly": 250,
+              "H": 450
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 1500,
+              "G": 1000,
+              "setupMonthly": 300,
+              "H": 600
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 2000,
+              "G": 1400,
+              "setupMonthly": 400,
+              "H": 900
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 2500,
+              "G": 1800,
+              "setupMonthly": 500,
+              "H": 1200
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 3000,
+              "G": 2100,
+              "setupMonthly": 600,
+              "H": 1400
+            }
+          ]
+        },
+        "plans": {
+          "equal": {
+            "policy": "equal",
+            "feasible": false,
+            "reason": "member_floor",
+            "headroomTotal": 5000,
+            "minimumHeadroom": 0,
+            "fees": {
+              "O1": 1313,
+              "O2": 1313,
+              "O3": 1313,
+              "O4": 1313,
+              "O5": 1312,
+              "O6": 1312,
+              "O7": 1312,
+              "O8": 1312
+            },
+            "rows": [
+              {
+                "id": "O1",
+                "spend": 20000,
+                "admin": 300,
+                "setup": 600,
+                "gross": 500,
+                "G": 200,
+                "setupMonthly": 100,
+                "H": 0,
+                "fee": 1313,
+                "retained": -1213
+              },
+              {
+                "id": "O2",
+                "spend": 30000,
+                "admin": 350,
+                "setup": 900,
+                "gross": 750,
+                "G": 400,
+                "setupMonthly": 150,
+                "H": 150,
+                "fee": 1313,
+                "retained": -1063
+              },
+              {
+                "id": "O3",
+                "spend": 40000,
+                "admin": 400,
+                "setup": 1200,
+                "gross": 1000,
+                "G": 600,
+                "setupMonthly": 200,
+                "H": 300,
+                "fee": 1313,
+                "retained": -913
+              },
+              {
+                "id": "O4",
+                "spend": 50000,
+                "admin": 450,
+                "setup": 1500,
+                "gross": 1250,
+                "G": 800,
+                "setupMonthly": 250,
+                "H": 450,
+                "fee": 1313,
+                "retained": -763
+              },
+              {
+                "id": "O5",
+                "spend": 60000,
+                "admin": 500,
+                "setup": 1800,
+                "gross": 1500,
+                "G": 1000,
+                "setupMonthly": 300,
+                "H": 600,
+                "fee": 1312,
+                "retained": -612
+              },
+              {
+                "id": "O6",
+                "spend": 80000,
+                "admin": 600,
+                "setup": 2400,
+                "gross": 2000,
+                "G": 1400,
+                "setupMonthly": 400,
+                "H": 900,
+                "fee": 1312,
+                "retained": -312
+              },
+              {
+                "id": "O7",
+                "spend": 100000,
+                "admin": 700,
+                "setup": 3000,
+                "gross": 2500,
+                "G": 1800,
+                "setupMonthly": 500,
+                "H": 1200,
+                "fee": 1312,
+                "retained": -12
+              },
+              {
+                "id": "O8",
+                "spend": 120000,
+                "admin": 900,
+                "setup": 3600,
+                "gross": 3000,
+                "G": 2100,
+                "setupMonthly": 600,
+                "H": 1400,
+                "fee": 1312,
+                "retained": 188
+              }
+            ],
+            "revenue": 10500,
+            "operatorNet": 0,
+            "operatorRecurringNet": 2500,
+            "retainedTotal": -4700,
+            "minimumRetained": -1213,
+            "sixMonthMemberNet": -28200,
+            "sixMonthOperatorNet": 0
+          },
+          "capacity": {
+            "policy": "capacity",
+            "feasible": false,
+            "reason": "insufficient_nonnegative_fee_capacity",
+            "headroomTotal": 5000,
+            "minimumHeadroom": 0,
+            "fees": null
+          },
+          "performance": {
+            "policy": "performance",
+            "feasible": false,
+            "reason": "operator_shortfall",
+            "headroomTotal": 5000,
+            "minimumHeadroom": 0,
+            "fees": {
+              "O1": 0,
+              "O2": 150,
+              "O3": 300,
+              "O4": 400,
+              "O5": 500,
+              "O6": 700,
+              "O7": 900,
+              "O8": 1050
+            },
+            "rows": [
+              {
+                "id": "O1",
+                "spend": 20000,
+                "admin": 300,
+                "setup": 600,
+                "gross": 500,
+                "G": 200,
+                "setupMonthly": 100,
+                "H": 0,
+                "fee": 0,
+                "retained": 100
+              },
+              {
+                "id": "O2",
+                "spend": 30000,
+                "admin": 350,
+                "setup": 900,
+                "gross": 750,
+                "G": 400,
+                "setupMonthly": 150,
+                "H": 150,
+                "fee": 150,
+                "retained": 100
+              },
+              {
+                "id": "O3",
+                "spend": 40000,
+                "admin": 400,
+                "setup": 1200,
+                "gross": 1000,
+                "G": 600,
+                "setupMonthly": 200,
+                "H": 300,
+                "fee": 300,
+                "retained": 100
+              },
+              {
+                "id": "O4",
+                "spend": 50000,
+                "admin": 450,
+                "setup": 1500,
+                "gross": 1250,
+                "G": 800,
+                "setupMonthly": 250,
+                "H": 450,
+                "fee": 400,
+                "retained": 150
+              },
+              {
+                "id": "O5",
+                "spend": 60000,
+                "admin": 500,
+                "setup": 1800,
+                "gross": 1500,
+                "G": 1000,
+                "setupMonthly": 300,
+                "H": 600,
+                "fee": 500,
+                "retained": 200
+              },
+              {
+                "id": "O6",
+                "spend": 80000,
+                "admin": 600,
+                "setup": 2400,
+                "gross": 2000,
+                "G": 1400,
+                "setupMonthly": 400,
+                "H": 900,
+                "fee": 700,
+                "retained": 300
+              },
+              {
+                "id": "O7",
+                "spend": 100000,
+                "admin": 700,
+                "setup": 3000,
+                "gross": 2500,
+                "G": 1800,
+                "setupMonthly": 500,
+                "H": 1200,
+                "fee": 900,
+                "retained": 400
+              },
+              {
+                "id": "O8",
+                "spend": 120000,
+                "admin": 900,
+                "setup": 3600,
+                "gross": 3000,
+                "G": 2100,
+                "setupMonthly": 600,
+                "H": 1400,
+                "fee": 1050,
+                "retained": 450
+              }
+            ],
+            "revenue": 4000,
+            "operatorNet": -6500,
+            "operatorRecurringNet": -4000,
+            "retainedTotal": 1800,
+            "minimumRetained": 100,
+            "sixMonthMemberNet": 10800,
+            "sixMonthOperatorNet": -39000
+          }
+        }
+      }
+    },
+    {
+      "factor": 75,
+      "policies": {
+        "equal": {
+          "feasibleSubsets": 0,
+          "maxMembers": 0,
+          "best": null
+        },
+        "capacity": {
+          "feasibleSubsets": 6,
+          "maxMembers": 8,
+          "best": {
+            "context": {
+              "mask": 255,
+              "factor": 75,
+              "n": 8,
+              "spend": 500000,
+              "bps": 500,
+              "recurring": 8000,
+              "K": 10500,
+              "openingCash": 23000,
+              "rows": [
+                {
+                  "id": "O1",
+                  "spend": 20000,
+                  "admin": 300,
+                  "setup": 600,
+                  "gross": 750,
+                  "G": 450,
+                  "setupMonthly": 100,
+                  "H": 250
+                },
+                {
+                  "id": "O2",
+                  "spend": 30000,
+                  "admin": 350,
+                  "setup": 900,
+                  "gross": 1125,
+                  "G": 775,
+                  "setupMonthly": 150,
+                  "H": 525
+                },
+                {
+                  "id": "O3",
+                  "spend": 40000,
+                  "admin": 400,
+                  "setup": 1200,
+                  "gross": 1500,
+                  "G": 1100,
+                  "setupMonthly": 200,
+                  "H": 800
+                },
+                {
+                  "id": "O4",
+                  "spend": 50000,
+                  "admin": 450,
+                  "setup": 1500,
+                  "gross": 1875,
+                  "G": 1425,
+                  "setupMonthly": 250,
+                  "H": 1075
+                },
+                {
+                  "id": "O5",
+                  "spend": 60000,
+                  "admin": 500,
+                  "setup": 1800,
+                  "gross": 2250,
+                  "G": 1750,
+                  "setupMonthly": 300,
+                  "H": 1350
+                },
+                {
+                  "id": "O6",
+                  "spend": 80000,
+                  "admin": 600,
+                  "setup": 2400,
+                  "gross": 3000,
+                  "G": 2400,
+                  "setupMonthly": 400,
+                  "H": 1900
+                },
+                {
+                  "id": "O7",
+                  "spend": 100000,
+                  "admin": 700,
+                  "setup": 3000,
+                  "gross": 3750,
+                  "G": 3050,
+                  "setupMonthly": 500,
+                  "H": 2450
+                },
+                {
+                  "id": "O8",
+                  "spend": 120000,
+                  "admin": 900,
+                  "setup": 3600,
+                  "gross": 4500,
+                  "G": 3600,
+                  "setupMonthly": 600,
+                  "H": 2900
+                }
+              ]
+            },
+            "plan": {
+              "policy": "capacity",
+              "feasible": true,
+              "reason": null,
+              "headroomTotal": 11250,
+              "minimumHeadroom": 250,
+              "fees": {
+                "O1": 233,
+                "O2": 490,
+                "O3": 747,
+                "O4": 1003,
+                "O5": 1260,
+                "O6": 1773,
+                "O7": 2287,
+                "O8": 2707
+              },
+              "rows": [
+                {
+                  "id": "O1",
+                  "spend": 20000,
+                  "admin": 300,
+                  "setup": 600,
+                  "gross": 750,
+                  "G": 450,
+                  "setupMonthly": 100,
+                  "H": 250,
+                  "fee": 233,
+                  "retained": 117
+                },
+                {
+                  "id": "O2",
+                  "spend": 30000,
+                  "admin": 350,
+                  "setup": 900,
+                  "gross": 1125,
+                  "G": 775,
+                  "setupMonthly": 150,
+                  "H": 525,
+                  "fee": 490,
+                  "retained": 135
+                },
+                {
+                  "id": "O3",
+                  "spend": 40000,
+                  "admin": 400,
+                  "setup": 1200,
+                  "gross": 1500,
+                  "G": 1100,
+                  "setupMonthly": 200,
+                  "H": 800,
+                  "fee": 747,
+                  "retained": 153
+                },
+                {
+                  "id": "O4",
+                  "spend": 50000,
+                  "admin": 450,
+                  "setup": 1500,
+                  "gross": 1875,
+                  "G": 1425,
+                  "setupMonthly": 250,
+                  "H": 1075,
+                  "fee": 1003,
+                  "retained": 172
+                },
+                {
+                  "id": "O5",
+                  "spend": 60000,
+                  "admin": 500,
+                  "setup": 1800,
+                  "gross": 2250,
+                  "G": 1750,
+                  "setupMonthly": 300,
+                  "H": 1350,
+                  "fee": 1260,
+                  "retained": 190
+                },
+                {
+                  "id": "O6",
+                  "spend": 80000,
+                  "admin": 600,
+                  "setup": 2400,
+                  "gross": 3000,
+                  "G": 2400,
+                  "setupMonthly": 400,
+                  "H": 1900,
+                  "fee": 1773,
+                  "retained": 227
+                },
+                {
+                  "id": "O7",
+                  "spend": 100000,
+                  "admin": 700,
+                  "setup": 3000,
+                  "gross": 3750,
+                  "G": 3050,
+                  "setupMonthly": 500,
+                  "H": 2450,
+                  "fee": 2287,
+                  "retained": 263
+                },
+                {
+                  "id": "O8",
+                  "spend": 120000,
+                  "admin": 900,
+                  "setup": 3600,
+                  "gross": 4500,
+                  "G": 3600,
+                  "setupMonthly": 600,
+                  "H": 2900,
+                  "fee": 2707,
+                  "retained": 293
+                }
+              ],
+              "revenue": 10500,
+              "operatorNet": 0,
+              "operatorRecurringNet": 2500,
+              "retainedTotal": 1550,
+              "minimumRetained": 117,
+              "sixMonthMemberNet": 9300,
+              "sixMonthOperatorNet": 0
+            }
+          }
+        },
+        "performance": {
+          "feasibleSubsets": 0,
+          "maxMembers": 0,
+          "best": null
+        }
+      },
+      "fullCohort": {
+        "context": {
+          "mask": 255,
+          "factor": 75,
+          "n": 8,
+          "spend": 500000,
+          "bps": 500,
+          "recurring": 8000,
+          "K": 10500,
+          "openingCash": 23000,
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 750,
+              "G": 450,
+              "setupMonthly": 100,
+              "H": 250
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1125,
+              "G": 775,
+              "setupMonthly": 150,
+              "H": 525
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 1500,
+              "G": 1100,
+              "setupMonthly": 200,
+              "H": 800
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 1875,
+              "G": 1425,
+              "setupMonthly": 250,
+              "H": 1075
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 2250,
+              "G": 1750,
+              "setupMonthly": 300,
+              "H": 1350
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 3000,
+              "G": 2400,
+              "setupMonthly": 400,
+              "H": 1900
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 3750,
+              "G": 3050,
+              "setupMonthly": 500,
+              "H": 2450
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 4500,
+              "G": 3600,
+              "setupMonthly": 600,
+              "H": 2900
+            }
+          ]
+        },
+        "plans": {
+          "equal": {
+            "policy": "equal",
+            "feasible": false,
+            "reason": "member_floor",
+            "headroomTotal": 11250,
+            "minimumHeadroom": 250,
+            "fees": {
+              "O1": 1313,
+              "O2": 1313,
+              "O3": 1313,
+              "O4": 1313,
+              "O5": 1312,
+              "O6": 1312,
+              "O7": 1312,
+              "O8": 1312
+            },
+            "rows": [
+              {
+                "id": "O1",
+                "spend": 20000,
+                "admin": 300,
+                "setup": 600,
+                "gross": 750,
+                "G": 450,
+                "setupMonthly": 100,
+                "H": 250,
+                "fee": 1313,
+                "retained": -963
+              },
+              {
+                "id": "O2",
+                "spend": 30000,
+                "admin": 350,
+                "setup": 900,
+                "gross": 1125,
+                "G": 775,
+                "setupMonthly": 150,
+                "H": 525,
+                "fee": 1313,
+                "retained": -688
+              },
+              {
+                "id": "O3",
+                "spend": 40000,
+                "admin": 400,
+                "setup": 1200,
+                "gross": 1500,
+                "G": 1100,
+                "setupMonthly": 200,
+                "H": 800,
+                "fee": 1313,
+                "retained": -413
+              },
+              {
+                "id": "O4",
+                "spend": 50000,
+                "admin": 450,
+                "setup": 1500,
+                "gross": 1875,
+                "G": 1425,
+                "setupMonthly": 250,
+                "H": 1075,
+                "fee": 1313,
+                "retained": -138
+              },
+              {
+                "id": "O5",
+                "spend": 60000,
+                "admin": 500,
+                "setup": 1800,
+                "gross": 2250,
+                "G": 1750,
+                "setupMonthly": 300,
+                "H": 1350,
+                "fee": 1312,
+                "retained": 138
+              },
+              {
+                "id": "O6",
+                "spend": 80000,
+                "admin": 600,
+                "setup": 2400,
+                "gross": 3000,
+                "G": 2400,
+                "setupMonthly": 400,
+                "H": 1900,
+                "fee": 1312,
+                "retained": 688
+              },
+              {
+                "id": "O7",
+                "spend": 100000,
+                "admin": 700,
+                "setup": 3000,
+                "gross": 3750,
+                "G": 3050,
+                "setupMonthly": 500,
+                "H": 2450,
+                "fee": 1312,
+                "retained": 1238
+              },
+              {
+                "id": "O8",
+                "spend": 120000,
+                "admin": 900,
+                "setup": 3600,
+                "gross": 4500,
+                "G": 3600,
+                "setupMonthly": 600,
+                "H": 2900,
+                "fee": 1312,
+                "retained": 1688
+              }
+            ],
+            "revenue": 10500,
+            "operatorNet": 0,
+            "operatorRecurringNet": 2500,
+            "retainedTotal": 1550,
+            "minimumRetained": -963,
+            "sixMonthMemberNet": 9300,
+            "sixMonthOperatorNet": 0
+          },
+          "capacity": {
+            "policy": "capacity",
+            "feasible": true,
+            "reason": null,
+            "headroomTotal": 11250,
+            "minimumHeadroom": 250,
+            "fees": {
+              "O1": 233,
+              "O2": 490,
+              "O3": 747,
+              "O4": 1003,
+              "O5": 1260,
+              "O6": 1773,
+              "O7": 2287,
+              "O8": 2707
+            },
+            "rows": [
+              {
+                "id": "O1",
+                "spend": 20000,
+                "admin": 300,
+                "setup": 600,
+                "gross": 750,
+                "G": 450,
+                "setupMonthly": 100,
+                "H": 250,
+                "fee": 233,
+                "retained": 117
+              },
+              {
+                "id": "O2",
+                "spend": 30000,
+                "admin": 350,
+                "setup": 900,
+                "gross": 1125,
+                "G": 775,
+                "setupMonthly": 150,
+                "H": 525,
+                "fee": 490,
+                "retained": 135
+              },
+              {
+                "id": "O3",
+                "spend": 40000,
+                "admin": 400,
+                "setup": 1200,
+                "gross": 1500,
+                "G": 1100,
+                "setupMonthly": 200,
+                "H": 800,
+                "fee": 747,
+                "retained": 153
+              },
+              {
+                "id": "O4",
+                "spend": 50000,
+                "admin": 450,
+                "setup": 1500,
+                "gross": 1875,
+                "G": 1425,
+                "setupMonthly": 250,
+                "H": 1075,
+                "fee": 1003,
+                "retained": 172
+              },
+              {
+                "id": "O5",
+                "spend": 60000,
+                "admin": 500,
+                "setup": 1800,
+                "gross": 2250,
+                "G": 1750,
+                "setupMonthly": 300,
+                "H": 1350,
+                "fee": 1260,
+                "retained": 190
+              },
+              {
+                "id": "O6",
+                "spend": 80000,
+                "admin": 600,
+                "setup": 2400,
+                "gross": 3000,
+                "G": 2400,
+                "setupMonthly": 400,
+                "H": 1900,
+                "fee": 1773,
+                "retained": 227
+              },
+              {
+                "id": "O7",
+                "spend": 100000,
+                "admin": 700,
+                "setup": 3000,
+                "gross": 3750,
+                "G": 3050,
+                "setupMonthly": 500,
+                "H": 2450,
+                "fee": 2287,
+                "retained": 263
+              },
+              {
+                "id": "O8",
+                "spend": 120000,
+                "admin": 900,
+                "setup": 3600,
+                "gross": 4500,
+                "G": 3600,
+                "setupMonthly": 600,
+                "H": 2900,
+                "fee": 2707,
+                "retained": 293
+              }
+            ],
+            "revenue": 10500,
+            "operatorNet": 0,
+            "operatorRecurringNet": 2500,
+            "retainedTotal": 1550,
+            "minimumRetained": 117,
+            "sixMonthMemberNet": 9300,
+            "sixMonthOperatorNet": 0
+          },
+          "performance": {
+            "policy": "performance",
+            "feasible": false,
+            "reason": "operator_shortfall",
+            "headroomTotal": 11250,
+            "minimumHeadroom": 250,
+            "fees": {
+              "O1": 225,
+              "O2": 387,
+              "O3": 550,
+              "O4": 712,
+              "O5": 875,
+              "O6": 1200,
+              "O7": 1525,
+              "O8": 1800
+            },
+            "rows": [
+              {
+                "id": "O1",
+                "spend": 20000,
+                "admin": 300,
+                "setup": 600,
+                "gross": 750,
+                "G": 450,
+                "setupMonthly": 100,
+                "H": 250,
+                "fee": 225,
+                "retained": 125
+              },
+              {
+                "id": "O2",
+                "spend": 30000,
+                "admin": 350,
+                "setup": 900,
+                "gross": 1125,
+                "G": 775,
+                "setupMonthly": 150,
+                "H": 525,
+                "fee": 387,
+                "retained": 238
+              },
+              {
+                "id": "O3",
+                "spend": 40000,
+                "admin": 400,
+                "setup": 1200,
+                "gross": 1500,
+                "G": 1100,
+                "setupMonthly": 200,
+                "H": 800,
+                "fee": 550,
+                "retained": 350
+              },
+              {
+                "id": "O4",
+                "spend": 50000,
+                "admin": 450,
+                "setup": 1500,
+                "gross": 1875,
+                "G": 1425,
+                "setupMonthly": 250,
+                "H": 1075,
+                "fee": 712,
+                "retained": 463
+              },
+              {
+                "id": "O5",
+                "spend": 60000,
+                "admin": 500,
+                "setup": 1800,
+                "gross": 2250,
+                "G": 1750,
+                "setupMonthly": 300,
+                "H": 1350,
+                "fee": 875,
+                "retained": 575
+              },
+              {
+                "id": "O6",
+                "spend": 80000,
+                "admin": 600,
+                "setup": 2400,
+                "gross": 3000,
+                "G": 2400,
+                "setupMonthly": 400,
+                "H": 1900,
+                "fee": 1200,
+                "retained": 800
+              },
+              {
+                "id": "O7",
+                "spend": 100000,
+                "admin": 700,
+                "setup": 3000,
+                "gross": 3750,
+                "G": 3050,
+                "setupMonthly": 500,
+                "H": 2450,
+                "fee": 1525,
+                "retained": 1025
+              },
+              {
+                "id": "O8",
+                "spend": 120000,
+                "admin": 900,
+                "setup": 3600,
+                "gross": 4500,
+                "G": 3600,
+                "setupMonthly": 600,
+                "H": 2900,
+                "fee": 1800,
+                "retained": 1200
+              }
+            ],
+            "revenue": 7274,
+            "operatorNet": -3226,
+            "operatorRecurringNet": -726,
+            "retainedTotal": 4776,
+            "minimumRetained": 125,
+            "sixMonthMemberNet": 28656,
+            "sixMonthOperatorNet": -19356
+          }
+        }
+      }
+    },
+    {
+      "factor": 100,
+      "policies": {
+        "equal": {
+          "feasibleSubsets": 0,
+          "maxMembers": 0,
+          "best": null
+        },
+        "capacity": {
+          "feasibleSubsets": 20,
+          "maxMembers": 8,
+          "best": {
+            "context": {
+              "mask": 255,
+              "factor": 100,
+              "n": 8,
+              "spend": 500000,
+              "bps": 500,
+              "recurring": 8000,
+              "K": 10500,
+              "openingCash": 23000,
+              "rows": [
+                {
+                  "id": "O1",
+                  "spend": 20000,
+                  "admin": 300,
+                  "setup": 600,
+                  "gross": 1000,
+                  "G": 700,
+                  "setupMonthly": 100,
+                  "H": 500
+                },
+                {
+                  "id": "O2",
+                  "spend": 30000,
+                  "admin": 350,
+                  "setup": 900,
+                  "gross": 1500,
+                  "G": 1150,
+                  "setupMonthly": 150,
+                  "H": 900
+                },
+                {
+                  "id": "O3",
+                  "spend": 40000,
+                  "admin": 400,
+                  "setup": 1200,
+                  "gross": 2000,
+                  "G": 1600,
+                  "setupMonthly": 200,
+                  "H": 1300
+                },
+                {
+                  "id": "O4",
+                  "spend": 50000,
+                  "admin": 450,
+                  "setup": 1500,
+                  "gross": 2500,
+                  "G": 2050,
+                  "setupMonthly": 250,
+                  "H": 1700
+                },
+                {
+                  "id": "O5",
+                  "spend": 60000,
+                  "admin": 500,
+                  "setup": 1800,
+                  "gross": 3000,
+                  "G": 2500,
+                  "setupMonthly": 300,
+                  "H": 2100
+                },
+                {
+                  "id": "O6",
+                  "spend": 80000,
+                  "admin": 600,
+                  "setup": 2400,
+                  "gross": 4000,
+                  "G": 3400,
+                  "setupMonthly": 400,
+                  "H": 2900
+                },
+                {
+                  "id": "O7",
+                  "spend": 100000,
+                  "admin": 700,
+                  "setup": 3000,
+                  "gross": 5000,
+                  "G": 4300,
+                  "setupMonthly": 500,
+                  "H": 3700
+                },
+                {
+                  "id": "O8",
+                  "spend": 120000,
+                  "admin": 900,
+                  "setup": 3600,
+                  "gross": 6000,
+                  "G": 5100,
+                  "setupMonthly": 600,
+                  "H": 4400
+                }
+              ]
+            },
+            "plan": {
+              "policy": "capacity",
+              "feasible": true,
+              "reason": null,
+              "headroomTotal": 17500,
+              "minimumHeadroom": 500,
+              "fees": {
+                "O1": 300,
+                "O2": 540,
+                "O3": 780,
+                "O4": 1020,
+                "O5": 1260,
+                "O6": 1740,
+                "O7": 2220,
+                "O8": 2640
+              },
+              "rows": [
+                {
+                  "id": "O1",
+                  "spend": 20000,
+                  "admin": 300,
+                  "setup": 600,
+                  "gross": 1000,
+                  "G": 700,
+                  "setupMonthly": 100,
+                  "H": 500,
+                  "fee": 300,
+                  "retained": 300
+                },
+                {
+                  "id": "O2",
+                  "spend": 30000,
+                  "admin": 350,
+                  "setup": 900,
+                  "gross": 1500,
+                  "G": 1150,
+                  "setupMonthly": 150,
+                  "H": 900,
+                  "fee": 540,
+                  "retained": 460
+                },
+                {
+                  "id": "O3",
+                  "spend": 40000,
+                  "admin": 400,
+                  "setup": 1200,
+                  "gross": 2000,
+                  "G": 1600,
+                  "setupMonthly": 200,
+                  "H": 1300,
+                  "fee": 780,
+                  "retained": 620
+                },
+                {
+                  "id": "O4",
+                  "spend": 50000,
+                  "admin": 450,
+                  "setup": 1500,
+                  "gross": 2500,
+                  "G": 2050,
+                  "setupMonthly": 250,
+                  "H": 1700,
+                  "fee": 1020,
+                  "retained": 780
+                },
+                {
+                  "id": "O5",
+                  "spend": 60000,
+                  "admin": 500,
+                  "setup": 1800,
+                  "gross": 3000,
+                  "G": 2500,
+                  "setupMonthly": 300,
+                  "H": 2100,
+                  "fee": 1260,
+                  "retained": 940
+                },
+                {
+                  "id": "O6",
+                  "spend": 80000,
+                  "admin": 600,
+                  "setup": 2400,
+                  "gross": 4000,
+                  "G": 3400,
+                  "setupMonthly": 400,
+                  "H": 2900,
+                  "fee": 1740,
+                  "retained": 1260
+                },
+                {
+                  "id": "O7",
+                  "spend": 100000,
+                  "admin": 700,
+                  "setup": 3000,
+                  "gross": 5000,
+                  "G": 4300,
+                  "setupMonthly": 500,
+                  "H": 3700,
+                  "fee": 2220,
+                  "retained": 1580
+                },
+                {
+                  "id": "O8",
+                  "spend": 120000,
+                  "admin": 900,
+                  "setup": 3600,
+                  "gross": 6000,
+                  "G": 5100,
+                  "setupMonthly": 600,
+                  "H": 4400,
+                  "fee": 2640,
+                  "retained": 1860
+                }
+              ],
+              "revenue": 10500,
+              "operatorNet": 0,
+              "operatorRecurringNet": 2500,
+              "retainedTotal": 7800,
+              "minimumRetained": 300,
+              "sixMonthMemberNet": 46800,
+              "sixMonthOperatorNet": 0
+            }
+          }
+        },
+        "performance": {
+          "feasibleSubsets": 0,
+          "maxMembers": 0,
+          "best": null
+        }
+      },
+      "fullCohort": {
+        "context": {
+          "mask": 255,
+          "factor": 100,
+          "n": 8,
+          "spend": 500000,
+          "bps": 500,
+          "recurring": 8000,
+          "K": 10500,
+          "openingCash": 23000,
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 1000,
+              "G": 700,
+              "setupMonthly": 100,
+              "H": 500
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1500,
+              "G": 1150,
+              "setupMonthly": 150,
+              "H": 900
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 2000,
+              "G": 1600,
+              "setupMonthly": 200,
+              "H": 1300
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 2500,
+              "G": 2050,
+              "setupMonthly": 250,
+              "H": 1700
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 3000,
+              "G": 2500,
+              "setupMonthly": 300,
+              "H": 2100
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 4000,
+              "G": 3400,
+              "setupMonthly": 400,
+              "H": 2900
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 5000,
+              "G": 4300,
+              "setupMonthly": 500,
+              "H": 3700
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 6000,
+              "G": 5100,
+              "setupMonthly": 600,
+              "H": 4400
+            }
+          ]
+        },
+        "plans": {
+          "equal": {
+            "policy": "equal",
+            "feasible": false,
+            "reason": "member_floor",
+            "headroomTotal": 17500,
+            "minimumHeadroom": 500,
+            "fees": {
+              "O1": 1313,
+              "O2": 1313,
+              "O3": 1313,
+              "O4": 1313,
+              "O5": 1312,
+              "O6": 1312,
+              "O7": 1312,
+              "O8": 1312
+            },
+            "rows": [
+              {
+                "id": "O1",
+                "spend": 20000,
+                "admin": 300,
+                "setup": 600,
+                "gross": 1000,
+                "G": 700,
+                "setupMonthly": 100,
+                "H": 500,
+                "fee": 1313,
+                "retained": -713
+              },
+              {
+                "id": "O2",
+                "spend": 30000,
+                "admin": 350,
+                "setup": 900,
+                "gross": 1500,
+                "G": 1150,
+                "setupMonthly": 150,
+                "H": 900,
+                "fee": 1313,
+                "retained": -313
+              },
+              {
+                "id": "O3",
+                "spend": 40000,
+                "admin": 400,
+                "setup": 1200,
+                "gross": 2000,
+                "G": 1600,
+                "setupMonthly": 200,
+                "H": 1300,
+                "fee": 1313,
+                "retained": 87
+              },
+              {
+                "id": "O4",
+                "spend": 50000,
+                "admin": 450,
+                "setup": 1500,
+                "gross": 2500,
+                "G": 2050,
+                "setupMonthly": 250,
+                "H": 1700,
+                "fee": 1313,
+                "retained": 487
+              },
+              {
+                "id": "O5",
+                "spend": 60000,
+                "admin": 500,
+                "setup": 1800,
+                "gross": 3000,
+                "G": 2500,
+                "setupMonthly": 300,
+                "H": 2100,
+                "fee": 1312,
+                "retained": 888
+              },
+              {
+                "id": "O6",
+                "spend": 80000,
+                "admin": 600,
+                "setup": 2400,
+                "gross": 4000,
+                "G": 3400,
+                "setupMonthly": 400,
+                "H": 2900,
+                "fee": 1312,
+                "retained": 1688
+              },
+              {
+                "id": "O7",
+                "spend": 100000,
+                "admin": 700,
+                "setup": 3000,
+                "gross": 5000,
+                "G": 4300,
+                "setupMonthly": 500,
+                "H": 3700,
+                "fee": 1312,
+                "retained": 2488
+              },
+              {
+                "id": "O8",
+                "spend": 120000,
+                "admin": 900,
+                "setup": 3600,
+                "gross": 6000,
+                "G": 5100,
+                "setupMonthly": 600,
+                "H": 4400,
+                "fee": 1312,
+                "retained": 3188
+              }
+            ],
+            "revenue": 10500,
+            "operatorNet": 0,
+            "operatorRecurringNet": 2500,
+            "retainedTotal": 7800,
+            "minimumRetained": -713,
+            "sixMonthMemberNet": 46800,
+            "sixMonthOperatorNet": 0
+          },
+          "capacity": {
+            "policy": "capacity",
+            "feasible": true,
+            "reason": null,
+            "headroomTotal": 17500,
+            "minimumHeadroom": 500,
+            "fees": {
+              "O1": 300,
+              "O2": 540,
+              "O3": 780,
+              "O4": 1020,
+              "O5": 1260,
+              "O6": 1740,
+              "O7": 2220,
+              "O8": 2640
+            },
+            "rows": [
+              {
+                "id": "O1",
+                "spend": 20000,
+                "admin": 300,
+                "setup": 600,
+                "gross": 1000,
+                "G": 700,
+                "setupMonthly": 100,
+                "H": 500,
+                "fee": 300,
+                "retained": 300
+              },
+              {
+                "id": "O2",
+                "spend": 30000,
+                "admin": 350,
+                "setup": 900,
+                "gross": 1500,
+                "G": 1150,
+                "setupMonthly": 150,
+                "H": 900,
+                "fee": 540,
+                "retained": 460
+              },
+              {
+                "id": "O3",
+                "spend": 40000,
+                "admin": 400,
+                "setup": 1200,
+                "gross": 2000,
+                "G": 1600,
+                "setupMonthly": 200,
+                "H": 1300,
+                "fee": 780,
+                "retained": 620
+              },
+              {
+                "id": "O4",
+                "spend": 50000,
+                "admin": 450,
+                "setup": 1500,
+                "gross": 2500,
+                "G": 2050,
+                "setupMonthly": 250,
+                "H": 1700,
+                "fee": 1020,
+                "retained": 780
+              },
+              {
+                "id": "O5",
+                "spend": 60000,
+                "admin": 500,
+                "setup": 1800,
+                "gross": 3000,
+                "G": 2500,
+                "setupMonthly": 300,
+                "H": 2100,
+                "fee": 1260,
+                "retained": 940
+              },
+              {
+                "id": "O6",
+                "spend": 80000,
+                "admin": 600,
+                "setup": 2400,
+                "gross": 4000,
+                "G": 3400,
+                "setupMonthly": 400,
+                "H": 2900,
+                "fee": 1740,
+                "retained": 1260
+              },
+              {
+                "id": "O7",
+                "spend": 100000,
+                "admin": 700,
+                "setup": 3000,
+                "gross": 5000,
+                "G": 4300,
+                "setupMonthly": 500,
+                "H": 3700,
+                "fee": 2220,
+                "retained": 1580
+              },
+              {
+                "id": "O8",
+                "spend": 120000,
+                "admin": 900,
+                "setup": 3600,
+                "gross": 6000,
+                "G": 5100,
+                "setupMonthly": 600,
+                "H": 4400,
+                "fee": 2640,
+                "retained": 1860
+              }
+            ],
+            "revenue": 10500,
+            "operatorNet": 0,
+            "operatorRecurringNet": 2500,
+            "retainedTotal": 7800,
+            "minimumRetained": 300,
+            "sixMonthMemberNet": 46800,
+            "sixMonthOperatorNet": 0
+          },
+          "performance": {
+            "policy": "performance",
+            "feasible": false,
+            "reason": "operator_shortfall",
+            "headroomTotal": 17500,
+            "minimumHeadroom": 500,
+            "fees": {
+              "O1": 350,
+              "O2": 575,
+              "O3": 800,
+              "O4": 1025,
+              "O5": 1250,
+              "O6": 1700,
+              "O7": 2150,
+              "O8": 2550
+            },
+            "rows": [
+              {
+                "id": "O1",
+                "spend": 20000,
+                "admin": 300,
+                "setup": 600,
+                "gross": 1000,
+                "G": 700,
+                "setupMonthly": 100,
+                "H": 500,
+                "fee": 350,
+                "retained": 250
+              },
+              {
+                "id": "O2",
+                "spend": 30000,
+                "admin": 350,
+                "setup": 900,
+                "gross": 1500,
+                "G": 1150,
+                "setupMonthly": 150,
+                "H": 900,
+                "fee": 575,
+                "retained": 425
+              },
+              {
+                "id": "O3",
+                "spend": 40000,
+                "admin": 400,
+                "setup": 1200,
+                "gross": 2000,
+                "G": 1600,
+                "setupMonthly": 200,
+                "H": 1300,
+                "fee": 800,
+                "retained": 600
+              },
+              {
+                "id": "O4",
+                "spend": 50000,
+                "admin": 450,
+                "setup": 1500,
+                "gross": 2500,
+                "G": 2050,
+                "setupMonthly": 250,
+                "H": 1700,
+                "fee": 1025,
+                "retained": 775
+              },
+              {
+                "id": "O5",
+                "spend": 60000,
+                "admin": 500,
+                "setup": 1800,
+                "gross": 3000,
+                "G": 2500,
+                "setupMonthly": 300,
+                "H": 2100,
+                "fee": 1250,
+                "retained": 950
+              },
+              {
+                "id": "O6",
+                "spend": 80000,
+                "admin": 600,
+                "setup": 2400,
+                "gross": 4000,
+                "G": 3400,
+                "setupMonthly": 400,
+                "H": 2900,
+                "fee": 1700,
+                "retained": 1300
+              },
+              {
+                "id": "O7",
+                "spend": 100000,
+                "admin": 700,
+                "setup": 3000,
+                "gross": 5000,
+                "G": 4300,
+                "setupMonthly": 500,
+                "H": 3700,
+                "fee": 2150,
+                "retained": 1650
+              },
+              {
+                "id": "O8",
+                "spend": 120000,
+                "admin": 900,
+                "setup": 3600,
+                "gross": 6000,
+                "G": 5100,
+                "setupMonthly": 600,
+                "H": 4400,
+                "fee": 2550,
+                "retained": 1950
+              }
+            ],
+            "revenue": 10400,
+            "operatorNet": -100,
+            "operatorRecurringNet": 2400,
+            "retainedTotal": 7900,
+            "minimumRetained": 250,
+            "sixMonthMemberNet": 47400,
+            "sixMonthOperatorNet": -600
+          }
+        }
+      }
+    }
+  ],
+  "stress": {
+    "equal": null,
+    "capacity": [
+      {
+        "name": "nominal",
+        "context": {
+          "mask": 255,
+          "factor": 100,
+          "n": 8,
+          "spend": 500000,
+          "bps": 500,
+          "recurring": 8000,
+          "K": 10500,
+          "openingCash": 23000,
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 1000,
+              "G": 700,
+              "setupMonthly": 100,
+              "H": 500
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1500,
+              "G": 1150,
+              "setupMonthly": 150,
+              "H": 900
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 2000,
+              "G": 1600,
+              "setupMonthly": 200,
+              "H": 1300
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 2500,
+              "G": 2050,
+              "setupMonthly": 250,
+              "H": 1700
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 3000,
+              "G": 2500,
+              "setupMonthly": 300,
+              "H": 2100
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 4000,
+              "G": 3400,
+              "setupMonthly": 400,
+              "H": 2900
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 5000,
+              "G": 4300,
+              "setupMonthly": 500,
+              "H": 3700
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 6000,
+              "G": 5100,
+              "setupMonthly": 600,
+              "H": 4400
+            }
+          ]
+        },
+        "plan": {
+          "policy": "capacity",
+          "feasible": true,
+          "reason": null,
+          "headroomTotal": 17500,
+          "minimumHeadroom": 500,
+          "fees": {
+            "O1": 300,
+            "O2": 540,
+            "O3": 780,
+            "O4": 1020,
+            "O5": 1260,
+            "O6": 1740,
+            "O7": 2220,
+            "O8": 2640
+          },
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 1000,
+              "G": 700,
+              "setupMonthly": 100,
+              "H": 500,
+              "fee": 300,
+              "retained": 300
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1500,
+              "G": 1150,
+              "setupMonthly": 150,
+              "H": 900,
+              "fee": 540,
+              "retained": 460
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 2000,
+              "G": 1600,
+              "setupMonthly": 200,
+              "H": 1300,
+              "fee": 780,
+              "retained": 620
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 2500,
+              "G": 2050,
+              "setupMonthly": 250,
+              "H": 1700,
+              "fee": 1020,
+              "retained": 780
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 3000,
+              "G": 2500,
+              "setupMonthly": 300,
+              "H": 2100,
+              "fee": 1260,
+              "retained": 940
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 4000,
+              "G": 3400,
+              "setupMonthly": 400,
+              "H": 2900,
+              "fee": 1740,
+              "retained": 1260
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 5000,
+              "G": 4300,
+              "setupMonthly": 500,
+              "H": 3700,
+              "fee": 2220,
+              "retained": 1580
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 6000,
+              "G": 5100,
+              "setupMonthly": 600,
+              "H": 4400,
+              "fee": 2640,
+              "retained": 1860
+            }
+          ],
+          "revenue": 10500,
+          "operatorNet": 0,
+          "operatorRecurringNet": 2500,
+          "retainedTotal": 7800,
+          "minimumRetained": 300,
+          "sixMonthMemberNet": 46800,
+          "sixMonthOperatorNet": 0
+        }
+      },
+      {
+        "name": "realization_75",
+        "context": {
+          "mask": 255,
+          "factor": 75,
+          "n": 8,
+          "spend": 500000,
+          "bps": 500,
+          "recurring": 8000,
+          "K": 10500,
+          "openingCash": 23000,
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 750,
+              "G": 450,
+              "setupMonthly": 100,
+              "H": 250
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1125,
+              "G": 775,
+              "setupMonthly": 150,
+              "H": 525
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 1500,
+              "G": 1100,
+              "setupMonthly": 200,
+              "H": 800
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 1875,
+              "G": 1425,
+              "setupMonthly": 250,
+              "H": 1075
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 2250,
+              "G": 1750,
+              "setupMonthly": 300,
+              "H": 1350
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 3000,
+              "G": 2400,
+              "setupMonthly": 400,
+              "H": 1900
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 3750,
+              "G": 3050,
+              "setupMonthly": 500,
+              "H": 2450
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 4500,
+              "G": 3600,
+              "setupMonthly": 600,
+              "H": 2900
+            }
+          ]
+        },
+        "plan": {
+          "policy": "capacity",
+          "feasible": false,
+          "reason": "member_floor",
+          "headroomTotal": 11250,
+          "minimumHeadroom": 250,
+          "fees": {
+            "O1": 300,
+            "O2": 540,
+            "O3": 780,
+            "O4": 1020,
+            "O5": 1260,
+            "O6": 1740,
+            "O7": 2220,
+            "O8": 2640
+          },
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 750,
+              "G": 450,
+              "setupMonthly": 100,
+              "H": 250,
+              "fee": 300,
+              "retained": 50
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1125,
+              "G": 775,
+              "setupMonthly": 150,
+              "H": 525,
+              "fee": 540,
+              "retained": 85
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 1500,
+              "G": 1100,
+              "setupMonthly": 200,
+              "H": 800,
+              "fee": 780,
+              "retained": 120
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 1875,
+              "G": 1425,
+              "setupMonthly": 250,
+              "H": 1075,
+              "fee": 1020,
+              "retained": 155
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 2250,
+              "G": 1750,
+              "setupMonthly": 300,
+              "H": 1350,
+              "fee": 1260,
+              "retained": 190
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 3000,
+              "G": 2400,
+              "setupMonthly": 400,
+              "H": 1900,
+              "fee": 1740,
+              "retained": 260
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 3750,
+              "G": 3050,
+              "setupMonthly": 500,
+              "H": 2450,
+              "fee": 2220,
+              "retained": 330
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 4500,
+              "G": 3600,
+              "setupMonthly": 600,
+              "H": 2900,
+              "fee": 2640,
+              "retained": 360
+            }
+          ],
+          "revenue": 10500,
+          "operatorNet": 0,
+          "operatorRecurringNet": 2500,
+          "retainedTotal": 1550,
+          "minimumRetained": 50,
+          "sixMonthMemberNet": 9300,
+          "sixMonthOperatorNet": 0
+        }
+      },
+      {
+        "name": "realization_50",
+        "context": {
+          "mask": 255,
+          "factor": 50,
+          "n": 8,
+          "spend": 500000,
+          "bps": 500,
+          "recurring": 8000,
+          "K": 10500,
+          "openingCash": 23000,
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 500,
+              "G": 200,
+              "setupMonthly": 100,
+              "H": 0
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 750,
+              "G": 400,
+              "setupMonthly": 150,
+              "H": 150
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 1000,
+              "G": 600,
+              "setupMonthly": 200,
+              "H": 300
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 1250,
+              "G": 800,
+              "setupMonthly": 250,
+              "H": 450
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 1500,
+              "G": 1000,
+              "setupMonthly": 300,
+              "H": 600
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 2000,
+              "G": 1400,
+              "setupMonthly": 400,
+              "H": 900
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 2500,
+              "G": 1800,
+              "setupMonthly": 500,
+              "H": 1200
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 3000,
+              "G": 2100,
+              "setupMonthly": 600,
+              "H": 1400
+            }
+          ]
+        },
+        "plan": {
+          "policy": "capacity",
+          "feasible": false,
+          "reason": "member_floor",
+          "headroomTotal": 5000,
+          "minimumHeadroom": 0,
+          "fees": {
+            "O1": 300,
+            "O2": 540,
+            "O3": 780,
+            "O4": 1020,
+            "O5": 1260,
+            "O6": 1740,
+            "O7": 2220,
+            "O8": 2640
+          },
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 500,
+              "G": 200,
+              "setupMonthly": 100,
+              "H": 0,
+              "fee": 300,
+              "retained": -200
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 750,
+              "G": 400,
+              "setupMonthly": 150,
+              "H": 150,
+              "fee": 540,
+              "retained": -290
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 1000,
+              "G": 600,
+              "setupMonthly": 200,
+              "H": 300,
+              "fee": 780,
+              "retained": -380
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 1250,
+              "G": 800,
+              "setupMonthly": 250,
+              "H": 450,
+              "fee": 1020,
+              "retained": -470
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 1500,
+              "G": 1000,
+              "setupMonthly": 300,
+              "H": 600,
+              "fee": 1260,
+              "retained": -560
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 2000,
+              "G": 1400,
+              "setupMonthly": 400,
+              "H": 900,
+              "fee": 1740,
+              "retained": -740
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 2500,
+              "G": 1800,
+              "setupMonthly": 500,
+              "H": 1200,
+              "fee": 2220,
+              "retained": -920
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 3000,
+              "G": 2100,
+              "setupMonthly": 600,
+              "H": 1400,
+              "fee": 2640,
+              "retained": -1140
+            }
+          ],
+          "revenue": 10500,
+          "operatorNet": 0,
+          "operatorRecurringNet": 2500,
+          "retainedTotal": -4700,
+          "minimumRetained": -1140,
+          "sixMonthMemberNet": -28200,
+          "sixMonthOperatorNet": 0
+        }
+      },
+      {
+        "name": "withdraw_O1",
+        "context": {
+          "mask": 254,
+          "factor": 100,
+          "n": 7,
+          "spend": 480000,
+          "bps": 500,
+          "recurring": 7750,
+          "K": 10250,
+          "openingCash": 22750,
+          "rows": [
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1500,
+              "G": 1150,
+              "setupMonthly": 150,
+              "H": 900
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 2000,
+              "G": 1600,
+              "setupMonthly": 200,
+              "H": 1300
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 2500,
+              "G": 2050,
+              "setupMonthly": 250,
+              "H": 1700
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 3000,
+              "G": 2500,
+              "setupMonthly": 300,
+              "H": 2100
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 4000,
+              "G": 3400,
+              "setupMonthly": 400,
+              "H": 2900
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 5000,
+              "G": 4300,
+              "setupMonthly": 500,
+              "H": 3700
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 6000,
+              "G": 5100,
+              "setupMonthly": 600,
+              "H": 4400
+            }
+          ]
+        },
+        "plan": {
+          "policy": "capacity",
+          "feasible": false,
+          "reason": "operator_shortfall",
+          "headroomTotal": 17000,
+          "minimumHeadroom": 900,
+          "fees": {
+            "O2": 540,
+            "O3": 780,
+            "O4": 1020,
+            "O5": 1260,
+            "O6": 1740,
+            "O7": 2220,
+            "O8": 2640
+          },
+          "rows": [
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1500,
+              "G": 1150,
+              "setupMonthly": 150,
+              "H": 900,
+              "fee": 540,
+              "retained": 460
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 2000,
+              "G": 1600,
+              "setupMonthly": 200,
+              "H": 1300,
+              "fee": 780,
+              "retained": 620
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 2500,
+              "G": 2050,
+              "setupMonthly": 250,
+              "H": 1700,
+              "fee": 1020,
+              "retained": 780
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 3000,
+              "G": 2500,
+              "setupMonthly": 300,
+              "H": 2100,
+              "fee": 1260,
+              "retained": 940
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 4000,
+              "G": 3400,
+              "setupMonthly": 400,
+              "H": 2900,
+              "fee": 1740,
+              "retained": 1260
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 5000,
+              "G": 4300,
+              "setupMonthly": 500,
+              "H": 3700,
+              "fee": 2220,
+              "retained": 1580
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 6000,
+              "G": 5100,
+              "setupMonthly": 600,
+              "H": 4400,
+              "fee": 2640,
+              "retained": 1860
+            }
+          ],
+          "revenue": 10200,
+          "operatorNet": -50,
+          "operatorRecurringNet": 2450,
+          "retainedTotal": 7500,
+          "minimumRetained": 460,
+          "sixMonthMemberNet": 45000,
+          "sixMonthOperatorNet": -300
+        }
+      },
+      {
+        "name": "withdraw_O1_and_75",
+        "context": {
+          "mask": 254,
+          "factor": 75,
+          "n": 7,
+          "spend": 480000,
+          "bps": 500,
+          "recurring": 7750,
+          "K": 10250,
+          "openingCash": 22750,
+          "rows": [
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1125,
+              "G": 775,
+              "setupMonthly": 150,
+              "H": 525
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 1500,
+              "G": 1100,
+              "setupMonthly": 200,
+              "H": 800
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 1875,
+              "G": 1425,
+              "setupMonthly": 250,
+              "H": 1075
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 2250,
+              "G": 1750,
+              "setupMonthly": 300,
+              "H": 1350
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 3000,
+              "G": 2400,
+              "setupMonthly": 400,
+              "H": 1900
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 3750,
+              "G": 3050,
+              "setupMonthly": 500,
+              "H": 2450
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 4500,
+              "G": 3600,
+              "setupMonthly": 600,
+              "H": 2900
+            }
+          ]
+        },
+        "plan": {
+          "policy": "capacity",
+          "feasible": false,
+          "reason": "member_and_operator_shortfall",
+          "headroomTotal": 11000,
+          "minimumHeadroom": 525,
+          "fees": {
+            "O2": 540,
+            "O3": 780,
+            "O4": 1020,
+            "O5": 1260,
+            "O6": 1740,
+            "O7": 2220,
+            "O8": 2640
+          },
+          "rows": [
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1125,
+              "G": 775,
+              "setupMonthly": 150,
+              "H": 525,
+              "fee": 540,
+              "retained": 85
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 1500,
+              "G": 1100,
+              "setupMonthly": 200,
+              "H": 800,
+              "fee": 780,
+              "retained": 120
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 1875,
+              "G": 1425,
+              "setupMonthly": 250,
+              "H": 1075,
+              "fee": 1020,
+              "retained": 155
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 2250,
+              "G": 1750,
+              "setupMonthly": 300,
+              "H": 1350,
+              "fee": 1260,
+              "retained": 190
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 3000,
+              "G": 2400,
+              "setupMonthly": 400,
+              "H": 1900,
+              "fee": 1740,
+              "retained": 260
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 3750,
+              "G": 3050,
+              "setupMonthly": 500,
+              "H": 2450,
+              "fee": 2220,
+              "retained": 330
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 4500,
+              "G": 3600,
+              "setupMonthly": 600,
+              "H": 2900,
+              "fee": 2640,
+              "retained": 360
+            }
+          ],
+          "revenue": 10200,
+          "operatorNet": -50,
+          "operatorRecurringNet": 2450,
+          "retainedTotal": 1500,
+          "minimumRetained": 85,
+          "sixMonthMemberNet": 9000,
+          "sixMonthOperatorNet": -300
+        }
+      },
+      {
+        "name": "withdraw_O2",
+        "context": {
+          "mask": 253,
+          "factor": 100,
+          "n": 7,
+          "spend": 470000,
+          "bps": 500,
+          "recurring": 7750,
+          "K": 10250,
+          "openingCash": 22750,
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 1000,
+              "G": 700,
+              "setupMonthly": 100,
+              "H": 500
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 2000,
+              "G": 1600,
+              "setupMonthly": 200,
+              "H": 1300
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 2500,
+              "G": 2050,
+              "setupMonthly": 250,
+              "H": 1700
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 3000,
+              "G": 2500,
+              "setupMonthly": 300,
+              "H": 2100
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 4000,
+              "G": 3400,
+              "setupMonthly": 400,
+              "H": 2900
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 5000,
+              "G": 4300,
+              "setupMonthly": 500,
+              "H": 3700
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 6000,
+              "G": 5100,
+              "setupMonthly": 600,
+              "H": 4400
+            }
+          ]
+        },
+        "plan": {
+          "policy": "capacity",
+          "feasible": false,
+          "reason": "operator_shortfall",
+          "headroomTotal": 16600,
+          "minimumHeadroom": 500,
+          "fees": {
+            "O1": 300,
+            "O3": 780,
+            "O4": 1020,
+            "O5": 1260,
+            "O6": 1740,
+            "O7": 2220,
+            "O8": 2640
+          },
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 1000,
+              "G": 700,
+              "setupMonthly": 100,
+              "H": 500,
+              "fee": 300,
+              "retained": 300
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 2000,
+              "G": 1600,
+              "setupMonthly": 200,
+              "H": 1300,
+              "fee": 780,
+              "retained": 620
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 2500,
+              "G": 2050,
+              "setupMonthly": 250,
+              "H": 1700,
+              "fee": 1020,
+              "retained": 780
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 3000,
+              "G": 2500,
+              "setupMonthly": 300,
+              "H": 2100,
+              "fee": 1260,
+              "retained": 940
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 4000,
+              "G": 3400,
+              "setupMonthly": 400,
+              "H": 2900,
+              "fee": 1740,
+              "retained": 1260
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 5000,
+              "G": 4300,
+              "setupMonthly": 500,
+              "H": 3700,
+              "fee": 2220,
+              "retained": 1580
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 6000,
+              "G": 5100,
+              "setupMonthly": 600,
+              "H": 4400,
+              "fee": 2640,
+              "retained": 1860
+            }
+          ],
+          "revenue": 9960,
+          "operatorNet": -290,
+          "operatorRecurringNet": 2210,
+          "retainedTotal": 7340,
+          "minimumRetained": 300,
+          "sixMonthMemberNet": 44040,
+          "sixMonthOperatorNet": -1740
+        }
+      },
+      {
+        "name": "withdraw_O2_and_75",
+        "context": {
+          "mask": 253,
+          "factor": 75,
+          "n": 7,
+          "spend": 470000,
+          "bps": 500,
+          "recurring": 7750,
+          "K": 10250,
+          "openingCash": 22750,
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 750,
+              "G": 450,
+              "setupMonthly": 100,
+              "H": 250
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 1500,
+              "G": 1100,
+              "setupMonthly": 200,
+              "H": 800
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 1875,
+              "G": 1425,
+              "setupMonthly": 250,
+              "H": 1075
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 2250,
+              "G": 1750,
+              "setupMonthly": 300,
+              "H": 1350
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 3000,
+              "G": 2400,
+              "setupMonthly": 400,
+              "H": 1900
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 3750,
+              "G": 3050,
+              "setupMonthly": 500,
+              "H": 2450
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 4500,
+              "G": 3600,
+              "setupMonthly": 600,
+              "H": 2900
+            }
+          ]
+        },
+        "plan": {
+          "policy": "capacity",
+          "feasible": false,
+          "reason": "member_and_operator_shortfall",
+          "headroomTotal": 10725,
+          "minimumHeadroom": 250,
+          "fees": {
+            "O1": 300,
+            "O3": 780,
+            "O4": 1020,
+            "O5": 1260,
+            "O6": 1740,
+            "O7": 2220,
+            "O8": 2640
+          },
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 750,
+              "G": 450,
+              "setupMonthly": 100,
+              "H": 250,
+              "fee": 300,
+              "retained": 50
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 1500,
+              "G": 1100,
+              "setupMonthly": 200,
+              "H": 800,
+              "fee": 780,
+              "retained": 120
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 1875,
+              "G": 1425,
+              "setupMonthly": 250,
+              "H": 1075,
+              "fee": 1020,
+              "retained": 155
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 2250,
+              "G": 1750,
+              "setupMonthly": 300,
+              "H": 1350,
+              "fee": 1260,
+              "retained": 190
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 3000,
+              "G": 2400,
+              "setupMonthly": 400,
+              "H": 1900,
+              "fee": 1740,
+              "retained": 260
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 3750,
+              "G": 3050,
+              "setupMonthly": 500,
+              "H": 2450,
+              "fee": 2220,
+              "retained": 330
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 4500,
+              "G": 3600,
+              "setupMonthly": 600,
+              "H": 2900,
+              "fee": 2640,
+              "retained": 360
+            }
+          ],
+          "revenue": 9960,
+          "operatorNet": -290,
+          "operatorRecurringNet": 2210,
+          "retainedTotal": 1465,
+          "minimumRetained": 50,
+          "sixMonthMemberNet": 8790,
+          "sixMonthOperatorNet": -1740
+        }
+      },
+      {
+        "name": "withdraw_O3",
+        "context": {
+          "mask": 251,
+          "factor": 100,
+          "n": 7,
+          "spend": 460000,
+          "bps": 500,
+          "recurring": 7750,
+          "K": 10250,
+          "openingCash": 22750,
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 1000,
+              "G": 700,
+              "setupMonthly": 100,
+              "H": 500
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1500,
+              "G": 1150,
+              "setupMonthly": 150,
+              "H": 900
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 2500,
+              "G": 2050,
+              "setupMonthly": 250,
+              "H": 1700
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 3000,
+              "G": 2500,
+              "setupMonthly": 300,
+              "H": 2100
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 4000,
+              "G": 3400,
+              "setupMonthly": 400,
+              "H": 2900
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 5000,
+              "G": 4300,
+              "setupMonthly": 500,
+              "H": 3700
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 6000,
+              "G": 5100,
+              "setupMonthly": 600,
+              "H": 4400
+            }
+          ]
+        },
+        "plan": {
+          "policy": "capacity",
+          "feasible": false,
+          "reason": "operator_shortfall",
+          "headroomTotal": 16200,
+          "minimumHeadroom": 500,
+          "fees": {
+            "O1": 300,
+            "O2": 540,
+            "O4": 1020,
+            "O5": 1260,
+            "O6": 1740,
+            "O7": 2220,
+            "O8": 2640
+          },
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 1000,
+              "G": 700,
+              "setupMonthly": 100,
+              "H": 500,
+              "fee": 300,
+              "retained": 300
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1500,
+              "G": 1150,
+              "setupMonthly": 150,
+              "H": 900,
+              "fee": 540,
+              "retained": 460
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 2500,
+              "G": 2050,
+              "setupMonthly": 250,
+              "H": 1700,
+              "fee": 1020,
+              "retained": 780
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 3000,
+              "G": 2500,
+              "setupMonthly": 300,
+              "H": 2100,
+              "fee": 1260,
+              "retained": 940
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 4000,
+              "G": 3400,
+              "setupMonthly": 400,
+              "H": 2900,
+              "fee": 1740,
+              "retained": 1260
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 5000,
+              "G": 4300,
+              "setupMonthly": 500,
+              "H": 3700,
+              "fee": 2220,
+              "retained": 1580
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 6000,
+              "G": 5100,
+              "setupMonthly": 600,
+              "H": 4400,
+              "fee": 2640,
+              "retained": 1860
+            }
+          ],
+          "revenue": 9720,
+          "operatorNet": -530,
+          "operatorRecurringNet": 1970,
+          "retainedTotal": 7180,
+          "minimumRetained": 300,
+          "sixMonthMemberNet": 43080,
+          "sixMonthOperatorNet": -3180
+        }
+      },
+      {
+        "name": "withdraw_O3_and_75",
+        "context": {
+          "mask": 251,
+          "factor": 75,
+          "n": 7,
+          "spend": 460000,
+          "bps": 500,
+          "recurring": 7750,
+          "K": 10250,
+          "openingCash": 22750,
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 750,
+              "G": 450,
+              "setupMonthly": 100,
+              "H": 250
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1125,
+              "G": 775,
+              "setupMonthly": 150,
+              "H": 525
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 1875,
+              "G": 1425,
+              "setupMonthly": 250,
+              "H": 1075
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 2250,
+              "G": 1750,
+              "setupMonthly": 300,
+              "H": 1350
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 3000,
+              "G": 2400,
+              "setupMonthly": 400,
+              "H": 1900
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 3750,
+              "G": 3050,
+              "setupMonthly": 500,
+              "H": 2450
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 4500,
+              "G": 3600,
+              "setupMonthly": 600,
+              "H": 2900
+            }
+          ]
+        },
+        "plan": {
+          "policy": "capacity",
+          "feasible": false,
+          "reason": "member_and_operator_shortfall",
+          "headroomTotal": 10450,
+          "minimumHeadroom": 250,
+          "fees": {
+            "O1": 300,
+            "O2": 540,
+            "O4": 1020,
+            "O5": 1260,
+            "O6": 1740,
+            "O7": 2220,
+            "O8": 2640
+          },
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 750,
+              "G": 450,
+              "setupMonthly": 100,
+              "H": 250,
+              "fee": 300,
+              "retained": 50
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1125,
+              "G": 775,
+              "setupMonthly": 150,
+              "H": 525,
+              "fee": 540,
+              "retained": 85
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 1875,
+              "G": 1425,
+              "setupMonthly": 250,
+              "H": 1075,
+              "fee": 1020,
+              "retained": 155
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 2250,
+              "G": 1750,
+              "setupMonthly": 300,
+              "H": 1350,
+              "fee": 1260,
+              "retained": 190
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 3000,
+              "G": 2400,
+              "setupMonthly": 400,
+              "H": 1900,
+              "fee": 1740,
+              "retained": 260
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 3750,
+              "G": 3050,
+              "setupMonthly": 500,
+              "H": 2450,
+              "fee": 2220,
+              "retained": 330
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 4500,
+              "G": 3600,
+              "setupMonthly": 600,
+              "H": 2900,
+              "fee": 2640,
+              "retained": 360
+            }
+          ],
+          "revenue": 9720,
+          "operatorNet": -530,
+          "operatorRecurringNet": 1970,
+          "retainedTotal": 1430,
+          "minimumRetained": 50,
+          "sixMonthMemberNet": 8580,
+          "sixMonthOperatorNet": -3180
+        }
+      },
+      {
+        "name": "withdraw_O4",
+        "context": {
+          "mask": 247,
+          "factor": 100,
+          "n": 7,
+          "spend": 450000,
+          "bps": 500,
+          "recurring": 7750,
+          "K": 10250,
+          "openingCash": 22750,
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 1000,
+              "G": 700,
+              "setupMonthly": 100,
+              "H": 500
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1500,
+              "G": 1150,
+              "setupMonthly": 150,
+              "H": 900
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 2000,
+              "G": 1600,
+              "setupMonthly": 200,
+              "H": 1300
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 3000,
+              "G": 2500,
+              "setupMonthly": 300,
+              "H": 2100
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 4000,
+              "G": 3400,
+              "setupMonthly": 400,
+              "H": 2900
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 5000,
+              "G": 4300,
+              "setupMonthly": 500,
+              "H": 3700
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 6000,
+              "G": 5100,
+              "setupMonthly": 600,
+              "H": 4400
+            }
+          ]
+        },
+        "plan": {
+          "policy": "capacity",
+          "feasible": false,
+          "reason": "operator_shortfall",
+          "headroomTotal": 15800,
+          "minimumHeadroom": 500,
+          "fees": {
+            "O1": 300,
+            "O2": 540,
+            "O3": 780,
+            "O5": 1260,
+            "O6": 1740,
+            "O7": 2220,
+            "O8": 2640
+          },
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 1000,
+              "G": 700,
+              "setupMonthly": 100,
+              "H": 500,
+              "fee": 300,
+              "retained": 300
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1500,
+              "G": 1150,
+              "setupMonthly": 150,
+              "H": 900,
+              "fee": 540,
+              "retained": 460
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 2000,
+              "G": 1600,
+              "setupMonthly": 200,
+              "H": 1300,
+              "fee": 780,
+              "retained": 620
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 3000,
+              "G": 2500,
+              "setupMonthly": 300,
+              "H": 2100,
+              "fee": 1260,
+              "retained": 940
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 4000,
+              "G": 3400,
+              "setupMonthly": 400,
+              "H": 2900,
+              "fee": 1740,
+              "retained": 1260
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 5000,
+              "G": 4300,
+              "setupMonthly": 500,
+              "H": 3700,
+              "fee": 2220,
+              "retained": 1580
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 6000,
+              "G": 5100,
+              "setupMonthly": 600,
+              "H": 4400,
+              "fee": 2640,
+              "retained": 1860
+            }
+          ],
+          "revenue": 9480,
+          "operatorNet": -770,
+          "operatorRecurringNet": 1730,
+          "retainedTotal": 7020,
+          "minimumRetained": 300,
+          "sixMonthMemberNet": 42120,
+          "sixMonthOperatorNet": -4620
+        }
+      },
+      {
+        "name": "withdraw_O4_and_75",
+        "context": {
+          "mask": 247,
+          "factor": 75,
+          "n": 7,
+          "spend": 450000,
+          "bps": 500,
+          "recurring": 7750,
+          "K": 10250,
+          "openingCash": 22750,
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 750,
+              "G": 450,
+              "setupMonthly": 100,
+              "H": 250
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1125,
+              "G": 775,
+              "setupMonthly": 150,
+              "H": 525
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 1500,
+              "G": 1100,
+              "setupMonthly": 200,
+              "H": 800
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 2250,
+              "G": 1750,
+              "setupMonthly": 300,
+              "H": 1350
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 3000,
+              "G": 2400,
+              "setupMonthly": 400,
+              "H": 1900
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 3750,
+              "G": 3050,
+              "setupMonthly": 500,
+              "H": 2450
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 4500,
+              "G": 3600,
+              "setupMonthly": 600,
+              "H": 2900
+            }
+          ]
+        },
+        "plan": {
+          "policy": "capacity",
+          "feasible": false,
+          "reason": "member_and_operator_shortfall",
+          "headroomTotal": 10175,
+          "minimumHeadroom": 250,
+          "fees": {
+            "O1": 300,
+            "O2": 540,
+            "O3": 780,
+            "O5": 1260,
+            "O6": 1740,
+            "O7": 2220,
+            "O8": 2640
+          },
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 750,
+              "G": 450,
+              "setupMonthly": 100,
+              "H": 250,
+              "fee": 300,
+              "retained": 50
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1125,
+              "G": 775,
+              "setupMonthly": 150,
+              "H": 525,
+              "fee": 540,
+              "retained": 85
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 1500,
+              "G": 1100,
+              "setupMonthly": 200,
+              "H": 800,
+              "fee": 780,
+              "retained": 120
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 2250,
+              "G": 1750,
+              "setupMonthly": 300,
+              "H": 1350,
+              "fee": 1260,
+              "retained": 190
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 3000,
+              "G": 2400,
+              "setupMonthly": 400,
+              "H": 1900,
+              "fee": 1740,
+              "retained": 260
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 3750,
+              "G": 3050,
+              "setupMonthly": 500,
+              "H": 2450,
+              "fee": 2220,
+              "retained": 330
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 4500,
+              "G": 3600,
+              "setupMonthly": 600,
+              "H": 2900,
+              "fee": 2640,
+              "retained": 360
+            }
+          ],
+          "revenue": 9480,
+          "operatorNet": -770,
+          "operatorRecurringNet": 1730,
+          "retainedTotal": 1395,
+          "minimumRetained": 50,
+          "sixMonthMemberNet": 8370,
+          "sixMonthOperatorNet": -4620
+        }
+      },
+      {
+        "name": "withdraw_O5",
+        "context": {
+          "mask": 239,
+          "factor": 100,
+          "n": 7,
+          "spend": 440000,
+          "bps": 500,
+          "recurring": 7750,
+          "K": 10250,
+          "openingCash": 22750,
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 1000,
+              "G": 700,
+              "setupMonthly": 100,
+              "H": 500
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1500,
+              "G": 1150,
+              "setupMonthly": 150,
+              "H": 900
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 2000,
+              "G": 1600,
+              "setupMonthly": 200,
+              "H": 1300
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 2500,
+              "G": 2050,
+              "setupMonthly": 250,
+              "H": 1700
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 4000,
+              "G": 3400,
+              "setupMonthly": 400,
+              "H": 2900
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 5000,
+              "G": 4300,
+              "setupMonthly": 500,
+              "H": 3700
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 6000,
+              "G": 5100,
+              "setupMonthly": 600,
+              "H": 4400
+            }
+          ]
+        },
+        "plan": {
+          "policy": "capacity",
+          "feasible": false,
+          "reason": "operator_shortfall",
+          "headroomTotal": 15400,
+          "minimumHeadroom": 500,
+          "fees": {
+            "O1": 300,
+            "O2": 540,
+            "O3": 780,
+            "O4": 1020,
+            "O6": 1740,
+            "O7": 2220,
+            "O8": 2640
+          },
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 1000,
+              "G": 700,
+              "setupMonthly": 100,
+              "H": 500,
+              "fee": 300,
+              "retained": 300
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1500,
+              "G": 1150,
+              "setupMonthly": 150,
+              "H": 900,
+              "fee": 540,
+              "retained": 460
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 2000,
+              "G": 1600,
+              "setupMonthly": 200,
+              "H": 1300,
+              "fee": 780,
+              "retained": 620
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 2500,
+              "G": 2050,
+              "setupMonthly": 250,
+              "H": 1700,
+              "fee": 1020,
+              "retained": 780
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 4000,
+              "G": 3400,
+              "setupMonthly": 400,
+              "H": 2900,
+              "fee": 1740,
+              "retained": 1260
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 5000,
+              "G": 4300,
+              "setupMonthly": 500,
+              "H": 3700,
+              "fee": 2220,
+              "retained": 1580
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 6000,
+              "G": 5100,
+              "setupMonthly": 600,
+              "H": 4400,
+              "fee": 2640,
+              "retained": 1860
+            }
+          ],
+          "revenue": 9240,
+          "operatorNet": -1010,
+          "operatorRecurringNet": 1490,
+          "retainedTotal": 6860,
+          "minimumRetained": 300,
+          "sixMonthMemberNet": 41160,
+          "sixMonthOperatorNet": -6060
+        }
+      },
+      {
+        "name": "withdraw_O5_and_75",
+        "context": {
+          "mask": 239,
+          "factor": 75,
+          "n": 7,
+          "spend": 440000,
+          "bps": 500,
+          "recurring": 7750,
+          "K": 10250,
+          "openingCash": 22750,
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 750,
+              "G": 450,
+              "setupMonthly": 100,
+              "H": 250
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1125,
+              "G": 775,
+              "setupMonthly": 150,
+              "H": 525
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 1500,
+              "G": 1100,
+              "setupMonthly": 200,
+              "H": 800
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 1875,
+              "G": 1425,
+              "setupMonthly": 250,
+              "H": 1075
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 3000,
+              "G": 2400,
+              "setupMonthly": 400,
+              "H": 1900
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 3750,
+              "G": 3050,
+              "setupMonthly": 500,
+              "H": 2450
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 4500,
+              "G": 3600,
+              "setupMonthly": 600,
+              "H": 2900
+            }
+          ]
+        },
+        "plan": {
+          "policy": "capacity",
+          "feasible": false,
+          "reason": "member_and_operator_shortfall",
+          "headroomTotal": 9900,
+          "minimumHeadroom": 250,
+          "fees": {
+            "O1": 300,
+            "O2": 540,
+            "O3": 780,
+            "O4": 1020,
+            "O6": 1740,
+            "O7": 2220,
+            "O8": 2640
+          },
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 750,
+              "G": 450,
+              "setupMonthly": 100,
+              "H": 250,
+              "fee": 300,
+              "retained": 50
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1125,
+              "G": 775,
+              "setupMonthly": 150,
+              "H": 525,
+              "fee": 540,
+              "retained": 85
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 1500,
+              "G": 1100,
+              "setupMonthly": 200,
+              "H": 800,
+              "fee": 780,
+              "retained": 120
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 1875,
+              "G": 1425,
+              "setupMonthly": 250,
+              "H": 1075,
+              "fee": 1020,
+              "retained": 155
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 3000,
+              "G": 2400,
+              "setupMonthly": 400,
+              "H": 1900,
+              "fee": 1740,
+              "retained": 260
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 3750,
+              "G": 3050,
+              "setupMonthly": 500,
+              "H": 2450,
+              "fee": 2220,
+              "retained": 330
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 4500,
+              "G": 3600,
+              "setupMonthly": 600,
+              "H": 2900,
+              "fee": 2640,
+              "retained": 360
+            }
+          ],
+          "revenue": 9240,
+          "operatorNet": -1010,
+          "operatorRecurringNet": 1490,
+          "retainedTotal": 1360,
+          "minimumRetained": 50,
+          "sixMonthMemberNet": 8160,
+          "sixMonthOperatorNet": -6060
+        }
+      },
+      {
+        "name": "withdraw_O6",
+        "context": {
+          "mask": 223,
+          "factor": 100,
+          "n": 7,
+          "spend": 420000,
+          "bps": 500,
+          "recurring": 7750,
+          "K": 10250,
+          "openingCash": 22750,
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 1000,
+              "G": 700,
+              "setupMonthly": 100,
+              "H": 500
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1500,
+              "G": 1150,
+              "setupMonthly": 150,
+              "H": 900
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 2000,
+              "G": 1600,
+              "setupMonthly": 200,
+              "H": 1300
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 2500,
+              "G": 2050,
+              "setupMonthly": 250,
+              "H": 1700
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 3000,
+              "G": 2500,
+              "setupMonthly": 300,
+              "H": 2100
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 5000,
+              "G": 4300,
+              "setupMonthly": 500,
+              "H": 3700
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 6000,
+              "G": 5100,
+              "setupMonthly": 600,
+              "H": 4400
+            }
+          ]
+        },
+        "plan": {
+          "policy": "capacity",
+          "feasible": false,
+          "reason": "operator_shortfall",
+          "headroomTotal": 14600,
+          "minimumHeadroom": 500,
+          "fees": {
+            "O1": 300,
+            "O2": 540,
+            "O3": 780,
+            "O4": 1020,
+            "O5": 1260,
+            "O7": 2220,
+            "O8": 2640
+          },
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 1000,
+              "G": 700,
+              "setupMonthly": 100,
+              "H": 500,
+              "fee": 300,
+              "retained": 300
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1500,
+              "G": 1150,
+              "setupMonthly": 150,
+              "H": 900,
+              "fee": 540,
+              "retained": 460
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 2000,
+              "G": 1600,
+              "setupMonthly": 200,
+              "H": 1300,
+              "fee": 780,
+              "retained": 620
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 2500,
+              "G": 2050,
+              "setupMonthly": 250,
+              "H": 1700,
+              "fee": 1020,
+              "retained": 780
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 3000,
+              "G": 2500,
+              "setupMonthly": 300,
+              "H": 2100,
+              "fee": 1260,
+              "retained": 940
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 5000,
+              "G": 4300,
+              "setupMonthly": 500,
+              "H": 3700,
+              "fee": 2220,
+              "retained": 1580
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 6000,
+              "G": 5100,
+              "setupMonthly": 600,
+              "H": 4400,
+              "fee": 2640,
+              "retained": 1860
+            }
+          ],
+          "revenue": 8760,
+          "operatorNet": -1490,
+          "operatorRecurringNet": 1010,
+          "retainedTotal": 6540,
+          "minimumRetained": 300,
+          "sixMonthMemberNet": 39240,
+          "sixMonthOperatorNet": -8940
+        }
+      },
+      {
+        "name": "withdraw_O6_and_75",
+        "context": {
+          "mask": 223,
+          "factor": 75,
+          "n": 7,
+          "spend": 420000,
+          "bps": 500,
+          "recurring": 7750,
+          "K": 10250,
+          "openingCash": 22750,
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 750,
+              "G": 450,
+              "setupMonthly": 100,
+              "H": 250
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1125,
+              "G": 775,
+              "setupMonthly": 150,
+              "H": 525
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 1500,
+              "G": 1100,
+              "setupMonthly": 200,
+              "H": 800
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 1875,
+              "G": 1425,
+              "setupMonthly": 250,
+              "H": 1075
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 2250,
+              "G": 1750,
+              "setupMonthly": 300,
+              "H": 1350
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 3750,
+              "G": 3050,
+              "setupMonthly": 500,
+              "H": 2450
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 4500,
+              "G": 3600,
+              "setupMonthly": 600,
+              "H": 2900
+            }
+          ]
+        },
+        "plan": {
+          "policy": "capacity",
+          "feasible": false,
+          "reason": "member_and_operator_shortfall",
+          "headroomTotal": 9350,
+          "minimumHeadroom": 250,
+          "fees": {
+            "O1": 300,
+            "O2": 540,
+            "O3": 780,
+            "O4": 1020,
+            "O5": 1260,
+            "O7": 2220,
+            "O8": 2640
+          },
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 750,
+              "G": 450,
+              "setupMonthly": 100,
+              "H": 250,
+              "fee": 300,
+              "retained": 50
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1125,
+              "G": 775,
+              "setupMonthly": 150,
+              "H": 525,
+              "fee": 540,
+              "retained": 85
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 1500,
+              "G": 1100,
+              "setupMonthly": 200,
+              "H": 800,
+              "fee": 780,
+              "retained": 120
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 1875,
+              "G": 1425,
+              "setupMonthly": 250,
+              "H": 1075,
+              "fee": 1020,
+              "retained": 155
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 2250,
+              "G": 1750,
+              "setupMonthly": 300,
+              "H": 1350,
+              "fee": 1260,
+              "retained": 190
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 3750,
+              "G": 3050,
+              "setupMonthly": 500,
+              "H": 2450,
+              "fee": 2220,
+              "retained": 330
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 4500,
+              "G": 3600,
+              "setupMonthly": 600,
+              "H": 2900,
+              "fee": 2640,
+              "retained": 360
+            }
+          ],
+          "revenue": 8760,
+          "operatorNet": -1490,
+          "operatorRecurringNet": 1010,
+          "retainedTotal": 1290,
+          "minimumRetained": 50,
+          "sixMonthMemberNet": 7740,
+          "sixMonthOperatorNet": -8940
+        }
+      },
+      {
+        "name": "withdraw_O7",
+        "context": {
+          "mask": 191,
+          "factor": 100,
+          "n": 7,
+          "spend": 400000,
+          "bps": 500,
+          "recurring": 7750,
+          "K": 10250,
+          "openingCash": 22750,
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 1000,
+              "G": 700,
+              "setupMonthly": 100,
+              "H": 500
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1500,
+              "G": 1150,
+              "setupMonthly": 150,
+              "H": 900
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 2000,
+              "G": 1600,
+              "setupMonthly": 200,
+              "H": 1300
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 2500,
+              "G": 2050,
+              "setupMonthly": 250,
+              "H": 1700
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 3000,
+              "G": 2500,
+              "setupMonthly": 300,
+              "H": 2100
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 4000,
+              "G": 3400,
+              "setupMonthly": 400,
+              "H": 2900
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 6000,
+              "G": 5100,
+              "setupMonthly": 600,
+              "H": 4400
+            }
+          ]
+        },
+        "plan": {
+          "policy": "capacity",
+          "feasible": false,
+          "reason": "operator_shortfall",
+          "headroomTotal": 13800,
+          "minimumHeadroom": 500,
+          "fees": {
+            "O1": 300,
+            "O2": 540,
+            "O3": 780,
+            "O4": 1020,
+            "O5": 1260,
+            "O6": 1740,
+            "O8": 2640
+          },
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 1000,
+              "G": 700,
+              "setupMonthly": 100,
+              "H": 500,
+              "fee": 300,
+              "retained": 300
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1500,
+              "G": 1150,
+              "setupMonthly": 150,
+              "H": 900,
+              "fee": 540,
+              "retained": 460
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 2000,
+              "G": 1600,
+              "setupMonthly": 200,
+              "H": 1300,
+              "fee": 780,
+              "retained": 620
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 2500,
+              "G": 2050,
+              "setupMonthly": 250,
+              "H": 1700,
+              "fee": 1020,
+              "retained": 780
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 3000,
+              "G": 2500,
+              "setupMonthly": 300,
+              "H": 2100,
+              "fee": 1260,
+              "retained": 940
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 4000,
+              "G": 3400,
+              "setupMonthly": 400,
+              "H": 2900,
+              "fee": 1740,
+              "retained": 1260
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 6000,
+              "G": 5100,
+              "setupMonthly": 600,
+              "H": 4400,
+              "fee": 2640,
+              "retained": 1860
+            }
+          ],
+          "revenue": 8280,
+          "operatorNet": -1970,
+          "operatorRecurringNet": 530,
+          "retainedTotal": 6220,
+          "minimumRetained": 300,
+          "sixMonthMemberNet": 37320,
+          "sixMonthOperatorNet": -11820
+        }
+      },
+      {
+        "name": "withdraw_O7_and_75",
+        "context": {
+          "mask": 191,
+          "factor": 75,
+          "n": 7,
+          "spend": 400000,
+          "bps": 500,
+          "recurring": 7750,
+          "K": 10250,
+          "openingCash": 22750,
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 750,
+              "G": 450,
+              "setupMonthly": 100,
+              "H": 250
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1125,
+              "G": 775,
+              "setupMonthly": 150,
+              "H": 525
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 1500,
+              "G": 1100,
+              "setupMonthly": 200,
+              "H": 800
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 1875,
+              "G": 1425,
+              "setupMonthly": 250,
+              "H": 1075
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 2250,
+              "G": 1750,
+              "setupMonthly": 300,
+              "H": 1350
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 3000,
+              "G": 2400,
+              "setupMonthly": 400,
+              "H": 1900
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 4500,
+              "G": 3600,
+              "setupMonthly": 600,
+              "H": 2900
+            }
+          ]
+        },
+        "plan": {
+          "policy": "capacity",
+          "feasible": false,
+          "reason": "member_and_operator_shortfall",
+          "headroomTotal": 8800,
+          "minimumHeadroom": 250,
+          "fees": {
+            "O1": 300,
+            "O2": 540,
+            "O3": 780,
+            "O4": 1020,
+            "O5": 1260,
+            "O6": 1740,
+            "O8": 2640
+          },
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 750,
+              "G": 450,
+              "setupMonthly": 100,
+              "H": 250,
+              "fee": 300,
+              "retained": 50
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 1125,
+              "G": 775,
+              "setupMonthly": 150,
+              "H": 525,
+              "fee": 540,
+              "retained": 85
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 1500,
+              "G": 1100,
+              "setupMonthly": 200,
+              "H": 800,
+              "fee": 780,
+              "retained": 120
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 1875,
+              "G": 1425,
+              "setupMonthly": 250,
+              "H": 1075,
+              "fee": 1020,
+              "retained": 155
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 2250,
+              "G": 1750,
+              "setupMonthly": 300,
+              "H": 1350,
+              "fee": 1260,
+              "retained": 190
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 3000,
+              "G": 2400,
+              "setupMonthly": 400,
+              "H": 1900,
+              "fee": 1740,
+              "retained": 260
+            },
+            {
+              "id": "O8",
+              "spend": 120000,
+              "admin": 900,
+              "setup": 3600,
+              "gross": 4500,
+              "G": 3600,
+              "setupMonthly": 600,
+              "H": 2900,
+              "fee": 2640,
+              "retained": 360
+            }
+          ],
+          "revenue": 8280,
+          "operatorNet": -1970,
+          "operatorRecurringNet": 530,
+          "retainedTotal": 1220,
+          "minimumRetained": 50,
+          "sixMonthMemberNet": 7320,
+          "sixMonthOperatorNet": -11820
+        }
+      },
+      {
+        "name": "withdraw_O8",
+        "context": {
+          "mask": 127,
+          "factor": 100,
+          "n": 7,
+          "spend": 380000,
+          "bps": 300,
+          "recurring": 7750,
+          "K": 10250,
+          "openingCash": 22750,
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 600,
+              "G": 300,
+              "setupMonthly": 100,
+              "H": 100
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 900,
+              "G": 550,
+              "setupMonthly": 150,
+              "H": 300
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 1200,
+              "G": 800,
+              "setupMonthly": 200,
+              "H": 500
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 1500,
+              "G": 1050,
+              "setupMonthly": 250,
+              "H": 700
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 1800,
+              "G": 1300,
+              "setupMonthly": 300,
+              "H": 900
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 2400,
+              "G": 1800,
+              "setupMonthly": 400,
+              "H": 1300
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 3000,
+              "G": 2300,
+              "setupMonthly": 500,
+              "H": 1700
+            }
+          ]
+        },
+        "plan": {
+          "policy": "capacity",
+          "feasible": false,
+          "reason": "member_and_operator_shortfall",
+          "headroomTotal": 5500,
+          "minimumHeadroom": 100,
+          "fees": {
+            "O1": 300,
+            "O2": 540,
+            "O3": 780,
+            "O4": 1020,
+            "O5": 1260,
+            "O6": 1740,
+            "O7": 2220
+          },
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 600,
+              "G": 300,
+              "setupMonthly": 100,
+              "H": 100,
+              "fee": 300,
+              "retained": -100
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 900,
+              "G": 550,
+              "setupMonthly": 150,
+              "H": 300,
+              "fee": 540,
+              "retained": -140
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 1200,
+              "G": 800,
+              "setupMonthly": 200,
+              "H": 500,
+              "fee": 780,
+              "retained": -180
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 1500,
+              "G": 1050,
+              "setupMonthly": 250,
+              "H": 700,
+              "fee": 1020,
+              "retained": -220
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 1800,
+              "G": 1300,
+              "setupMonthly": 300,
+              "H": 900,
+              "fee": 1260,
+              "retained": -260
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 2400,
+              "G": 1800,
+              "setupMonthly": 400,
+              "H": 1300,
+              "fee": 1740,
+              "retained": -340
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 3000,
+              "G": 2300,
+              "setupMonthly": 500,
+              "H": 1700,
+              "fee": 2220,
+              "retained": -420
+            }
+          ],
+          "revenue": 7860,
+          "operatorNet": -2390,
+          "operatorRecurringNet": 110,
+          "retainedTotal": -1660,
+          "minimumRetained": -420,
+          "sixMonthMemberNet": -9960,
+          "sixMonthOperatorNet": -14340
+        }
+      },
+      {
+        "name": "withdraw_O8_and_75",
+        "context": {
+          "mask": 127,
+          "factor": 75,
+          "n": 7,
+          "spend": 380000,
+          "bps": 300,
+          "recurring": 7750,
+          "K": 10250,
+          "openingCash": 22750,
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 450,
+              "G": 150,
+              "setupMonthly": 100,
+              "H": -50
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 675,
+              "G": 325,
+              "setupMonthly": 150,
+              "H": 75
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 900,
+              "G": 500,
+              "setupMonthly": 200,
+              "H": 200
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 1125,
+              "G": 675,
+              "setupMonthly": 250,
+              "H": 325
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 1350,
+              "G": 850,
+              "setupMonthly": 300,
+              "H": 450
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 1800,
+              "G": 1200,
+              "setupMonthly": 400,
+              "H": 700
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 2250,
+              "G": 1550,
+              "setupMonthly": 500,
+              "H": 950
+            }
+          ]
+        },
+        "plan": {
+          "policy": "capacity",
+          "feasible": false,
+          "reason": "member_and_operator_shortfall",
+          "headroomTotal": 2650,
+          "minimumHeadroom": -50,
+          "fees": {
+            "O1": 300,
+            "O2": 540,
+            "O3": 780,
+            "O4": 1020,
+            "O5": 1260,
+            "O6": 1740,
+            "O7": 2220
+          },
+          "rows": [
+            {
+              "id": "O1",
+              "spend": 20000,
+              "admin": 300,
+              "setup": 600,
+              "gross": 450,
+              "G": 150,
+              "setupMonthly": 100,
+              "H": -50,
+              "fee": 300,
+              "retained": -250
+            },
+            {
+              "id": "O2",
+              "spend": 30000,
+              "admin": 350,
+              "setup": 900,
+              "gross": 675,
+              "G": 325,
+              "setupMonthly": 150,
+              "H": 75,
+              "fee": 540,
+              "retained": -365
+            },
+            {
+              "id": "O3",
+              "spend": 40000,
+              "admin": 400,
+              "setup": 1200,
+              "gross": 900,
+              "G": 500,
+              "setupMonthly": 200,
+              "H": 200,
+              "fee": 780,
+              "retained": -480
+            },
+            {
+              "id": "O4",
+              "spend": 50000,
+              "admin": 450,
+              "setup": 1500,
+              "gross": 1125,
+              "G": 675,
+              "setupMonthly": 250,
+              "H": 325,
+              "fee": 1020,
+              "retained": -595
+            },
+            {
+              "id": "O5",
+              "spend": 60000,
+              "admin": 500,
+              "setup": 1800,
+              "gross": 1350,
+              "G": 850,
+              "setupMonthly": 300,
+              "H": 450,
+              "fee": 1260,
+              "retained": -710
+            },
+            {
+              "id": "O6",
+              "spend": 80000,
+              "admin": 600,
+              "setup": 2400,
+              "gross": 1800,
+              "G": 1200,
+              "setupMonthly": 400,
+              "H": 700,
+              "fee": 1740,
+              "retained": -940
+            },
+            {
+              "id": "O7",
+              "spend": 100000,
+              "admin": 700,
+              "setup": 3000,
+              "gross": 2250,
+              "G": 1550,
+              "setupMonthly": 500,
+              "H": 950,
+              "fee": 2220,
+              "retained": -1170
+            }
+          ],
+          "revenue": 7860,
+          "operatorNet": -2390,
+          "operatorRecurringNet": 110,
+          "retainedTotal": -4510,
+          "minimumRetained": -1170,
+          "sixMonthMemberNet": -27060,
+          "sixMonthOperatorNet": -14340
+        }
+      }
+    ],
+    "performance": null
+  }
+}

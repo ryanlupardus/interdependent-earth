@@ -1,0 +1,18 @@
+{
+  "status": "EXACT_COMMITTED_JS_REPLAY_MATCHED",
+  "ref": "d9eebf262c762347c589f99c1be09ffe099d5641",
+  "checksPerRun": 18481,
+  "allocationLeaves": 25955,
+  "feasibleAllocationLeaves": 10402,
+  "portfolios": 31,
+  "scenarioCount": 14,
+  "blobs": {
+    "benchmark.cjs": "b4cf9abe85bb36e5fe9e848b1db69ad7b7e05f24",
+    "summary.json": "390b3f5214c96e5e4e26c12a23fb0604fb153258",
+    "curves-0.json": "c2973ecf0bd550e224f4d8641c49461fb478393d",
+    "curves-1.json": "22fc07f1ad93fe70824d72b67b049ed03231eb88",
+    "curves-2.json": "255c07b66c71d6ccabdd57912a7cc0fd38851a6d",
+    "curves-3.json": "a2ade31279967f7aab42239a9ddca3504665f8f8"
+  },
+  "limitations": "JS tool runtime; exact source executed and retained outputs matched, not standalone Node or independently reviewed. Allocation leaves and repeated assertions are not independent tests."
+}

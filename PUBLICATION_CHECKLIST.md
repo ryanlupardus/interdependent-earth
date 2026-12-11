@@ -6,8 +6,8 @@
 - [ ] Verify published tree, links, and remote CI.
 - [ ] Confirm software and documentation licensing and attribution.
 - [ ] Check trademark/organizational conflicts.
-- [ ] Locate and review existing related research before importing it.
+- [x] Locate, inventory and selectively import Interdependent Prosperity IP-001–IP-043 (296 exact original files; nine intentional exclusions). See [publication notes](research/interdependent-prosperity/PUBLICATION.md).
 - [ ] Enable GitHub Pages (optional, main /docs).
 - [ ] Complete independent scientific review before feasibility claims.
 
-No private research has been imported. No community endorsement or partnership is claimed.
+A scoped historical research snapshot has been authorized and imported from the original private research repository; no unrelated code or full private Git history was copied. Independent rights, security, scientific and deployment review remain outstanding. No community endorsement or partnership is claimed.

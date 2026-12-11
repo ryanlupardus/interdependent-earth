@@ -1,0 +1,44 @@
+{
+  "status": "EXACT_COMMITTED_JS_REPLAY_MATCHED_MOCK_HOST",
+  "ref": "2ab56d2cfab1100a5c69c939ee3c792476fb297c",
+  "coreChecks": 34,
+  "packetVariants": 32,
+  "additionalChecks": [
+    {
+      "name": "exact test output",
+      "pass": true
+    },
+    {
+      "name": "case bank matches retained source",
+      "pass": true
+    },
+    {
+      "name": "CLI rendered packet P",
+      "pass": true
+    },
+    {
+      "name": "CLI rendered packet C",
+      "pass": true
+    },
+    {
+      "name": "CLI rendered packet F",
+      "pass": true
+    },
+    {
+      "name": "CLI rendered packet R",
+      "pass": true
+    }
+  ],
+  "blobs": {
+    "instrument.cjs": "f67bfe21a4c8b60f88bf2d3f41fd357843717605",
+    "test.cjs": "6012eba502d0a651f8c4455e067721475c1c62d1",
+    "packet.cjs": "07e5f2cbd2d687cbb8b49a87b11df8505907a3e3",
+    "case-bank.json": "cae23dbbfefa81b4b5d417c6aec717c86a2faf8e",
+    "results.json": "4054e0d028fa785152153ed315241d49ed6dd86b",
+    "packet-P.md": "fd6819439c15c75b0b7c14b7636885492a90bc11",
+    "packet-C.md": "eff3bddf244cd90b2f64331c4b87a1fc6f855e05",
+    "packet-F.md": "9f36d59f0d4d8fa0a410d2daff47dca4b047b263",
+    "packet-R.md": "de8d96e5dfb8b0026f97a55fdcce9947fb0d6e33"
+  },
+  "limitations": "JS tool runtime with mocked CommonJS and CLI host. No standalone Node, human participants, human language or usability validation, independent reviewer or authorized study."
+}

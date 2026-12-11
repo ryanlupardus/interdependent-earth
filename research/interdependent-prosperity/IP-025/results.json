@@ -1,0 +1,336 @@
+{
+  "checks": [
+    "four structurally matched bundles",
+    "equal information flat scan agrees exactly",
+    "all four inputs and five plus need provenance",
+    "one shared machine prevents simultaneous service",
+    "residual mass exposed, no diversion claim",
+    "no authority granted",
+    "remove paper-a",
+    "remove paper-b",
+    "remove pickup",
+    "remove machine",
+    "remove labor",
+    "two machine slots allow two distinct paper lots",
+    "capacity shortfall blocks whole bundle",
+    "nonoverlap in time blocks",
+    "withdrawn offer blocks",
+    "missing source blocks",
+    "disputed source blocks",
+    "stale pin and independently stale source digest",
+    "wrong source scope blocks",
+    "unaccounted mass rejects recipe",
+    "no unsupported fractional batch",
+    "duplicate record rejects",
+    "duplicate declared physical capacity pool rejects",
+    "negative control: undisclosed physical alias can still pass",
+    "real records not admitted",
+    "direct supply retained alongside conversion",
+    "input ordering does not change candidates",
+    "negative control: false first assertion can pass when resealed",
+    "27 fixed variations agree with exhaustive flat scan"
+  ],
+  "fixturePin": "2f564b1fcd13307e91031735199ab7f2beb5a4540757dda706d55b687c287158",
+  "flatOfferChecks": 80,
+  "graph": {
+    "candidates": [
+      {
+        "authority": "NONE",
+        "derivedFrom": [
+          "convert",
+          "labor",
+          "machine",
+          "need-a",
+          "paper-a",
+          "pickup"
+        ],
+        "need": "need-a",
+        "path": "convert",
+        "realBenefitStatus": "NOT_ESTABLISHED",
+        "residualKg": 10,
+        "sources": [
+          "src-convert",
+          "src-labor",
+          "src-machine",
+          "src-need-a",
+          "src-paper-a",
+          "src-pickup"
+        ],
+        "status": "STRUCTURALLY_MATCHED_SYNTHETIC",
+        "uses": [
+          [
+            "labor",
+            60
+          ],
+          [
+            "machine",
+            1
+          ],
+          [
+            "paper-a",
+            50
+          ],
+          [
+            "pickup",
+            50
+          ]
+        ]
+      },
+      {
+        "authority": "NONE",
+        "derivedFrom": [
+          "convert",
+          "labor",
+          "machine",
+          "need-a",
+          "paper-b",
+          "pickup"
+        ],
+        "need": "need-a",
+        "path": "convert",
+        "realBenefitStatus": "NOT_ESTABLISHED",
+        "residualKg": 10,
+        "sources": [
+          "src-convert",
+          "src-labor",
+          "src-machine",
+          "src-need-a",
+          "src-paper-b",
+          "src-pickup"
+        ],
+        "status": "STRUCTURALLY_MATCHED_SYNTHETIC",
+        "uses": [
+          [
+            "labor",
+            60
+          ],
+          [
+            "machine",
+            1
+          ],
+          [
+            "paper-b",
+            50
+          ],
+          [
+            "pickup",
+            50
+          ]
+        ]
+      },
+      {
+        "authority": "NONE",
+        "derivedFrom": [
+          "convert",
+          "labor",
+          "machine",
+          "need-b",
+          "paper-a",
+          "pickup"
+        ],
+        "need": "need-b",
+        "path": "convert",
+        "realBenefitStatus": "NOT_ESTABLISHED",
+        "residualKg": 10,
+        "sources": [
+          "src-convert",
+          "src-labor",
+          "src-machine",
+          "src-need-b",
+          "src-paper-a",
+          "src-pickup"
+        ],
+        "status": "STRUCTURALLY_MATCHED_SYNTHETIC",
+        "uses": [
+          [
+            "labor",
+            60
+          ],
+          [
+            "machine",
+            1
+          ],
+          [
+            "paper-a",
+            50
+          ],
+          [
+            "pickup",
+            50
+          ]
+        ]
+      },
+      {
+        "authority": "NONE",
+        "derivedFrom": [
+          "convert",
+          "labor",
+          "machine",
+          "need-b",
+          "paper-b",
+          "pickup"
+        ],
+        "need": "need-b",
+        "path": "convert",
+        "realBenefitStatus": "NOT_ESTABLISHED",
+        "residualKg": 10,
+        "sources": [
+          "src-convert",
+          "src-labor",
+          "src-machine",
+          "src-need-b",
+          "src-paper-b",
+          "src-pickup"
+        ],
+        "status": "STRUCTURALLY_MATCHED_SYNTHETIC",
+        "uses": [
+          [
+            "labor",
+            60
+          ],
+          [
+            "machine",
+            1
+          ],
+          [
+            "paper-b",
+            50
+          ],
+          [
+            "pickup",
+            50
+          ]
+        ]
+      }
+    ],
+    "gaps": [
+      [
+        "need-a",
+        "convert",
+        "unconfirmed:permission_unknown"
+      ],
+      [
+        "need-a",
+        "direct",
+        "unmet:recovered-paper"
+      ],
+      [
+        "need-b",
+        "convert",
+        "unconfirmed:permission_unknown"
+      ],
+      [
+        "need-b",
+        "direct",
+        "unmet:recovered-paper"
+      ]
+    ],
+    "offerChecks": 12
+  },
+  "passed": 29,
+  "portfolio": {
+    "authority": "NONE",
+    "feasibleCombinations": 5,
+    "maximalByCount": [
+      [
+        {
+          "need": "need-b",
+          "path": "convert",
+          "uses": [
+            [
+              "labor",
+              60
+            ],
+            [
+              "machine",
+              1
+            ],
+            [
+              "paper-a",
+              50
+            ],
+            [
+              "pickup",
+              50
+            ]
+          ]
+        }
+      ],
+      [
+        {
+          "need": "need-b",
+          "path": "convert",
+          "uses": [
+            [
+              "labor",
+              60
+            ],
+            [
+              "machine",
+              1
+            ],
+            [
+              "paper-b",
+              50
+            ],
+            [
+              "pickup",
+              50
+            ]
+          ]
+        }
+      ],
+      [
+        {
+          "need": "need-a",
+          "path": "convert",
+          "uses": [
+            [
+              "labor",
+              60
+            ],
+            [
+              "machine",
+              1
+            ],
+            [
+              "paper-a",
+              50
+            ],
+            [
+              "pickup",
+              50
+            ]
+          ]
+        }
+      ],
+      [
+        {
+          "need": "need-a",
+          "path": "convert",
+          "uses": [
+            [
+              "labor",
+              60
+            ],
+            [
+              "machine",
+              1
+            ],
+            [
+              "paper-b",
+              50
+            ],
+            [
+              "pickup",
+              50
+            ]
+          ]
+        }
+      ]
+    ],
+    "maximumSimultaneousNeeds": 1
+  },
+  "python": "3.13.5",
+  "realBenefitStatus": "NOT_ESTABLISHED"
+}

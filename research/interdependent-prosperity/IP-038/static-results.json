@@ -1,0 +1,10 @@
+{
+  "mode": "STATIC_RENDER_ONLY",
+  "passed": 2,
+  "checks": [
+    "1200px static actual-render layout and accounting text",
+    "390px static actual-render layout and accounting text"
+  ],
+  "navigation": "NOT_TESTED_BY_STATIC_RENDER",
+  "realBenefitStatus": "NOT_ESTABLISHED"
+}

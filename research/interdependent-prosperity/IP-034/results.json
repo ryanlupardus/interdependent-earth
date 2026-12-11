@@ -1,0 +1,176 @@
+{
+  "mode": "SYNTHETIC_ONLY",
+  "checks": [
+    "unreviewed record blocks accounting",
+    "exact legacy costs and frozen baseline retained",
+    "parent invoice allocated once and matched to signed children",
+    "incurred paid outstanding and valued time conserve",
+    "individual full-cost losses not concealed",
+    "voluntary capped remedy is conditional only",
+    "no caps means unfunded not settled",
+    "duplicate parent rejected even with new evidence",
+    "incorrect invoice amount rejected",
+    "wrong observation scope rejected",
+    "missing time cannot become zero",
+    "missing expense overlap assertion blocks",
+    "reused payment evidence rejected",
+    "paid legacy invoice cannot be partially paid",
+    "payment exceeds liability rejected",
+    "caps cannot exceed gain",
+    "duplicate or missing participants rejected",
+    "real mode rejected",
+    "changed signed receipt rejected with old and refreshed checkpoint",
+    "valid signature with false calculated report still rejected",
+    "false first labor assertion remains a boundary",
+    "dispute suppresses accounting and old packet stale",
+    "old sidecar cannot attach to corrected observation",
+    "corrected record requires separate accounting review",
+    "short delivery cannot qualify accounting",
+    "1001 paise splits conserve and are permutation invariant"
+  ],
+  "passed": 26,
+  "result": {
+    "totals": {
+      "baselineQuotedPaise": 304000,
+      "legacyIncurredPaise": 288800,
+      "sharedFreightPaise": 10000,
+      "paidMinutes": 10,
+      "wageIncurredPaise": 2000,
+      "wagePaidPaise": 1000,
+      "unpaidMinutes": 30,
+      "unpaidValuePaise": 6000,
+      "incurredPaise": 290800,
+      "cashPaidPaise": 232700,
+      "outstandingPaise": 58100,
+      "fullModeledPaise": 296800,
+      "differencePaise": 7200
+    },
+    "lines": [
+      {
+        "id": "R1",
+        "kg": 5,
+        "baselineQuotedPaise": 31000,
+        "legacyIncurredPaise": 31700,
+        "sharedFreightPaise": 1000,
+        "paidMinutes": 0,
+        "wageIncurredPaise": 0,
+        "wagePaidPaise": 0,
+        "unpaidMinutes": 10,
+        "unpaidValuePaise": 2000,
+        "incurredPaise": 31700,
+        "cashPaidPaise": 31700,
+        "outstandingPaise": 0,
+        "fullModeledPaise": 33700,
+        "differencePaise": -2700,
+        "capPaise": 0
+      },
+      {
+        "id": "R2",
+        "kg": 10,
+        "baselineQuotedPaise": 61000,
+        "legacyIncurredPaise": 57200,
+        "sharedFreightPaise": 2000,
+        "paidMinutes": 10,
+        "wageIncurredPaise": 2000,
+        "wagePaidPaise": 1000,
+        "unpaidMinutes": 15,
+        "unpaidValuePaise": 3000,
+        "incurredPaise": 59200,
+        "cashPaidPaise": 58200,
+        "outstandingPaise": 1000,
+        "fullModeledPaise": 62200,
+        "differencePaise": -1200,
+        "capPaise": 0
+      },
+      {
+        "id": "R3",
+        "kg": 15,
+        "baselineQuotedPaise": 91000,
+        "legacyIncurredPaise": 85700,
+        "sharedFreightPaise": 3000,
+        "paidMinutes": 0,
+        "wageIncurredPaise": 0,
+        "wagePaidPaise": 0,
+        "unpaidMinutes": 5,
+        "unpaidValuePaise": 1000,
+        "incurredPaise": 85700,
+        "cashPaidPaise": 85700,
+        "outstandingPaise": 0,
+        "fullModeledPaise": 86700,
+        "differencePaise": 4300,
+        "capPaise": 2000
+      },
+      {
+        "id": "R4",
+        "kg": 20,
+        "baselineQuotedPaise": 121000,
+        "legacyIncurredPaise": 114200,
+        "sharedFreightPaise": 4000,
+        "paidMinutes": 0,
+        "wageIncurredPaise": 0,
+        "wagePaidPaise": 0,
+        "unpaidMinutes": 0,
+        "unpaidValuePaise": 0,
+        "incurredPaise": 114200,
+        "cashPaidPaise": 57100,
+        "outstandingPaise": 57100,
+        "fullModeledPaise": 114200,
+        "differencePaise": 6800,
+        "capPaise": 3000
+      }
+    ],
+    "remedy": {
+      "status": "CONDITIONAL_NOT_AUTHORIZED_OR_PAID",
+      "needPaise": 3900,
+      "availablePaise": 5000,
+      "transfers": [
+        {
+          "id": "R1",
+          "originalPaise": -2700,
+          "transferPaise": 2700,
+          "conditionalAfterPaise": 0
+        },
+        {
+          "id": "R2",
+          "originalPaise": -1200,
+          "transferPaise": 1200,
+          "conditionalAfterPaise": 0
+        },
+        {
+          "id": "R3",
+          "originalPaise": 4300,
+          "transferPaise": -1560,
+          "conditionalAfterPaise": 2740
+        },
+        {
+          "id": "R4",
+          "originalPaise": 6800,
+          "transferPaise": -2340,
+          "conditionalAfterPaise": 4460
+        }
+      ],
+      "settledPaise": 0
+    },
+    "status": "ADVERSE_INDIVIDUAL_COST"
+  },
+  "corrected": {
+    "status": "MODELED_DIFFERENCE_ONLY",
+    "totals": {
+      "baselineQuotedPaise": 304000,
+      "legacyIncurredPaise": 285800,
+      "sharedFreightPaise": 10000,
+      "paidMinutes": 0,
+      "wageIncurredPaise": 0,
+      "wagePaidPaise": 0,
+      "unpaidMinutes": 0,
+      "unpaidValuePaise": 0,
+      "incurredPaise": 285800,
+      "cashPaidPaise": 285800,
+      "outstandingPaise": 0,
+      "fullModeledPaise": 285800,
+      "differencePaise": 18200
+    },
+    "events": 7
+  },
+  "realBenefitStatus": "NOT_ESTABLISHED"
+}

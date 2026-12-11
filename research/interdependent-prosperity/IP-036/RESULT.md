@@ -1,0 +1,27 @@
+# IP-036 - Native qualification of the integrated economic accounting archive
+
+2026-12-10. SYNTHETIC_SLICE_REPLAY_MATCHED / OPERATIONAL_RELEASE_BLOCKED. Exact parent IP-035 e1b0e68c228ac0d6af51f572c161e396129fd81d. Additive qualification only. No predecessor implementation changed, no deployment, real records, contacts, orders, payments, funding, rights changes or canon admission.
+
+## Recovery and replay
+
+IP-035's nine-case integration test had been blocked by missing local source files. Direct GitHub hostname resolution remained unavailable. Recovered nine exact predecessor files through authorized repository file retrieval and lossless text transfer; verified native Git blob identities against connector-returned hashes. Six retained IP-035 files also matched original Git blob identities. The complete native staging is a source subset, not a Git clone or whole-repository replay. No surrogate upstream adapter in the actual integration or new boundary suites. Tested Node v22.16.0 on Linux, built-in SQLite, no package installation.
+
+Executed the unchanged IP-035 integration-test.cjs twice; 9/9 named checks passed and stdout matched byte-for-byte. The actual signed purchasing workflow imports a qualified proposal, partial choice, accepted observation, initial IP-034 accounting, reopen, dispute, corrected observation and accounting, then restores the archive. Seven archive events and two accounting receipts; final corrected modeled difference INR182, original modeled difference INR72 with INR581 outstanding and original individual losses preserved in historical receipt. These are the same fictional assumptions and corrections from IP-034, not newly measured benefits or real repayments. The unchanged IP-035 custody test also reproduced its exact retained output (31/31 named test-double checks). No prior results.json amended: its NOT_EXECUTED full-stack status describes IP-035's own historical attempt, not IP-036's new replay.
+
+## Additional actual-adapter boundary tests
+
+Eleven named checks passed twice with identical output. Stress-blocked and sole-supplier proposals persist as QUALIFICATION_BLOCKED; direct approval in the blocked fixture throws. Actual decline and withdrawal are archived REVOKED. Short delivery reaches ACCOUNTING_REQUIRED but the real IP-034 anchor rejects noncomparable outcomes. Wrong accounting key and correctly signed incorrect calculated total are rejected. Archive signing key overlapping a participant's key is rejected. The remaining negative controls reproduce gaps rather than imply they are fixed:
+
+- Actual NO_OFFER and never-started packets/pins are indistinguishable, so the archive records EMPTY rather than a durable no-offer observation.
+- An unimported actual dispute leaves the earlier accounting visible at the archive's old witness; verifying old upstream data against its new pin fails. Importing the dispute hides accounting and rejects the old archive pin.
+- An old authentic archive plus its own authentic old pin still verifies; it fails against the newer pin. Integrity is not current-state attestation.
+
+The last two gaps require independently governed fresh checkpoint propagation, not merely signatures or more local persistence. A qualified outcome still does not establish source truth, consent or real economic benefit. All signing keys and fixtures are generated in the same test processes. Checks have one author, no independent review. No actual browser, production runtime or full repository verification. No promise of a fresh externally distributed view.
+
+## Reproduction runner
+
+qualify.cjs verifies 18 pinned inputs (15 historical source/test/receipt files, plus the new boundary script and two retained receipts), writes only those exact files into a temporary stage, then executes three fixed suites twice with per-run 120s timeout, output limit and byte-exact receipt comparison. Clears NODE_OPTIONS and NODE_PATH for child processes; not a sandbox, and does not verify its own code. Report records runtime/platform, source verification failures, each suite outcome and SHA256 of stdout. Any missing or modified input blocks all execution. A missing receipt and one-byte changed receipt each produced nonzero exit, zero executed suites and correct failure status; negative outputs retained. Full replay: 31 test-double + 9 unchanged actual integration + 11 actual boundary checks = 51 named checks per pass; two executions of each suite, exact match. These are grouped assertions, not independent empirical observations. No arbitrary real inputs. Source hashes are Git blob SHA1 identity, not independent release attestation. Runtime/OS portability untested beyond Linux. Use exact bytes, not line-ending-normalized Windows checkouts. See README.
+
+## Decision
+
+IP-035's narrow integrated synthetic replay blocker is cleared. Earlier IP-032 19 blocked entries and all release, source-truth, rights, legal, usability and real-world evidence gates remain. Next development: persist a signed demand attempt before calculating an offer, including NO_OFFER; require explicit source/checkpoint freshness before presenting a current comparison, with imported dispute/correction suppression and a separately reviewed synchronization contract. Then review editable UI integration. Chose the qualification scope, test fixtures and offline packaging without host input. No operational deployment or real benefit established.

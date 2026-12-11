@@ -1,0 +1,78 @@
+{
+  "status": "EXACT_COMMITTED_JS_REPLAY_MOCK_HOST_PASSED",
+  "ref": "b2f0c3f65f305fcc0aa859305eb77f1580146152",
+  "blobs": {
+    "engine.cjs": "22d0963ed18c04cde22cd8b3ada4a9f8829f64e6",
+    "fixture.cjs": "8b4fd7425ede03d3a5d64bac2e502fb55e40ed2b",
+    "test.cjs": "68b351f4de3a44a786c23da9dfe1b42ebbe3dbb8",
+    "cli.cjs": "cb511a73c2a106d8678dea996fc3b9fda1a5d1c5",
+    "demo-cycle.json": "c8dc1a254832bf535cf5ca92253c99f010996923",
+    "demo-record.json": "9cd26e75ef9d2e975bde0c9ae6b561ceb8173ae0",
+    "results.json": "6d5163607152db3050f984ba55c8a367e81a3226",
+    "demo.html": "39b52af763cc7627a8cc73516007ea83a8166732"
+  },
+  "coreTests": 40,
+  "additionalChecks": [
+    {
+      "name": "exact committed test entry point reproduces retained result",
+      "pass": true
+    },
+    {
+      "name": "test wrapper exit code",
+      "pass": true
+    },
+    {
+      "name": "CLI demo",
+      "pass": true
+    },
+    {
+      "name": "CLI plan",
+      "pass": true
+    },
+    {
+      "name": "CLI reconcile",
+      "pass": true
+    },
+    {
+      "name": "CLI invalid command",
+      "pass": true
+    },
+    {
+      "name": "UI default savings",
+      "pass": true
+    },
+    {
+      "name": "UI three buyers",
+      "pass": true
+    },
+    {
+      "name": "UI reconciliation",
+      "pass": true
+    },
+    {
+      "name": "UI high price abstention",
+      "pass": true
+    },
+    {
+      "name": "UI reset",
+      "pass": true
+    },
+    {
+      "name": "UI opt-out",
+      "pass": true
+    },
+    {
+      "name": "UI nonfirm abstention",
+      "pass": true
+    },
+    {
+      "name": "UI capacity abstention",
+      "pass": true
+    },
+    {
+      "name": "UI invalid input",
+      "pass": true
+    }
+  ],
+  "limitations": "Exact committed source executed in JS tool runtime with mocked CommonJS module, fs, process, console and DOM. Not standalone Node, real browser, accessibility or security qualification."
+}

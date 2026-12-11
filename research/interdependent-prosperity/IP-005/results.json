@@ -1,0 +1,197 @@
+{
+  "checks": 199,
+  "status": "EXPLORATORY_NOT_EXECUTABLE",
+  "strictRows": 21,
+  "numericMirrorChecks": 10,
+  "uniqueRowsCorroborated": 9,
+  "illustrativeQuantityKg": 700,
+  "basket": {
+    "SMY Dharamshala": 14200,
+    "SMY Nagrota Bagwan": 15000,
+    "SMY Palampur": 14800
+  },
+  "split": 13900,
+  "gross": 300,
+  "grossPercent": 2.112676056338028,
+  "localCheapestOrTied": 6,
+  "positiveAlternativeRangeSeparations": 0,
+  "items": [
+    {
+      "commodity": "Potato",
+      "localModal": 1100,
+      "bestMarket": "SMY Dharamshala",
+      "bestModal": 1100,
+      "grossDifferencePer100kg": 0,
+      "other": [
+        {
+          "market": "SMY Nagrota Bagwan",
+          "modal": 1200,
+          "grossDifferencePer100kg": -100,
+          "rangeSeparationPer100kg": -700
+        },
+        {
+          "market": "SMY Palampur",
+          "modal": 1650,
+          "grossDifferencePer100kg": -550,
+          "rangeSeparationPer100kg": -1500
+        }
+      ]
+    },
+    {
+      "commodity": "Onion",
+      "localModal": 3750,
+      "bestMarket": "SMY Dharamshala",
+      "bestModal": 3750,
+      "grossDifferencePer100kg": 0,
+      "other": [
+        {
+          "market": "SMY Nagrota Bagwan",
+          "modal": 3900,
+          "grossDifferencePer100kg": -150,
+          "rangeSeparationPer100kg": -500
+        },
+        {
+          "market": "SMY Palampur",
+          "modal": 3750,
+          "grossDifferencePer100kg": 0,
+          "rangeSeparationPer100kg": -300
+        }
+      ]
+    },
+    {
+      "commodity": "Cabbage",
+      "localModal": 1100,
+      "bestMarket": "SMY Dharamshala",
+      "bestModal": 1100,
+      "grossDifferencePer100kg": 0,
+      "other": [
+        {
+          "market": "SMY Nagrota Bagwan",
+          "modal": 1500,
+          "grossDifferencePer100kg": -400,
+          "rangeSeparationPer100kg": -600
+        },
+        {
+          "market": "SMY Palampur",
+          "modal": 1200,
+          "grossDifferencePer100kg": -100,
+          "rangeSeparationPer100kg": -400
+        }
+      ]
+    },
+    {
+      "commodity": "Cauliflower",
+      "localModal": 1250,
+      "bestMarket": "SMY Dharamshala",
+      "bestModal": 1250,
+      "grossDifferencePer100kg": 0,
+      "other": [
+        {
+          "market": "SMY Nagrota Bagwan",
+          "modal": 1600,
+          "grossDifferencePer100kg": -350,
+          "rangeSeparationPer100kg": -800
+        },
+        {
+          "market": "SMY Palampur",
+          "modal": 1250,
+          "grossDifferencePer100kg": 0,
+          "rangeSeparationPer100kg": -500
+        }
+      ]
+    },
+    {
+      "commodity": "Brinjal",
+      "localModal": 2150,
+      "bestMarket": "SMY Dharamshala",
+      "bestModal": 2150,
+      "grossDifferencePer100kg": 0,
+      "other": [
+        {
+          "market": "SMY Nagrota Bagwan",
+          "modal": 2200,
+          "grossDifferencePer100kg": -50,
+          "rangeSeparationPer100kg": -400
+        },
+        {
+          "market": "SMY Palampur",
+          "modal": 2250,
+          "grossDifferencePer100kg": -100,
+          "rangeSeparationPer100kg": -500
+        }
+      ]
+    },
+    {
+      "commodity": "Carrot",
+      "localModal": 2250,
+      "bestMarket": "SMY Dharamshala",
+      "bestModal": 2250,
+      "grossDifferencePer100kg": 0,
+      "other": [
+        {
+          "market": "SMY Nagrota Bagwan",
+          "modal": 2300,
+          "grossDifferencePer100kg": -50,
+          "rangeSeparationPer100kg": -400
+        },
+        {
+          "market": "SMY Palampur",
+          "modal": 2350,
+          "grossDifferencePer100kg": -100,
+          "rangeSeparationPer100kg": -500
+        }
+      ]
+    },
+    {
+      "commodity": "Tomato",
+      "localModal": 2600,
+      "bestMarket": "SMY Nagrota Bagwan",
+      "bestModal": 2300,
+      "grossDifferencePer100kg": 300,
+      "other": [
+        {
+          "market": "SMY Nagrota Bagwan",
+          "modal": 2300,
+          "grossDifferencePer100kg": 300,
+          "rangeSeparationPer100kg": 0
+        },
+        {
+          "market": "SMY Palampur",
+          "modal": 2350,
+          "grossDifferencePer100kg": 250,
+          "rangeSeparationPer100kg": -100
+        }
+      ]
+    }
+  ],
+  "sensitivity": [
+    {
+      "extra": 0,
+      "net": 300
+    },
+    {
+      "extra": 100,
+      "net": 200
+    },
+    {
+      "extra": 300,
+      "net": 0
+    },
+    {
+      "extra": 500,
+      "net": -200
+    }
+  ],
+  "earlierComparisons": [
+    {
+      "market": "SMY Nagrota Bagwan",
+      "grossDifferencePer100kg": 250,
+      "rangeSeparationPer100kg": 0
+    },
+    {
+      "market": "SMY Palampur",
+      "grossDifferencePer100kg": 150,
+      "rangeSeparationPer100kg": -100
+    }
+  ]
+}

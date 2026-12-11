@@ -1,0 +1,24 @@
+{
+  "mode": "SYNTHETIC_INTEGRATED_PARTICIPANT_HTTP",
+  "checks": [
+    "blank editable input; no approval or accounting before intake",
+    "example GET, origin guard and missing fields do not commit",
+    "signed intake and separate evaluation reproduce original quote",
+    "old approvals and stale forms cannot carry over to revised quote",
+    "four fresh choices, supplier and reviewer remain separate",
+    "entered outcome and separate signed reviews reproduce edited accounting",
+    "dispute hides comparison, including direct premature review",
+    "correction retains both signed receipts and eighteen archive records",
+    "historical restore verifies records; old export remains historical and read-only; truncation rejected",
+    "no-offer request retained and stress-blocked offer cannot be approved"
+  ],
+  "passed": 10,
+  "reviewedDifferencesPaise": [
+    13199,
+    14200
+  ],
+  "archiveRows": 18,
+  "accountingReceipts": 2,
+  "realBenefitStatus": "NOT_ESTABLISHED",
+  "actionAuthority": "NONE"
+}

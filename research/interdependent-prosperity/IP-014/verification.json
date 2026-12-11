@@ -1,0 +1,62 @@
+{
+  "status": "EXACT_COMMITTED_JS_REPLAY_MATCHED",
+  "ref": "95e51ce76a25e45d9b18bb1964fc40024f10e7cb",
+  "coreTests": 42,
+  "independentBoundaryChecks": [
+    {
+      "caseId": "baseline",
+      "pass": true,
+      "grossSales": 15000,
+      "nominalValueAdded": 6500,
+      "localWages": 4000,
+      "producerResidual": 2500
+    },
+    {
+      "caseId": "pass_through",
+      "pass": true,
+      "grossSales": 20000,
+      "nominalValueAdded": 6500,
+      "localWages": 4000,
+      "producerResidual": 2500
+    },
+    {
+      "caseId": "price_only",
+      "pass": true,
+      "grossSales": 17000,
+      "nominalValueAdded": 8500,
+      "localWages": 4000,
+      "producerResidual": 4500
+    },
+    {
+      "caseId": "coordinated",
+      "pass": true,
+      "grossSales": 14000,
+      "nominalValueAdded": 6200,
+      "localWages": 4000,
+      "producerResidual": 2200
+    },
+    {
+      "caseId": "outsourced",
+      "pass": true,
+      "grossSales": 9000,
+      "nominalValueAdded": 2500,
+      "localWages": 1200,
+      "producerResidual": 1300
+    },
+    {
+      "caseId": "funded",
+      "pass": true,
+      "grossSales": 15000,
+      "nominalValueAdded": 6500,
+      "localWages": 4000,
+      "producerResidual": 2500
+    }
+  ],
+  "blobs": {
+    "engine.cjs": "fd493ee5a87baaf370ebf91177ef785a21e12e2c",
+    "test.cjs": "968caa2e320ed052fc46f1bd85f5fcd3609b5cea",
+    "fixtures.json": "4ab6274590916d62f6f686da27ce01448649d379",
+    "results.json": "576419cd5f6247b9b1f0811ba440f75072a5731c"
+  },
+  "limitations": "Executed exact committed source in JS tool runtime with mocked CommonJS host; independent boundary formula verified six fixtures. No standalone Node, cryptographic source hash recomputation, external reviewer, standards conformance or empirical validation."
+}

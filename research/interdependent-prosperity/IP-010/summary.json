@@ -1,0 +1,1026 @@
+{
+  "assumptions": {
+    "Q0": 1000,
+    "N": 20,
+    "workerHours": 160,
+    "H0": 3200,
+    "L": 400000,
+    "F": 20000,
+    "v": 80,
+    "p0": 600,
+    "S0": 100000
+  },
+  "checks": 13096,
+  "summary": {
+    "overall": {
+      "n": 648,
+      "strictFeasible": 72,
+      "strictPositiveTime": 72,
+      "reducedFeasible": 207,
+      "reducedPositiveTime": 207,
+      "noAIStrictFeasible": 216,
+      "noAIStrictPositiveTime": 0,
+      "noAIReducedFeasible": 432,
+      "newStrictFeasible": 28,
+      "strictLost": 172,
+      "strictFailureReasons": {
+        "demand": 0,
+        "time": 351,
+        "cash_floor": 225
+      }
+    },
+    "byG": [
+      {
+        "g": -1900,
+        "n": 162,
+        "strictFeasible": 0,
+        "strictPositiveTime": 0,
+        "reducedFeasible": 0,
+        "reducedPositiveTime": 0,
+        "noAIStrictFeasible": 54,
+        "noAIStrictPositiveTime": 0,
+        "noAIReducedFeasible": 108,
+        "newStrictFeasible": 0,
+        "strictLost": 54,
+        "strictFailureReasons": {
+          "demand": 0,
+          "time": 162,
+          "cash_floor": 0
+        }
+      },
+      {
+        "g": 0,
+        "n": 162,
+        "strictFeasible": 0,
+        "strictPositiveTime": 0,
+        "reducedFeasible": 0,
+        "reducedPositiveTime": 0,
+        "noAIStrictFeasible": 54,
+        "noAIStrictPositiveTime": 0,
+        "noAIReducedFeasible": 108,
+        "newStrictFeasible": 0,
+        "strictLost": 54,
+        "strictFailureReasons": {
+          "demand": 0,
+          "time": 162,
+          "cash_floor": 0
+        }
+      },
+      {
+        "g": 1304,
+        "n": 162,
+        "strictFeasible": 16,
+        "strictPositiveTime": 16,
+        "reducedFeasible": 85,
+        "reducedPositiveTime": 85,
+        "noAIStrictFeasible": 54,
+        "noAIStrictPositiveTime": 0,
+        "noAIReducedFeasible": 108,
+        "newStrictFeasible": 2,
+        "strictLost": 40,
+        "strictFailureReasons": {
+          "demand": 0,
+          "time": 27,
+          "cash_floor": 119
+        }
+      },
+      {
+        "g": 4000,
+        "n": 162,
+        "strictFeasible": 56,
+        "strictPositiveTime": 56,
+        "reducedFeasible": 122,
+        "reducedPositiveTime": 122,
+        "noAIStrictFeasible": 54,
+        "noAIStrictPositiveTime": 0,
+        "noAIReducedFeasible": 108,
+        "newStrictFeasible": 26,
+        "strictLost": 24,
+        "strictFailureReasons": {
+          "demand": 0,
+          "time": 0,
+          "cash_floor": 106
+        }
+      }
+    ],
+    "byDiscount": [
+      {
+        "discount": 0,
+        "n": 216,
+        "strictFeasible": 44,
+        "strictPositiveTime": 44,
+        "reducedFeasible": 99,
+        "reducedPositiveTime": 99,
+        "noAIStrictFeasible": 216,
+        "noAIStrictPositiveTime": 0,
+        "noAIReducedFeasible": 216,
+        "newStrictFeasible": 0,
+        "strictLost": 172,
+        "strictFailureReasons": {
+          "demand": 0,
+          "time": 117,
+          "cash_floor": 55
+        }
+      },
+      {
+        "discount": 5,
+        "n": 216,
+        "strictFeasible": 18,
+        "strictPositiveTime": 18,
+        "reducedFeasible": 78,
+        "reducedPositiveTime": 78,
+        "noAIStrictFeasible": 0,
+        "noAIStrictPositiveTime": 0,
+        "noAIReducedFeasible": 216,
+        "newStrictFeasible": 18,
+        "strictLost": 0,
+        "strictFailureReasons": {
+          "demand": 0,
+          "time": 117,
+          "cash_floor": 81
+        }
+      },
+      {
+        "discount": 10,
+        "n": 216,
+        "strictFeasible": 10,
+        "strictPositiveTime": 10,
+        "reducedFeasible": 30,
+        "reducedPositiveTime": 30,
+        "noAIStrictFeasible": 0,
+        "noAIStrictPositiveTime": 0,
+        "noAIReducedFeasible": 0,
+        "newStrictFeasible": 10,
+        "strictLost": 0,
+        "strictFailureReasons": {
+          "demand": 0,
+          "time": 117,
+          "cash_floor": 89
+        }
+      }
+    ],
+    "byDemand": [
+      {
+        "D": 1000,
+        "n": 216,
+        "strictFeasible": 0,
+        "strictPositiveTime": 0,
+        "reducedFeasible": 55,
+        "reducedPositiveTime": 55,
+        "noAIStrictFeasible": 72,
+        "noAIStrictPositiveTime": 0,
+        "noAIReducedFeasible": 144,
+        "newStrictFeasible": 0,
+        "strictLost": 72,
+        "strictFailureReasons": {
+          "demand": 0,
+          "time": 117,
+          "cash_floor": 99
+        }
+      },
+      {
+        "D": 1100,
+        "n": 216,
+        "strictFeasible": 27,
+        "strictPositiveTime": 27,
+        "reducedFeasible": 74,
+        "reducedPositiveTime": 74,
+        "noAIStrictFeasible": 72,
+        "noAIStrictPositiveTime": 0,
+        "noAIReducedFeasible": 144,
+        "newStrictFeasible": 5,
+        "strictLost": 50,
+        "strictFailureReasons": {
+          "demand": 0,
+          "time": 117,
+          "cash_floor": 72
+        }
+      },
+      {
+        "D": 1300,
+        "n": 216,
+        "strictFeasible": 45,
+        "strictPositiveTime": 45,
+        "reducedFeasible": 78,
+        "reducedPositiveTime": 78,
+        "noAIStrictFeasible": 72,
+        "noAIStrictPositiveTime": 0,
+        "noAIReducedFeasible": 144,
+        "newStrictFeasible": 23,
+        "strictLost": 50,
+        "strictFailureReasons": {
+          "demand": 0,
+          "time": 117,
+          "cash_floor": 54
+        }
+      }
+    ],
+    "byFee": [
+      {
+        "A": 5000,
+        "n": 216,
+        "strictFeasible": 34,
+        "strictPositiveTime": 34,
+        "reducedFeasible": 82,
+        "reducedPositiveTime": 82,
+        "noAIStrictFeasible": 72,
+        "noAIStrictPositiveTime": 0,
+        "noAIReducedFeasible": 144,
+        "newStrictFeasible": 14,
+        "strictLost": 52,
+        "strictFailureReasons": {
+          "demand": 0,
+          "time": 117,
+          "cash_floor": 65
+        }
+      },
+      {
+        "A": 20000,
+        "n": 216,
+        "strictFeasible": 24,
+        "strictPositiveTime": 24,
+        "reducedFeasible": 76,
+        "reducedPositiveTime": 76,
+        "noAIStrictFeasible": 72,
+        "noAIStrictPositiveTime": 0,
+        "noAIReducedFeasible": 144,
+        "newStrictFeasible": 8,
+        "strictLost": 56,
+        "strictFailureReasons": {
+          "demand": 0,
+          "time": 117,
+          "cash_floor": 75
+        }
+      },
+      {
+        "A": 50000,
+        "n": 216,
+        "strictFeasible": 14,
+        "strictPositiveTime": 14,
+        "reducedFeasible": 49,
+        "reducedPositiveTime": 49,
+        "noAIStrictFeasible": 72,
+        "noAIStrictPositiveTime": 0,
+        "noAIReducedFeasible": 144,
+        "newStrictFeasible": 6,
+        "strictLost": 64,
+        "strictFailureReasons": {
+          "demand": 0,
+          "time": 117,
+          "cash_floor": 85
+        }
+      }
+    ]
+  },
+  "anchor": {
+    "input": {
+      "f": 50,
+      "g": 4000,
+      "b": 500,
+      "A": 20000,
+      "D": 1100,
+      "discount": 0
+    },
+    "ai": {
+      "hTicksPerUnit": 163200000,
+      "p": 600,
+      "netTimeSavingPct": 15,
+      "atBase": {
+        "q": 1000,
+        "requiredHours": 2720,
+        "releasedHours": 480,
+        "perWorkerReleasedHours": 24,
+        "revenue": 600000,
+        "payroll": 400000,
+        "nonlabor": 100000,
+        "aiCost": 20000,
+        "surplus": 80000,
+        "feasible": true
+      },
+      "strict": {
+        "feasible": true,
+        "qmin": 1039,
+        "qmax": 1100,
+        "reason": null,
+        "count": 62,
+        "maxTime": {
+          "q": 1039,
+          "requiredHours": 2826.08,
+          "releasedHours": 373.92,
+          "perWorkerReleasedHours": 18.696,
+          "revenue": 623400,
+          "payroll": 400000,
+          "nonlabor": 103120,
+          "aiCost": 20000,
+          "surplus": 100280
+        },
+        "maxCash": {
+          "q": 1100,
+          "requiredHours": 2992,
+          "releasedHours": 208,
+          "perWorkerReleasedHours": 10.4,
+          "revenue": 660000,
+          "payroll": 400000,
+          "nonlabor": 108000,
+          "aiCost": 20000,
+          "surplus": 132000
+        },
+        "positiveTime": true
+      },
+      "reduced": {
+        "feasible": true,
+        "qmin": 1000,
+        "qmax": 1100,
+        "reason": null,
+        "count": 101,
+        "maxTime": {
+          "q": 1000,
+          "requiredHours": 2720,
+          "releasedHours": 480,
+          "perWorkerReleasedHours": 24,
+          "revenue": 600000,
+          "payroll": 400000,
+          "nonlabor": 100000,
+          "aiCost": 20000,
+          "surplus": 80000
+        },
+        "maxCash": {
+          "q": 1100,
+          "requiredHours": 2992,
+          "releasedHours": 208,
+          "perWorkerReleasedHours": 10.4,
+          "revenue": 660000,
+          "payroll": 400000,
+          "nonlabor": 108000,
+          "aiCost": 20000,
+          "surplus": 132000
+        },
+        "positiveTime": true
+      }
+    },
+    "noAI": {
+      "hTicksPerUnit": 192000000,
+      "p": 600,
+      "netTimeSavingPct": 0,
+      "atBase": {
+        "q": 1000,
+        "requiredHours": 3200,
+        "releasedHours": 0,
+        "perWorkerReleasedHours": 0,
+        "revenue": 600000,
+        "payroll": 400000,
+        "nonlabor": 100000,
+        "aiCost": 0,
+        "surplus": 100000,
+        "feasible": true
+      },
+      "strict": {
+        "feasible": true,
+        "qmin": 1000,
+        "qmax": 1000,
+        "reason": null,
+        "count": 1,
+        "maxTime": {
+          "q": 1000,
+          "requiredHours": 3200,
+          "releasedHours": 0,
+          "perWorkerReleasedHours": 0,
+          "revenue": 600000,
+          "payroll": 400000,
+          "nonlabor": 100000,
+          "aiCost": 0,
+          "surplus": 100000
+        },
+        "maxCash": {
+          "q": 1000,
+          "requiredHours": 3200,
+          "releasedHours": 0,
+          "perWorkerReleasedHours": 0,
+          "revenue": 600000,
+          "payroll": 400000,
+          "nonlabor": 100000,
+          "aiCost": 0,
+          "surplus": 100000
+        },
+        "positiveTime": false
+      },
+      "reduced": {
+        "feasible": true,
+        "qmin": 1000,
+        "qmax": 1000,
+        "reason": null,
+        "count": 1,
+        "maxTime": {
+          "q": 1000,
+          "requiredHours": 3200,
+          "releasedHours": 0,
+          "perWorkerReleasedHours": 0,
+          "revenue": 600000,
+          "payroll": 400000,
+          "nonlabor": 100000,
+          "aiCost": 0,
+          "surplus": 100000
+        },
+        "maxCash": {
+          "q": 1000,
+          "requiredHours": 3200,
+          "releasedHours": 0,
+          "perWorkerReleasedHours": 0,
+          "revenue": 600000,
+          "payroll": 400000,
+          "nonlabor": 100000,
+          "aiCost": 0,
+          "surplus": 100000
+        },
+        "positiveTime": false
+      }
+    }
+  },
+  "stress": [
+    {
+      "name": "discount_5",
+      "input": {
+        "f": 50,
+        "g": 4000,
+        "b": 500,
+        "A": 20000,
+        "D": 1100,
+        "discount": 5
+      },
+      "ai": {
+        "hTicksPerUnit": 163200000,
+        "p": 570,
+        "netTimeSavingPct": 15,
+        "atBase": {
+          "q": 1000,
+          "requiredHours": 2720,
+          "releasedHours": 480,
+          "perWorkerReleasedHours": 24,
+          "revenue": 570000,
+          "payroll": 400000,
+          "nonlabor": 100000,
+          "aiCost": 20000,
+          "surplus": 50000,
+          "feasible": true
+        },
+        "strict": {
+          "feasible": false,
+          "qmin": 1103,
+          "qmax": 1100,
+          "reason": "cash_floor"
+        },
+        "reduced": {
+          "feasible": true,
+          "qmin": 1000,
+          "qmax": 1100,
+          "reason": null,
+          "count": 101,
+          "maxTime": {
+            "q": 1000,
+            "requiredHours": 2720,
+            "releasedHours": 480,
+            "perWorkerReleasedHours": 24,
+            "revenue": 570000,
+            "payroll": 400000,
+            "nonlabor": 100000,
+            "aiCost": 20000,
+            "surplus": 50000
+          },
+          "maxCash": {
+            "q": 1100,
+            "requiredHours": 2992,
+            "releasedHours": 208,
+            "perWorkerReleasedHours": 10.4,
+            "revenue": 627000,
+            "payroll": 400000,
+            "nonlabor": 108000,
+            "aiCost": 20000,
+            "surplus": 99000
+          },
+          "positiveTime": true
+        }
+      },
+      "noAI": {
+        "hTicksPerUnit": 192000000,
+        "p": 570,
+        "netTimeSavingPct": 0,
+        "atBase": {
+          "q": 1000,
+          "requiredHours": 3200,
+          "releasedHours": 0,
+          "perWorkerReleasedHours": 0,
+          "revenue": 570000,
+          "payroll": 400000,
+          "nonlabor": 100000,
+          "aiCost": 0,
+          "surplus": 70000,
+          "feasible": true
+        },
+        "strict": {
+          "feasible": false,
+          "qmin": 1062,
+          "qmax": 1000,
+          "reason": "cash_floor"
+        },
+        "reduced": {
+          "feasible": true,
+          "qmin": 1000,
+          "qmax": 1000,
+          "reason": null,
+          "count": 1,
+          "maxTime": {
+            "q": 1000,
+            "requiredHours": 3200,
+            "releasedHours": 0,
+            "perWorkerReleasedHours": 0,
+            "revenue": 570000,
+            "payroll": 400000,
+            "nonlabor": 100000,
+            "aiCost": 0,
+            "surplus": 70000
+          },
+          "maxCash": {
+            "q": 1000,
+            "requiredHours": 3200,
+            "releasedHours": 0,
+            "perWorkerReleasedHours": 0,
+            "revenue": 570000,
+            "payroll": 400000,
+            "nonlabor": 100000,
+            "aiCost": 0,
+            "surplus": 70000
+          },
+          "positiveTime": false
+        }
+      }
+    },
+    {
+      "name": "demand_900",
+      "input": {
+        "f": 50,
+        "g": 4000,
+        "b": 500,
+        "A": 20000,
+        "D": 900,
+        "discount": 0
+      },
+      "ai": {
+        "hTicksPerUnit": 163200000,
+        "p": 600,
+        "netTimeSavingPct": 15,
+        "atBase": {
+          "q": 1000,
+          "requiredHours": 2720,
+          "releasedHours": 480,
+          "perWorkerReleasedHours": 24,
+          "revenue": 600000,
+          "payroll": 400000,
+          "nonlabor": 100000,
+          "aiCost": 20000,
+          "surplus": 80000,
+          "feasible": false
+        },
+        "strict": {
+          "feasible": false,
+          "qmin": 1039,
+          "qmax": 900,
+          "reason": "demand"
+        },
+        "reduced": {
+          "feasible": false,
+          "qmin": 1000,
+          "qmax": 900,
+          "reason": "demand"
+        }
+      },
+      "noAI": {
+        "hTicksPerUnit": 192000000,
+        "p": 600,
+        "netTimeSavingPct": 0,
+        "atBase": {
+          "q": 1000,
+          "requiredHours": 3200,
+          "releasedHours": 0,
+          "perWorkerReleasedHours": 0,
+          "revenue": 600000,
+          "payroll": 400000,
+          "nonlabor": 100000,
+          "aiCost": 0,
+          "surplus": 100000,
+          "feasible": false
+        },
+        "strict": {
+          "feasible": false,
+          "qmin": 1000,
+          "qmax": 900,
+          "reason": "demand"
+        },
+        "reduced": {
+          "feasible": false,
+          "qmin": 1000,
+          "qmax": 900,
+          "reason": "demand"
+        }
+      }
+    },
+    {
+      "name": "fee_double",
+      "input": {
+        "f": 50,
+        "g": 4000,
+        "b": 500,
+        "A": 40000,
+        "D": 1100,
+        "discount": 0
+      },
+      "ai": {
+        "hTicksPerUnit": 163200000,
+        "p": 600,
+        "netTimeSavingPct": 15,
+        "atBase": {
+          "q": 1000,
+          "requiredHours": 2720,
+          "releasedHours": 480,
+          "perWorkerReleasedHours": 24,
+          "revenue": 600000,
+          "payroll": 400000,
+          "nonlabor": 100000,
+          "aiCost": 40000,
+          "surplus": 60000,
+          "feasible": true
+        },
+        "strict": {
+          "feasible": true,
+          "qmin": 1077,
+          "qmax": 1100,
+          "reason": null,
+          "count": 24,
+          "maxTime": {
+            "q": 1077,
+            "requiredHours": 2929.44,
+            "releasedHours": 270.56,
+            "perWorkerReleasedHours": 13.528,
+            "revenue": 646200,
+            "payroll": 400000,
+            "nonlabor": 106160,
+            "aiCost": 40000,
+            "surplus": 100040
+          },
+          "maxCash": {
+            "q": 1100,
+            "requiredHours": 2992,
+            "releasedHours": 208,
+            "perWorkerReleasedHours": 10.4,
+            "revenue": 660000,
+            "payroll": 400000,
+            "nonlabor": 108000,
+            "aiCost": 40000,
+            "surplus": 112000
+          },
+          "positiveTime": true
+        },
+        "reduced": {
+          "feasible": true,
+          "qmin": 1000,
+          "qmax": 1100,
+          "reason": null,
+          "count": 101,
+          "maxTime": {
+            "q": 1000,
+            "requiredHours": 2720,
+            "releasedHours": 480,
+            "perWorkerReleasedHours": 24,
+            "revenue": 600000,
+            "payroll": 400000,
+            "nonlabor": 100000,
+            "aiCost": 40000,
+            "surplus": 60000
+          },
+          "maxCash": {
+            "q": 1100,
+            "requiredHours": 2992,
+            "releasedHours": 208,
+            "perWorkerReleasedHours": 10.4,
+            "revenue": 660000,
+            "payroll": 400000,
+            "nonlabor": 108000,
+            "aiCost": 40000,
+            "surplus": 112000
+          },
+          "positiveTime": true
+        }
+      },
+      "noAI": {
+        "hTicksPerUnit": 192000000,
+        "p": 600,
+        "netTimeSavingPct": 0,
+        "atBase": {
+          "q": 1000,
+          "requiredHours": 3200,
+          "releasedHours": 0,
+          "perWorkerReleasedHours": 0,
+          "revenue": 600000,
+          "payroll": 400000,
+          "nonlabor": 100000,
+          "aiCost": 0,
+          "surplus": 100000,
+          "feasible": true
+        },
+        "strict": {
+          "feasible": true,
+          "qmin": 1000,
+          "qmax": 1000,
+          "reason": null,
+          "count": 1,
+          "maxTime": {
+            "q": 1000,
+            "requiredHours": 3200,
+            "releasedHours": 0,
+            "perWorkerReleasedHours": 0,
+            "revenue": 600000,
+            "payroll": 400000,
+            "nonlabor": 100000,
+            "aiCost": 0,
+            "surplus": 100000
+          },
+          "maxCash": {
+            "q": 1000,
+            "requiredHours": 3200,
+            "releasedHours": 0,
+            "perWorkerReleasedHours": 0,
+            "revenue": 600000,
+            "payroll": 400000,
+            "nonlabor": 100000,
+            "aiCost": 0,
+            "surplus": 100000
+          },
+          "positiveTime": false
+        },
+        "reduced": {
+          "feasible": true,
+          "qmin": 1000,
+          "qmax": 1000,
+          "reason": null,
+          "count": 1,
+          "maxTime": {
+            "q": 1000,
+            "requiredHours": 3200,
+            "releasedHours": 0,
+            "perWorkerReleasedHours": 0,
+            "revenue": 600000,
+            "payroll": 400000,
+            "nonlabor": 100000,
+            "aiCost": 0,
+            "surplus": 100000
+          },
+          "maxCash": {
+            "q": 1000,
+            "requiredHours": 3200,
+            "releasedHours": 0,
+            "perWorkerReleasedHours": 0,
+            "revenue": 600000,
+            "payroll": 400000,
+            "nonlabor": 100000,
+            "aiCost": 0,
+            "surplus": 100000
+          },
+          "positiveTime": false
+        }
+      }
+    },
+    {
+      "name": "review_plus_10pp",
+      "input": {
+        "f": 50,
+        "g": 4000,
+        "b": 1500,
+        "A": 20000,
+        "D": 1100,
+        "discount": 0
+      },
+      "ai": {
+        "hTicksPerUnit": 182400000,
+        "p": 600,
+        "netTimeSavingPct": 5,
+        "atBase": {
+          "q": 1000,
+          "requiredHours": 3040,
+          "releasedHours": 160,
+          "perWorkerReleasedHours": 8,
+          "revenue": 600000,
+          "payroll": 400000,
+          "nonlabor": 100000,
+          "aiCost": 20000,
+          "surplus": 80000,
+          "feasible": true
+        },
+        "strict": {
+          "feasible": true,
+          "qmin": 1039,
+          "qmax": 1052,
+          "reason": null,
+          "count": 14,
+          "maxTime": {
+            "q": 1039,
+            "requiredHours": 3158.56,
+            "releasedHours": 41.44,
+            "perWorkerReleasedHours": 2.072,
+            "revenue": 623400,
+            "payroll": 400000,
+            "nonlabor": 103120,
+            "aiCost": 20000,
+            "surplus": 100280
+          },
+          "maxCash": {
+            "q": 1052,
+            "requiredHours": 3198.08,
+            "releasedHours": 1.92,
+            "perWorkerReleasedHours": 0.096,
+            "revenue": 631200,
+            "payroll": 400000,
+            "nonlabor": 104160,
+            "aiCost": 20000,
+            "surplus": 107040
+          },
+          "positiveTime": true
+        },
+        "reduced": {
+          "feasible": true,
+          "qmin": 1000,
+          "qmax": 1052,
+          "reason": null,
+          "count": 53,
+          "maxTime": {
+            "q": 1000,
+            "requiredHours": 3040,
+            "releasedHours": 160,
+            "perWorkerReleasedHours": 8,
+            "revenue": 600000,
+            "payroll": 400000,
+            "nonlabor": 100000,
+            "aiCost": 20000,
+            "surplus": 80000
+          },
+          "maxCash": {
+            "q": 1052,
+            "requiredHours": 3198.08,
+            "releasedHours": 1.92,
+            "perWorkerReleasedHours": 0.096,
+            "revenue": 631200,
+            "payroll": 400000,
+            "nonlabor": 104160,
+            "aiCost": 20000,
+            "surplus": 107040
+          },
+          "positiveTime": true
+        }
+      },
+      "noAI": {
+        "hTicksPerUnit": 192000000,
+        "p": 600,
+        "netTimeSavingPct": 0,
+        "atBase": {
+          "q": 1000,
+          "requiredHours": 3200,
+          "releasedHours": 0,
+          "perWorkerReleasedHours": 0,
+          "revenue": 600000,
+          "payroll": 400000,
+          "nonlabor": 100000,
+          "aiCost": 0,
+          "surplus": 100000,
+          "feasible": true
+        },
+        "strict": {
+          "feasible": true,
+          "qmin": 1000,
+          "qmax": 1000,
+          "reason": null,
+          "count": 1,
+          "maxTime": {
+            "q": 1000,
+            "requiredHours": 3200,
+            "releasedHours": 0,
+            "perWorkerReleasedHours": 0,
+            "revenue": 600000,
+            "payroll": 400000,
+            "nonlabor": 100000,
+            "aiCost": 0,
+            "surplus": 100000
+          },
+          "maxCash": {
+            "q": 1000,
+            "requiredHours": 3200,
+            "releasedHours": 0,
+            "perWorkerReleasedHours": 0,
+            "revenue": 600000,
+            "payroll": 400000,
+            "nonlabor": 100000,
+            "aiCost": 0,
+            "surplus": 100000
+          },
+          "positiveTime": false
+        },
+        "reduced": {
+          "feasible": true,
+          "qmin": 1000,
+          "qmax": 1000,
+          "reason": null,
+          "count": 1,
+          "maxTime": {
+            "q": 1000,
+            "requiredHours": 3200,
+            "releasedHours": 0,
+            "perWorkerReleasedHours": 0,
+            "revenue": 600000,
+            "payroll": 400000,
+            "nonlabor": 100000,
+            "aiCost": 0,
+            "surplus": 100000
+          },
+          "maxCash": {
+            "q": 1000,
+            "requiredHours": 3200,
+            "releasedHours": 0,
+            "perWorkerReleasedHours": 0,
+            "revenue": 600000,
+            "payroll": 400000,
+            "nonlabor": 100000,
+            "aiCost": 0,
+            "surplus": 100000
+          },
+          "positiveTime": false
+        }
+      }
+    },
+    {
+      "name": "combined",
+      "input": {
+        "f": 50,
+        "g": 4000,
+        "b": 1500,
+        "A": 40000,
+        "D": 900,
+        "discount": 0
+      },
+      "ai": {
+        "hTicksPerUnit": 182400000,
+        "p": 600,
+        "netTimeSavingPct": 5,
+        "atBase": {
+          "q": 1000,
+          "requiredHours": 3040,
+          "releasedHours": 160,
+          "perWorkerReleasedHours": 8,
+          "revenue": 600000,
+          "payroll": 400000,
+          "nonlabor": 100000,
+          "aiCost": 40000,
+          "surplus": 60000,
+          "feasible": false
+        },
+        "strict": {
+          "feasible": false,
+          "qmin": 1077,
+          "qmax": 900,
+          "reason": "demand"
+        },
+        "reduced": {
+          "feasible": false,
+          "qmin": 1000,
+          "qmax": 900,
+          "reason": "demand"
+        }
+      },
+      "noAI": {
+        "hTicksPerUnit": 192000000,
+        "p": 600,
+        "netTimeSavingPct": 0,
+        "atBase": {
+          "q": 1000,
+          "requiredHours": 3200,
+          "releasedHours": 0,
+          "perWorkerReleasedHours": 0,
+          "revenue": 600000,
+          "payroll": 400000,
+          "nonlabor": 100000,
+          "aiCost": 0,
+          "surplus": 100000,
+          "feasible": false
+        },
+        "strict": {
+          "feasible": false,
+          "qmin": 1000,
+          "qmax": 900,
+          "reason": "demand"
+        },
+        "reduced": {
+          "feasible": false,
+          "qmin": 1000,
+          "qmax": 900,
+          "reason": "demand"
+        }
+      }
+    }
+  ]
+}

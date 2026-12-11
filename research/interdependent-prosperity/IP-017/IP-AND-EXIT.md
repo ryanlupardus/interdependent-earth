@@ -1,0 +1,9 @@
+# IP-017 — Public summary: intellectual property and institutional independence
+
+This public summary replaces the original internal rights-review file. It is newly written and not an exact source copy. See [RESULT.md](RESULT.md), [LEGAL-GATES.md](LEGAL-GATES.md), [INSTITUTION.md](INSTITUTION.md), and [publication notes](../PUBLICATION.md).
+
+Public visibility is not an open-source license, a title audit, or authorization to reuse unrelated proprietary components. The project must document provenance, rights holders, contributions, dependencies, source-data terms and permissions before granting software/documentation licenses or field deployment. Candidate licenses in historical research are proposals only. Existing public repository licensing status is unchanged.
+
+The proposed host-first approach separates technical services, research, participant rights and lawful local governance. A host should be able to export its own authorized records in documented formats, independently reconstruct reports, restore verified backups, revoke vendor access and complete ordinary noncritical workflows without the vendor. Any exit arrangements should respect privacy, retention, lawful access and negotiated support costs. Do not claim ownership of people or their data; do not treat community knowledge or contributions as automatically assigned. No compulsory sharing, personal moral score, data sale or unapproved secondary use.
+
+A future approved portability exercise should test completeness, exact units, reconciled totals, known missingness, revisions, permissions, independent restore and ordinary manual fallback. Use fictional data until appropriate approval. Record failures and do not hold essential service hostage to platform use. This remains a design proposal, not a qualified operational guarantee or legal opinion.

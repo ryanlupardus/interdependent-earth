@@ -1,0 +1,9 @@
+{
+  "status": "MATCH_SYNTHETIC_WORKSHEET",
+  "households": 4,
+  "costFields": 11,
+  "groupDifferencePaise": 7200,
+  "outstandingPaise": 58100,
+  "conditionalRemedyPaise": 3900,
+  "settledRemedyPaise": 0
+}

@@ -1,0 +1,127 @@
+{
+  "mode": "SYNTHETIC",
+  "scope": "demo-service",
+  "window": "demo-month",
+  "unit": "service_unit",
+  "required": 100,
+  "evidence": [
+    {
+      "id": "baseline-delivery",
+      "scope": "demo-service",
+      "window": "demo-month",
+      "side": "baseline",
+      "kind": "delivery",
+      "status": "recorded"
+    },
+    {
+      "id": "baseline-cash",
+      "scope": "demo-service",
+      "window": "demo-month",
+      "side": "baseline",
+      "kind": "cash",
+      "status": "recorded"
+    },
+    {
+      "id": "baseline-funding",
+      "scope": "demo-service",
+      "window": "demo-month",
+      "side": "baseline",
+      "kind": "funding",
+      "status": "recorded"
+    },
+    {
+      "id": "baseline-labor",
+      "scope": "demo-service",
+      "window": "demo-month",
+      "side": "baseline",
+      "kind": "labor",
+      "status": "recorded"
+    },
+    {
+      "id": "baseline-consent",
+      "scope": "demo-service",
+      "window": "demo-month",
+      "side": "baseline",
+      "kind": "consent",
+      "status": "recorded"
+    },
+    {
+      "id": "actual-delivery",
+      "scope": "demo-service",
+      "window": "demo-month",
+      "side": "actual",
+      "kind": "delivery",
+      "status": "recorded"
+    },
+    {
+      "id": "actual-cash",
+      "scope": "demo-service",
+      "window": "demo-month",
+      "side": "actual",
+      "kind": "cash",
+      "status": "recorded"
+    },
+    {
+      "id": "actual-funding",
+      "scope": "demo-service",
+      "window": "demo-month",
+      "side": "actual",
+      "kind": "funding",
+      "status": "recorded"
+    },
+    {
+      "id": "actual-labor",
+      "scope": "demo-service",
+      "window": "demo-month",
+      "side": "actual",
+      "kind": "labor",
+      "status": "recorded"
+    },
+    {
+      "id": "actual-consent",
+      "scope": "demo-service",
+      "window": "demo-month",
+      "side": "actual",
+      "kind": "consent",
+      "status": "recorded"
+    }
+  ],
+  "baseline": {
+    "quantity": 100,
+    "quality": true,
+    "timely": true,
+    "consent": true,
+    "userCash": 10000000,
+    "feeReceipts": 10000000,
+    "otherFunding": 0,
+    "providerCost": 10000000,
+    "paidMinutes": 6000,
+    "unpaidMinutes": 1000,
+    "refs": {
+      "delivery": "baseline-delivery",
+      "cash": "baseline-cash",
+      "funding": "baseline-funding",
+      "labor": "baseline-labor",
+      "consent": "baseline-consent"
+    }
+  },
+  "actual": {
+    "quantity": 100,
+    "quality": true,
+    "timely": true,
+    "consent": true,
+    "userCash": 5000000,
+    "feeReceipts": 5000000,
+    "otherFunding": 3000000,
+    "providerCost": 8000000,
+    "paidMinutes": 5400,
+    "unpaidMinutes": 1300,
+    "refs": {
+      "delivery": "actual-delivery",
+      "cash": "actual-cash",
+      "funding": "actual-funding",
+      "labor": "actual-labor",
+      "consent": "actual-consent"
+    }
+  }
+}

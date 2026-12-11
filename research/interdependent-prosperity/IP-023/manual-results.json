@@ -1,0 +1,9 @@
+{
+  "cases": 32,
+  "comparableCycles": 128,
+  "buyerLines": 256,
+  "passingCycles": 36,
+  "failingCycles": 92,
+  "allArithmeticMatched": true,
+  "scope": "Arithmetic only; same specifications, same author, no independent human reviewer"
+}

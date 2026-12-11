@@ -1,0 +1,16 @@
+{
+  "staticRenders": [
+    {
+      "state": "REVIEWED",
+      "width": 1200,
+      "pageOverflow": false
+    },
+    {
+      "state": "DECLINED",
+      "width": 390,
+      "pageOverflow": false
+    }
+  ],
+  "browserNavigation": "BLOCKED_BY_ADMINISTRATOR",
+  "humanUsability": "NOT_TESTED"
+}

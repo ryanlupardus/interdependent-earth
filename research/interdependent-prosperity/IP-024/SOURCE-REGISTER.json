@@ -1,0 +1,129 @@
+{
+  "retrieved": "2026-12-10",
+  "scope": "Selected public institutional self-reports for opportunity discovery; not representative, not audited accounts, not a savings estimate.",
+  "projectReports": [
+    {
+      "id": "A1",
+      "title": "Dolanji community hall rooftop renovation",
+      "location": "Dolanji, Himachal Pradesh",
+      "workEnd": "2024-10-15",
+      "url": "https://centraltibetanreliefcommittee.net/index.php/2024/12/05/himachal-pradesh-renovation-of-community-hall-rooftop/",
+      "access": "PAGE_TEXT",
+      "reportedCostINR": 1910948,
+      "group": "hall_repair",
+      "signal": "Publisher describes a hall built in 2008 without renovation or maintenance beyond cleaning before this project, rain damage and cracks.",
+      "unknown": [
+        "maintenance counterfactual",
+        "engineering cause",
+        "actual invoice verification",
+        "post-work service uptime",
+        "ongoing maintenance costs"
+      ]
+    },
+    {
+      "id": "A2",
+      "title": "Potala Community Hall painting and renovation",
+      "location": "Dekyiling, Uttarakhand",
+      "workEnd": "2026-06-15",
+      "url": "https://centraltibetanreliefcommittee.net/index.php/2026/06/30/painting-and-renovation-of-potala-community-hall/",
+      "access": "INDEXED_EXCERPT_DIRECT_OPEN_FAILED",
+      "reportedCostINR": 349752,
+      "group": "hall_repair",
+      "signal": "Publisher describes repairs to damaged surfaces and treatments against moisture.",
+      "unknown": [
+        "complete source page",
+        "actual invoice verification",
+        "causes and preventability",
+        "post-work usage",
+        "maintenance cost and quality"
+      ]
+    },
+    {
+      "id": "A3",
+      "title": "Camp 2 Community Hall renovation",
+      "location": "Tezu, Arunachal Pradesh",
+      "workEnd": "2025-09-18",
+      "url": "https://centraltibetanreliefcommittee.net/index.php/2026/03/20/camp-2-community-hall-renovation/",
+      "access": "INDEXED_EXCERPT_DIRECT_OPEN_FAILED",
+      "reportedCostINR": 928000,
+      "group": "hall_repair",
+      "signal": "Publisher reports deteriorating ceiling, flooring and wiring.",
+      "unknown": [
+        "complete source page",
+        "actual invoice verification",
+        "prior maintenance records",
+        "safe service capacity",
+        "counterfactual cost"
+      ]
+    },
+    {
+      "id": "A4",
+      "title": "Tuting Lali Camp Community Hall renovation",
+      "location": "Tuting, Arunachal Pradesh",
+      "workEnd": "2023-09-07",
+      "url": "https://centraltibetanreliefcommittee.net/index.php/2025/07/18/tuting-lali-camp-community-hall-renovation/",
+      "access": "INDEXED_EXCERPT_DIRECT_OPEN_FAILED",
+      "reportedCostINR": 208370,
+      "group": "hall_repair",
+      "signal": "Publisher describes roof leakage and difficulty obtaining a contractor; residents undertook renovation.",
+      "unknown": [
+        "complete source page",
+        "actual invoice verification",
+        "paid and unpaid local labor",
+        "preventability",
+        "post-work service data"
+      ]
+    },
+    {
+      "id": "A5",
+      "title": "Tin-shed roofing and inverter/battery procurement",
+      "location": "Bir Nangchen Chauntra, Himachal Pradesh",
+      "workEnd": "2026-11-05",
+      "url": "https://centraltibetanreliefcommittee.net/index.php/2026/11/11/installation-of-tin-shed-roofing-and-procurement-of-inverters-and-batteries/",
+      "access": "INDEXED_EXCERPT_DIRECT_OPEN_FAILED",
+      "reportedCostINR": 769962,
+      "componentsINR": {
+        "roofing": 723764,
+        "invertersAndBatteries": 46198
+      },
+      "group": "mixed_upgrade",
+      "signal": "Publisher describes rain leakage, heat and power outages affecting work; reports installation and qualitative improvement. Reported amount excludes administration charges.",
+      "unknown": [
+        "complete source page",
+        "actual invoice verification",
+        "measured downtime before and after",
+        "battery lifecycle costs",
+        "administrative costs",
+        "causal benefit"
+      ]
+    },
+    {
+      "id": "A6",
+      "title": "Settlement office and staff quarters renovation",
+      "location": "Shillong, Meghalaya",
+      "workEnd": "2025-09-30",
+      "url": "https://centraltibetanreliefcommittee.net/index.php/2026/03/20/roject-completion-report-renovation-of-the-tibetan-settlement-office-and-staff-quarters-shillong/",
+      "access": "PAGE_TEXT",
+      "reportedCostINR": 609816,
+      "group": "reuse",
+      "signal": "Publisher describes high prior rent and limited access; existing space was adapted and office moved on 2025-10-03.",
+      "unknown": [
+        "prior and subsequent rent and operating costs",
+        "alternative use of space",
+        "effects on other users",
+        "ongoing service quality",
+        "actual invoice verification"
+      ]
+    }
+  ],
+  "arithmetic": {
+    "hallRepairReportedTotalINR": 3397070,
+    "hallReportCount": 4,
+    "himachalTwoMixedProjectsReportedTotalINR": 2680910,
+    "shillongSimpleUndiscountedMonthlyNetBenefitRequiredINR": {
+      "months36": 16939.33,
+      "months60": 10163.6
+    }
+  },
+  "realBenefitStatus": "NOT_ESTABLISHED"
+}

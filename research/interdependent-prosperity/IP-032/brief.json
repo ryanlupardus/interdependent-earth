@@ -1,0 +1,154 @@
+{
+  "actionReadiness": "BLOCKED",
+  "aggregation": "FORBIDDEN_ACROSS_DIFFERENT_FIXTURES",
+  "authority": "NONE",
+  "missingRealGates": [
+    "host-defined need and permission",
+    "actual equivalent quotes and source truth",
+    "individual benefits and burden",
+    "independent review and custody",
+    "rights/legal/privacy/security and exit",
+    "actual observed outcomes"
+  ],
+  "mode": "SYNTHETIC_RESEARCH_ONLY",
+  "parent": "a586a7da9904d18b35b6e92feb6087b42da502da",
+  "realBenefitStatus": "NOT_ESTABLISHED",
+  "receipts": [
+    {
+      "extras": [],
+      "files": {
+        "IP-022/results.json": "d8a22dc2f9843a37cfbf5698d4763b1444caddd9",
+        "IP-022/screen.cjs": "226e406e7e5eb448bd6dccf117698e348cb075e5"
+      },
+      "method": "byte_exact",
+      "outputBlob": "d8a22dc2f9843a37cfbf5698d4763b1444caddd9",
+      "phase": "IP-022",
+      "status": "MATCH"
+    },
+    {
+      "extras": [],
+      "files": {
+        "IP-025/graph.py": "b9265aeaf35c140a106bc65b9841d5fb2fb6a602",
+        "IP-025/results.json": "9d1d30695ee6dfba381a8aa2acc9256dac2ab6f1",
+        "IP-025/test_graph.py": "098f8c721684321c479549c5955719fe9776a559"
+      },
+      "method": "byte_exact",
+      "outputBlob": "9d1d30695ee6dfba381a8aa2acc9256dac2ab6f1",
+      "phase": "IP-025",
+      "status": "MATCH"
+    },
+    {
+      "extras": [],
+      "files": {
+        "IP-025/graph.py": "b9265aeaf35c140a106bc65b9841d5fb2fb6a602",
+        "IP-026/capability.py": "ea0c4df7471d9d51f5816b7a48779522ec3159e7",
+        "IP-026/results.json": "349378bdfb4c6b62c26fa0c8c7a9aeb5b649f8ba",
+        "IP-026/test_capability.py": "5728c1500c93f7811c6638249b943e2a4da4aea0"
+      },
+      "method": "byte_exact",
+      "outputBlob": "349378bdfb4c6b62c26fa0c8c7a9aeb5b649f8ba",
+      "phase": "IP-026",
+      "status": "MATCH"
+    },
+    {
+      "extras": [],
+      "files": {
+        "IP-029/demand.py": "655bf6bdc25063443db67ea8a1774e70d53069ed",
+        "IP-029/results.json": "190f9e0a15ccf85cec63a551f4f8cecf210a0e73"
+      },
+      "method": "byte_exact",
+      "outputBlob": "190f9e0a15ccf85cec63a551f4f8cecf210a0e73",
+      "phase": "IP-029",
+      "status": "MATCH"
+    },
+    {
+      "extras": [],
+      "files": {
+        "IP-030/reserve.py": "282fc825a36ec1de49d7707931a8076a7b01e6c5",
+        "IP-030/results.json": "51c96ea83191cbbba6c9976bc87da7080a51f72d"
+      },
+      "method": "byte_exact",
+      "outputBlob": "51c96ea83191cbbba6c9976bc87da7080a51f72d",
+      "phase": "IP-030",
+      "status": "MATCH"
+    },
+    {
+      "extras": [],
+      "files": {
+        "IP-031/recovery.py": "ed5b11456e6846cf7f0a56dff65d8a07005e6b76",
+        "IP-031/results.json": "7c9969807574d38dea1dae0ea70bd0a5484bacbf"
+      },
+      "method": "byte_exact",
+      "outputBlob": "7c9969807574d38dea1dae0ea70bd0a5484bacbf",
+      "phase": "IP-031",
+      "status": "MATCH"
+    }
+  ],
+  "sections": [
+    {
+      "baseMinimumBuyers": 12,
+      "conditionalRemedy": "FEASIBLE_IF_AUTHORIZED_AND_PAID",
+      "individualLossPaise": 700,
+      "noConsentRemedy": "UNFUNDED",
+      "scope": "IP-022 separate fictional procurement sensitivity and remedy",
+      "sources": [
+        "IP-022"
+      ]
+    },
+    {
+      "alternative": [
+        "rent-slot"
+      ],
+      "alternativePaise": 92000,
+      "baselinePaise": 110000,
+      "candidateCount": 4,
+      "fixturePin": "2f564b1fcd13307e91031735199ab7f2beb5a4540757dda706d55b687c287158",
+      "higherPremiumChoice": [],
+      "scope": "IP-025/026 common fictional paper fixture",
+      "simultaneousNeeds": 1,
+      "sources": [
+        "IP-025",
+        "IP-026"
+      ],
+      "weakDemandChoice": []
+    },
+    {
+      "accuracy": 0.8,
+      "blindINR": 640,
+      "breakEven": 0.6363636363636364,
+      "informedINR": 586.0,
+      "scope": "IP-029 separate fictional demand fixture",
+      "sources": [
+        "IP-029"
+      ]
+    },
+    {
+      "commonPooledINR": 600.0,
+      "independentIndividualINR": 600.0,
+      "independentPooledINR": 154.56247329711914,
+      "scope": "IP-030 separate fictional reserve fixture",
+      "sources": [
+        "IP-030"
+      ]
+    },
+    {
+      "early": {
+        "ending_stock": 8,
+        "preparedness_cash": 340,
+        "served": 32,
+        "unmet": 0
+      },
+      "late": {
+        "ending_stock": 0,
+        "preparedness_cash": 220,
+        "served": 32,
+        "unmet": 0
+      },
+      "scope": "IP-031 separate fictional recovery fixture",
+      "sources": [
+        "IP-031"
+      ]
+    }
+  ],
+  "status": "TECHNICAL_DEMO_MATCHED"
+}

@@ -1,0 +1,19 @@
+{
+  "mode": "SYNTHETIC_FULL_STACK",
+  "checks": [
+    "actual qualified proposal imported",
+    "actual partial choice advances without new decision event",
+    "actual reviewed observation waits for accounting",
+    "actual IP-034 original accounting replay",
+    "actual packet and accounting reopen",
+    "actual dispute hides prior accounting",
+    "actual correction requires new receipt",
+    "actual corrected accounting becomes current",
+    "restore actual integrated snapshot"
+  ],
+  "passed": 9,
+  "events": 7,
+  "accountingReceipts": 2,
+  "currentModeledDifferencePaise": 18200,
+  "realBenefitStatus": "NOT_ESTABLISHED"
+}

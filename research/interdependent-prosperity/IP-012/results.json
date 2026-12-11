@@ -1,0 +1,443 @@
+{
+  "passed": 43,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "five archive sections",
+      "pass": true
+    },
+    {
+      "name": "source provenance",
+      "pass": true
+    },
+    {
+      "name": "procurement forecast vs record",
+      "pass": true
+    },
+    {
+      "name": "unpaid retained",
+      "pass": true
+    },
+    {
+      "name": "resources coverage",
+      "pass": true
+    },
+    {
+      "name": "ownership negative full NPV",
+      "pass": true
+    },
+    {
+      "name": "replacement deficit retained",
+      "pass": true
+    },
+    {
+      "name": "automation potential vs actual",
+      "pass": true
+    },
+    {
+      "name": "funding distinct from cost",
+      "pass": true
+    },
+    {
+      "name": "no total across scopes",
+      "pass": true
+    },
+    {
+      "name": "wrong archive hash",
+      "pass": true
+    },
+    {
+      "name": "missing archive",
+      "pass": true
+    },
+    {
+      "name": "archive identity rejects tampered arithmetic",
+      "pass": true
+    },
+    {
+      "name": "cash difference",
+      "pass": true
+    },
+    {
+      "name": "provider cost and funding",
+      "pass": true
+    },
+    {
+      "name": "unpaid increase despite cash gain",
+      "pass": true
+    },
+    {
+      "name": "missing cash value",
+      "pass": true
+    },
+    {
+      "name": "disputed cash evidence",
+      "pass": true
+    },
+    {
+      "name": "explicit zero cash",
+      "pass": true
+    },
+    {
+      "name": "missing receipt",
+      "pass": true
+    },
+    {
+      "name": "incomplete delivery",
+      "pass": true
+    },
+    {
+      "name": "late delivery",
+      "pass": true
+    },
+    {
+      "name": "bad quality",
+      "pass": true
+    },
+    {
+      "name": "unknown quality",
+      "pass": true
+    },
+    {
+      "name": "unknown quantity",
+      "pass": true
+    },
+    {
+      "name": "disputed delivery",
+      "pass": true
+    },
+    {
+      "name": "no consent",
+      "pass": true
+    },
+    {
+      "name": "missing baseline consent",
+      "pass": true
+    },
+    {
+      "name": "cross-scope evidence",
+      "pass": true
+    },
+    {
+      "name": "cross-window evidence",
+      "pass": true
+    },
+    {
+      "name": "cross-side evidence",
+      "pass": true
+    },
+    {
+      "name": "wrong kind",
+      "pass": true
+    },
+    {
+      "name": "duplicate receipt",
+      "pass": true
+    },
+    {
+      "name": "reuse reference",
+      "pass": true
+    },
+    {
+      "name": "invalid amount",
+      "pass": true
+    },
+    {
+      "name": "payment mismatch",
+      "pass": true
+    },
+    {
+      "name": "negative cash gain retained",
+      "pass": true
+    },
+    {
+      "name": "funding gap flagged",
+      "pass": true
+    },
+    {
+      "name": "missing funding unknown",
+      "pass": true
+    },
+    {
+      "name": "missing labor unknown",
+      "pass": true
+    },
+    {
+      "name": "unrecognized sensitive field rejected",
+      "pass": true
+    },
+    {
+      "name": "live mode rejected",
+      "pass": true
+    },
+    {
+      "name": "real benefit never promoted",
+      "pass": true
+    }
+  ],
+  "archiveReport": {
+    "mode": "SYNTHETIC_RESEARCH_ONLY",
+    "realBenefitStatus": "NOT_ESTABLISHED",
+    "aggregation": "PROHIBITED_ACROSS_DISTINCT_SCOPES",
+    "sections": [
+      {
+        "domain": "procurement",
+        "source": {
+          "parent": "08153af2396f065140cbfac697a210df20e6aed8",
+          "path": "../IP-006/results.json",
+          "blob": "6d5163607152db3050f984ba55c8a367e81a3226"
+        },
+        "stage": "SYNTHETIC_RECORDED_VS_QUOTE",
+        "window": "one fictional purchase cycle",
+        "metrics": [
+          {
+            "name": "quantity",
+            "value": 600,
+            "unit": "kg"
+          },
+          {
+            "name": "projected_buyer_difference",
+            "value": 186000,
+            "unit": "INR_paise"
+          },
+          {
+            "name": "recorded_cost_difference",
+            "value": 180000,
+            "unit": "INR_paise"
+          },
+          {
+            "name": "all_invoices_marked_paid",
+            "value": false,
+            "unit": "boolean"
+          }
+        ],
+        "unknowns": [
+          "actual_delivery",
+          "actual_cash_paid",
+          "supplier_welfare",
+          "ecological_effect"
+        ],
+        "blockers": [
+          "unpaid_invoice_in_fixture",
+          "not_real_data",
+          "quoted_counterfactual"
+        ]
+      },
+      {
+        "domain": "resources",
+        "source": {
+          "parent": "08153af2396f065140cbfac697a210df20e6aed8",
+          "path": "../IP-007/summary.json",
+          "blob": "d5f509588960c5aa12c6124a2b857449b6bac6c0"
+        },
+        "stage": "SCENARIO",
+        "window": "one fictional scheduling day",
+        "metrics": [
+          {
+            "name": "fcfs_buyer_gain",
+            "value": 10000,
+            "unit": "INR_paise"
+          },
+          {
+            "name": "optimized_buyer_gain",
+            "value": 32000,
+            "unit": "INR_paise"
+          },
+          {
+            "name": "gain_less_unfunded_overhead",
+            "value": 22000,
+            "unit": "INR_paise"
+          },
+          {
+            "name": "optimized_orgs_scheduled",
+            "value": 2,
+            "unit": "count"
+          }
+        ],
+        "unknowns": [
+          "actual_bookings",
+          "operator_revenue",
+          "owner_full_cost",
+          "real_access"
+        ],
+        "blockers": [
+          "no_reservation",
+          "coverage_not_cash_income"
+        ]
+      },
+      {
+        "domain": "ownership",
+        "source": {
+          "parent": "08153af2396f065140cbfac697a210df20e6aed8",
+          "path": "../IP-008/results.json",
+          "blob": "479213a055eec82368cc8401c44c9cf1bb3ca459"
+        },
+        "stage": "SCENARIO",
+        "window": "annual demand / five-year NPV",
+        "metrics": [
+          {
+            "name": "annual_demand",
+            "value": 150,
+            "unit": "service_acre_per_year"
+          },
+          {
+            "name": "annual_owned_service",
+            "value": 135,
+            "unit": "service_acre_per_year"
+          },
+          {
+            "name": "subsidized_npv",
+            "value": 1288883,
+            "unit": "INR_paise_NPV_5y"
+          },
+          {
+            "name": "full_cost_npv",
+            "value": -17911117,
+            "unit": "INR_paise_NPV_5y"
+          },
+          {
+            "name": "full_replacement_member_difference",
+            "value": -3275000,
+            "unit": "INR_paise_per_year"
+          }
+        ],
+        "unknowns": [
+          "actual_capacity",
+          "actual_title",
+          "actual_cost",
+          "grant_availability"
+        ],
+        "blockers": [
+          "full_cost_negative",
+          "replacement_cash_comparison_negative"
+        ]
+      },
+      {
+        "domain": "automation",
+        "source": {
+          "parent": "08153af2396f065140cbfac697a210df20e6aed8",
+          "path": "../IP-010/summary.json",
+          "blob": "6f0e1053f4d798e0f572531f2e2f3cd1c3861948"
+        },
+        "stage": "SCENARIO",
+        "window": "one fictional month",
+        "metrics": [
+          {
+            "name": "potential_time_release",
+            "value": 373.92,
+            "unit": "worker_hours"
+          },
+          {
+            "name": "actual_paid_time_release",
+            "value": null,
+            "unit": "worker_hours"
+          },
+          {
+            "name": "modeled_operating_surplus",
+            "value": 10028000,
+            "unit": "INR_paise"
+          },
+          {
+            "name": "modeled_output",
+            "value": 1039,
+            "unit": "service_units"
+          }
+        ],
+        "unknowns": [
+          "actual_quality",
+          "actual_demand",
+          "actual_pay_schedule",
+          "worker_choice"
+        ],
+        "blockers": [
+          "time_is_not_cash",
+          "no_actual_schedule_reduction"
+        ]
+      },
+      {
+        "domain": "financing",
+        "source": {
+          "parent": "08153af2396f065140cbfac697a210df20e6aed8",
+          "path": "../IP-011/results.json",
+          "blob": "97e7762f693190364d836a585701c4aed1e457cc"
+        },
+        "stage": "SCENARIO",
+        "window": "one fictional month",
+        "metrics": [
+          {
+            "name": "household_payment_reduction",
+            "value": 5000000,
+            "unit": "INR_paise"
+          },
+          {
+            "name": "real_cost_reduction_in_model",
+            "value": 2000000,
+            "unit": "INR_paise"
+          },
+          {
+            "name": "external_transfer",
+            "value": 3000000,
+            "unit": "INR_paise"
+          },
+          {
+            "name": "unfunded_variant_balance",
+            "value": -3000000,
+            "unit": "INR_paise"
+          }
+        ],
+        "unknowns": [
+          "actual_funding",
+          "actual_resource_cost",
+          "eligibility",
+          "distribution"
+        ],
+        "blockers": [
+          "transfer_not_efficiency",
+          "unfunded_variant_shortfall"
+        ]
+      }
+    ]
+  },
+  "syntheticAssessment": {
+    "status": "SYNTHETIC_MATCHED_CASH_COMPARISON",
+    "scope": "demo-service",
+    "window": "demo-month",
+    "unit": "service_unit",
+    "required": 100,
+    "baseline": {
+      "permission": true,
+      "delivery": "COMPLETE",
+      "quantity": 100,
+      "userCash": 10000000,
+      "providerCost": 10000000,
+      "otherFunding": 0,
+      "balance": 0,
+      "paidMinutes": 6000,
+      "unpaidMinutes": 1000
+    },
+    "actual": {
+      "permission": true,
+      "delivery": "COMPLETE",
+      "quantity": 100,
+      "userCash": 5000000,
+      "providerCost": 8000000,
+      "otherFunding": 3000000,
+      "balance": 0,
+      "paidMinutes": 5400,
+      "unpaidMinutes": 1300
+    },
+    "cashDifferencePaise": 5000000,
+    "providerCostDifferencePaise": 2000000,
+    "paidMinutesChange": -600,
+    "unpaidMinutesChange": 300,
+    "adverse": [
+      "unpaid_work_increased"
+    ],
+    "realBenefitStatus": "NOT_ESTABLISHED",
+    "limitations": [
+      "Fictional evidence labels are not authentication.",
+      "Matched cash difference is not causal welfare or resource efficiency.",
+      "Provider balance is a bounded same-window illustration, not a solvency assessment."
+    ]
+  }
+}

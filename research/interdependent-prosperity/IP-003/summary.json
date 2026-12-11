@@ -1,0 +1,374 @@
+{
+  "checks": 49935,
+  "summary": {
+    "efficient": {
+      "baseMeanW": 2115.475,
+      "baseViolation": 0,
+      "status_nominal_full": {
+        "offers": 80,
+        "meanActualW": 2315.5625,
+        "meanBasisW": 1920.55,
+        "meanBuyer": 1219.9375,
+        "meanSupplier": 681.0875,
+        "meanComp": 1357.775,
+        "violations": 3,
+        "stressViolations": 80,
+        "uncompensated": 0
+      },
+      "status_robust_zero": {
+        "offers": 80,
+        "meanActualW": 2275.7125,
+        "meanBasisW": 1453.7375,
+        "meanBuyer": 1826.5625,
+        "meanSupplier": 1350.35,
+        "meanComp": 0,
+        "violations": 0,
+        "stressViolations": 17,
+        "uncompensated": 80
+      },
+      "status_robust_half": {
+        "offers": 80,
+        "meanActualW": 2275.7125,
+        "meanBasisW": 1453.7375,
+        "meanBuyer": 1371.5125,
+        "meanSupplier": 1155.7125,
+        "meanComp": 649.6875,
+        "violations": 0,
+        "stressViolations": 39,
+        "uncompensated": 80
+      },
+      "status_robust_full": {
+        "offers": 80,
+        "meanActualW": 2273.0125,
+        "meanBasisW": 1453.7375,
+        "meanBuyer": 917.25,
+        "meanSupplier": 960.25,
+        "meanComp": 1296.1125,
+        "violations": 0,
+        "stressViolations": 71,
+        "uncompensated": 0
+      },
+      "benchmark_nominal_full": {
+        "offers": 67,
+        "meanActualW": 2358.313432835821,
+        "meanBasisW": 1972.8208955223881,
+        "meanBuyer": 1642.2537313432836,
+        "meanSupplier": 306.8059701492537,
+        "meanComp": 1333.1940298507463,
+        "violations": 30,
+        "stressViolations": 67,
+        "uncompensated": 0
+      },
+      "benchmark_robust_zero": {
+        "offers": 80,
+        "meanActualW": 2278,
+        "meanBasisW": 1453.1,
+        "meanBuyer": 2230.0375,
+        "meanSupplier": 955.5125,
+        "meanComp": 0,
+        "violations": 0,
+        "stressViolations": 67,
+        "uncompensated": 80
+      },
+      "benchmark_robust_half": {
+        "offers": 74,
+        "meanActualW": 2313.5675675675675,
+        "meanBasisW": 1493.5135135135135,
+        "meanBuyer": 1785.5,
+        "meanSupplier": 777.2702702702703,
+        "meanComp": 649.4459459459459,
+        "violations": 0,
+        "stressViolations": 74,
+        "uncompensated": 74
+      },
+      "benchmark_robust_full": {
+        "offers": 42,
+        "meanActualW": 2561.0238095238096,
+        "meanBasisW": 1721.7857142857142,
+        "meanBuyer": 1472.952380952381,
+        "meanSupplier": 677.2619047619048,
+        "meanComp": 1321.142857142857,
+        "violations": 0,
+        "stressViolations": 42,
+        "uncompensated": 0
+      }
+    },
+    "transfer_risk": {
+      "baseMeanW": -181.4625,
+      "baseViolation": 23,
+      "status_nominal_full": {
+        "offers": 1,
+        "meanActualW": 643,
+        "meanBasisW": 265,
+        "meanBuyer": 158,
+        "meanSupplier": 108,
+        "meanComp": 1194,
+        "violations": 0,
+        "stressViolations": 1,
+        "uncompensated": 0
+      },
+      "status_robust_zero": {
+        "offers": 0,
+        "meanActualW": null,
+        "meanBasisW": null,
+        "meanBuyer": null,
+        "meanSupplier": null,
+        "meanComp": null,
+        "violations": 0,
+        "stressViolations": 0,
+        "uncompensated": 0
+      },
+      "status_robust_half": {
+        "offers": 0,
+        "meanActualW": null,
+        "meanBasisW": null,
+        "meanBuyer": null,
+        "meanSupplier": null,
+        "meanComp": null,
+        "violations": 0,
+        "stressViolations": 0,
+        "uncompensated": 0
+      },
+      "status_robust_full": {
+        "offers": 0,
+        "meanActualW": null,
+        "meanBasisW": null,
+        "meanBuyer": null,
+        "meanSupplier": null,
+        "meanComp": null,
+        "violations": 0,
+        "stressViolations": 0,
+        "uncompensated": 0
+      },
+      "benchmark_nominal_full": {
+        "offers": 0,
+        "meanActualW": null,
+        "meanBasisW": null,
+        "meanBuyer": null,
+        "meanSupplier": null,
+        "meanComp": null,
+        "violations": 0,
+        "stressViolations": 0,
+        "uncompensated": 0
+      },
+      "benchmark_robust_zero": {
+        "offers": 0,
+        "meanActualW": null,
+        "meanBasisW": null,
+        "meanBuyer": null,
+        "meanSupplier": null,
+        "meanComp": null,
+        "violations": 0,
+        "stressViolations": 0,
+        "uncompensated": 0
+      },
+      "benchmark_robust_half": {
+        "offers": 0,
+        "meanActualW": null,
+        "meanBasisW": null,
+        "meanBuyer": null,
+        "meanSupplier": null,
+        "meanComp": null,
+        "violations": 0,
+        "stressViolations": 0,
+        "uncompensated": 0
+      },
+      "benchmark_robust_full": {
+        "offers": 0,
+        "meanActualW": null,
+        "meanBasisW": null,
+        "meanBuyer": null,
+        "meanSupplier": null,
+        "meanComp": null,
+        "violations": 0,
+        "stressViolations": 0,
+        "uncompensated": 0
+      }
+    },
+    "expensive_coordination": {
+      "baseMeanW": 567.5375,
+      "baseViolation": 2,
+      "status_nominal_full": {
+        "offers": 43,
+        "meanActualW": 1200.3255813953488,
+        "meanBasisW": 889.6976744186046,
+        "meanBuyer": 553.8604651162791,
+        "meanSupplier": 304.5581395348837,
+        "meanComp": 1227.8837209302326,
+        "violations": 17,
+        "stressViolations": 43,
+        "uncompensated": 0
+      },
+      "status_robust_zero": {
+        "offers": 39,
+        "meanActualW": 1214.4102564102564,
+        "meanBasisW": 536.1538461538462,
+        "meanBuyer": 1150.128205128205,
+        "meanSupplier": 904.8205128205128,
+        "meanComp": 0,
+        "violations": 0,
+        "stressViolations": 30,
+        "uncompensated": 39
+      },
+      "status_robust_half": {
+        "offers": 39,
+        "meanActualW": 1214.4102564102564,
+        "meanBasisW": 536.1538461538462,
+        "meanBuyer": 729.1025641025641,
+        "meanSupplier": 748.2820512820513,
+        "meanComp": 577.5641025641025,
+        "violations": 0,
+        "stressViolations": 38,
+        "uncompensated": 38
+      },
+      "status_robust_full": {
+        "offers": 37,
+        "meanActualW": 1242.8918918918919,
+        "meanBasisW": 562.7567567567568,
+        "meanBuyer": 328.2972972972973,
+        "meanSupplier": 599.2972972972973,
+        "meanComp": 1165.6216216216217,
+        "violations": 0,
+        "stressViolations": 37,
+        "uncompensated": 0
+      },
+      "benchmark_nominal_full": {
+        "offers": 29,
+        "meanActualW": 1337.7586206896551,
+        "meanBasisW": 1048.4827586206898,
+        "meanBuyer": 816.3103448275862,
+        "meanSupplier": 213.6206896551724,
+        "meanComp": 1169.1379310344828,
+        "violations": 13,
+        "stressViolations": 29,
+        "uncompensated": 0
+      },
+      "benchmark_robust_zero": {
+        "offers": 39,
+        "meanActualW": 1225.820512820513,
+        "meanBasisW": 534.5897435897435,
+        "meanBuyer": 1310.2820512820513,
+        "meanSupplier": 772.2564102564103,
+        "meanComp": 0,
+        "violations": 0,
+        "stressViolations": 36,
+        "uncompensated": 39
+      },
+      "benchmark_robust_half": {
+        "offers": 33,
+        "meanActualW": 1307.090909090909,
+        "meanBasisW": 599.6666666666666,
+        "meanBuyer": 930.3636363636364,
+        "meanSupplier": 652.8484848484849,
+        "meanComp": 602.9090909090909,
+        "violations": 0,
+        "stressViolations": 33,
+        "uncompensated": 33
+      },
+      "benchmark_robust_full": {
+        "offers": 14,
+        "meanActualW": 1442.642857142857,
+        "meanBasisW": 837.5714285714286,
+        "meanBuyer": 667.1428571428571,
+        "meanSupplier": 519.4285714285714,
+        "meanComp": 1035.0714285714287,
+        "violations": 0,
+        "stressViolations": 14,
+        "uncompensated": 0
+      }
+    },
+    "incomplete_evidence": {
+      "baseMeanW": 2010.65,
+      "baseViolation": 6,
+      "status_nominal_full": {
+        "offers": 80,
+        "meanActualW": 2209.375,
+        "meanBasisW": 1791.1,
+        "meanBuyer": 1132.425,
+        "meanSupplier": 640.675,
+        "meanComp": 1371.25,
+        "violations": 26,
+        "stressViolations": 80,
+        "uncompensated": 0
+      },
+      "status_robust_zero": {
+        "offers": 80,
+        "meanActualW": 1931.225,
+        "meanBasisW": 995.3,
+        "meanBuyer": 1402.9,
+        "meanSupplier": 1295.9125,
+        "meanComp": 0,
+        "violations": 0,
+        "stressViolations": 58,
+        "uncompensated": 80
+      },
+      "status_robust_half": {
+        "offers": 80,
+        "meanActualW": 1931.225,
+        "meanBasisW": 995.3,
+        "meanBuyer": 1007.225,
+        "meanSupplier": 1128.1875,
+        "meanComp": 563.4,
+        "violations": 0,
+        "stressViolations": 74,
+        "uncompensated": 79
+      },
+      "status_robust_full": {
+        "offers": 80,
+        "meanActualW": 1931.225,
+        "meanBasisW": 995.3,
+        "meanBuyer": 612.05,
+        "meanSupplier": 960.75,
+        "meanComp": 1126.0125,
+        "violations": 0,
+        "stressViolations": 80,
+        "uncompensated": 0
+      },
+      "benchmark_nominal_full": {
+        "offers": 58,
+        "meanActualW": 2300.206896551724,
+        "meanBasisW": 1888.5862068965516,
+        "meanBuyer": 1602.3275862068965,
+        "meanSupplier": 264.62068965517244,
+        "meanComp": 1338.1896551724137,
+        "violations": 38,
+        "stressViolations": 58,
+        "uncompensated": 0
+      },
+      "benchmark_robust_zero": {
+        "offers": 73,
+        "meanActualW": 2045.6575342465753,
+        "meanBasisW": 1042.5342465753424,
+        "meanBuyer": 1895.7534246575342,
+        "meanSupplier": 976.7397260273973,
+        "meanComp": 0,
+        "violations": 0,
+        "stressViolations": 73,
+        "uncompensated": 73
+      },
+      "benchmark_robust_half": {
+        "offers": 44,
+        "meanActualW": 2236.590909090909,
+        "meanBasisW": 1222.9318181818182,
+        "meanBuyer": 1592.2045454545455,
+        "meanSupplier": 883.0454545454545,
+        "meanComp": 633.2045454545455,
+        "violations": 0,
+        "stressViolations": 44,
+        "uncompensated": 44
+      },
+      "benchmark_robust_full": {
+        "offers": 11,
+        "meanActualW": 2258.090909090909,
+        "meanBasisW": 1281.6363636363637,
+        "meanBuyer": 1087.4545454545455,
+        "meanSupplier": 789.9090909090909,
+        "meanComp": 1212.6363636363637,
+        "violations": 0,
+        "stressViolations": 11,
+        "uncompensated": 0
+      }
+    }
+  },
+  "deterministicReplay": true
+}

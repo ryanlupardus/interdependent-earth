@@ -1,0 +1,439 @@
+{
+  "status": "UNQUALIFIED_SECONDARY_TRANSCRIPTION",
+  "retrievalDate": "2026-12-08",
+  "primaryOriginClaim": "AGMARKNET / data.gov.in (as described by third-party displays)",
+  "sources": {
+    "S1": "https://rozbhav.in/mandi/himachal-pradesh/kangra/",
+    "S2": "https://www.mandipricelive.in/market/Himachal%20Pradesh/2614",
+    "S3": "https://www.marketbhav.com/mandi-bhav/potato/himachal-pradesh",
+    "S4": "https://acrop.app/prices/tomato/himachal-pradesh/kangra"
+  },
+  "rows": [
+    {
+      "date": "2026-12-07",
+      "market": "SMY Dharamshala",
+      "commodity": "Potato",
+      "variety": "Potato",
+      "grade": "FAQ",
+      "min": 800,
+      "modal": 1100,
+      "max": 1500,
+      "unit": "INR/quintal",
+      "source": "S1",
+      "quantity": null
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Dharamshala",
+      "commodity": "Onion",
+      "variety": "Onion",
+      "grade": "FAQ",
+      "min": 3500,
+      "modal": 3750,
+      "max": 4000,
+      "unit": "INR/quintal",
+      "source": "S1",
+      "quantity": null
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Dharamshala",
+      "commodity": "Cabbage",
+      "variety": "Cabbage",
+      "grade": "FAQ",
+      "min": 1000,
+      "modal": 1100,
+      "max": 1200,
+      "unit": "INR/quintal",
+      "source": "S1",
+      "quantity": null
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Dharamshala",
+      "commodity": "Cauliflower",
+      "variety": "Cauliflower",
+      "grade": "FAQ",
+      "min": 1000,
+      "modal": 1250,
+      "max": 1500,
+      "unit": "INR/quintal",
+      "source": "S1",
+      "quantity": null
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Dharamshala",
+      "commodity": "Brinjal",
+      "variety": "Brinjal",
+      "grade": "FAQ",
+      "min": 2000,
+      "modal": 2150,
+      "max": 2300,
+      "unit": "INR/quintal",
+      "source": "S1",
+      "quantity": null
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Dharamshala",
+      "commodity": "Carrot",
+      "variety": "Carrot",
+      "grade": "FAQ",
+      "min": 2000,
+      "modal": 2250,
+      "max": 2500,
+      "unit": "INR/quintal",
+      "source": "S1",
+      "quantity": null
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Dharamshala",
+      "commodity": "Tomato",
+      "variety": "Tomato",
+      "grade": "FAQ",
+      "min": 2400,
+      "modal": 2600,
+      "max": 2800,
+      "unit": "INR/quintal",
+      "source": "S1",
+      "quantity": null
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Nagrota Bagwan",
+      "commodity": "Potato",
+      "variety": "Potato",
+      "grade": "FAQ",
+      "min": 1000,
+      "modal": 1200,
+      "max": 1500,
+      "unit": "INR/quintal",
+      "source": "S1",
+      "quantity": null
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Nagrota Bagwan",
+      "commodity": "Onion",
+      "variety": "Onion",
+      "grade": "FAQ",
+      "min": 3800,
+      "modal": 3900,
+      "max": 4000,
+      "unit": "INR/quintal",
+      "source": "S1",
+      "quantity": null
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Nagrota Bagwan",
+      "commodity": "Cabbage",
+      "variety": "Cabbage",
+      "grade": "FAQ",
+      "min": 1400,
+      "modal": 1500,
+      "max": 1600,
+      "unit": "INR/quintal",
+      "source": "S1",
+      "quantity": null
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Nagrota Bagwan",
+      "commodity": "Cauliflower",
+      "variety": "Cauliflower",
+      "grade": "FAQ",
+      "min": 1500,
+      "modal": 1600,
+      "max": 1800,
+      "unit": "INR/quintal",
+      "source": "S1",
+      "quantity": null
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Nagrota Bagwan",
+      "commodity": "Brinjal",
+      "variety": "Brinjal",
+      "grade": "FAQ",
+      "min": 2000,
+      "modal": 2200,
+      "max": 2400,
+      "unit": "INR/quintal",
+      "source": "S1",
+      "quantity": null
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Nagrota Bagwan",
+      "commodity": "Carrot",
+      "variety": "Carrot",
+      "grade": "FAQ",
+      "min": 2200,
+      "modal": 2300,
+      "max": 2400,
+      "unit": "INR/quintal",
+      "source": "S1",
+      "quantity": null
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Nagrota Bagwan",
+      "commodity": "Tomato",
+      "variety": "Tomato",
+      "grade": "FAQ",
+      "min": 2200,
+      "modal": 2300,
+      "max": 2400,
+      "unit": "INR/quintal",
+      "source": "S1",
+      "quantity": null
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Palampur",
+      "commodity": "Potato",
+      "variety": "Potato",
+      "grade": "FAQ",
+      "min": 1000,
+      "modal": 1650,
+      "max": 2300,
+      "unit": "INR/quintal",
+      "source": "S1",
+      "quantity": null
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Palampur",
+      "commodity": "Onion",
+      "variety": "Onion",
+      "grade": "FAQ",
+      "min": 3700,
+      "modal": 3750,
+      "max": 3800,
+      "unit": "INR/quintal",
+      "source": "S1",
+      "quantity": null
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Palampur",
+      "commodity": "Cabbage",
+      "variety": "Cabbage",
+      "grade": "FAQ",
+      "min": 1000,
+      "modal": 1200,
+      "max": 1400,
+      "unit": "INR/quintal",
+      "source": "S1",
+      "quantity": null
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Palampur",
+      "commodity": "Cauliflower",
+      "variety": "Cauliflower",
+      "grade": "FAQ",
+      "min": 1000,
+      "modal": 1250,
+      "max": 1500,
+      "unit": "INR/quintal",
+      "source": "S1",
+      "quantity": null
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Palampur",
+      "commodity": "Brinjal",
+      "variety": "Brinjal",
+      "grade": "FAQ",
+      "min": 2000,
+      "modal": 2250,
+      "max": 2500,
+      "unit": "INR/quintal",
+      "source": "S1",
+      "quantity": null
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Palampur",
+      "commodity": "Carrot",
+      "variety": "Carrot",
+      "grade": "FAQ",
+      "min": 2000,
+      "modal": 2350,
+      "max": 2500,
+      "unit": "INR/quintal",
+      "source": "S1",
+      "quantity": null
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Palampur",
+      "commodity": "Tomato",
+      "variety": "Tomato",
+      "grade": "FAQ",
+      "min": 2200,
+      "modal": 2350,
+      "max": 2500,
+      "unit": "INR/quintal",
+      "source": "S1",
+      "quantity": null
+    }
+  ],
+  "corroboration": [
+    {
+      "date": "2026-12-07",
+      "market": "SMY Dharamshala",
+      "commodity": "Potato",
+      "prices": [
+        800,
+        1100,
+        1500
+      ],
+      "source": "S2"
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Dharamshala",
+      "commodity": "Onion",
+      "prices": [
+        3500,
+        3750,
+        4000
+      ],
+      "source": "S2"
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Dharamshala",
+      "commodity": "Cabbage",
+      "prices": [
+        1000,
+        1100,
+        1200
+      ],
+      "source": "S2"
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Dharamshala",
+      "commodity": "Cauliflower",
+      "prices": [
+        1000,
+        1250,
+        1500
+      ],
+      "source": "S2"
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Dharamshala",
+      "commodity": "Brinjal",
+      "prices": [
+        2000,
+        2150,
+        2300
+      ],
+      "source": "S2"
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Dharamshala",
+      "commodity": "Carrot",
+      "prices": [
+        2000,
+        2250,
+        2500
+      ],
+      "source": "S2"
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Dharamshala",
+      "commodity": "Tomato",
+      "prices": [
+        2400,
+        2600,
+        2800
+      ],
+      "source": "S2"
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Dharamshala",
+      "commodity": "Potato",
+      "prices": [
+        800,
+        1100,
+        1500
+      ],
+      "source": "S3"
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Nagrota Bagwan",
+      "commodity": "Potato",
+      "prices": [
+        1000,
+        1200,
+        1500
+      ],
+      "source": "S3"
+    },
+    {
+      "date": "2026-12-07",
+      "market": "SMY Palampur",
+      "commodity": "Potato",
+      "prices": [
+        1000,
+        1650,
+        2300
+      ],
+      "source": "S3"
+    }
+  ],
+  "earlier": [
+    {
+      "date": "2026-12-05",
+      "market": "SMY Dharamshala",
+      "commodity": "Tomato",
+      "variety": null,
+      "grade": null,
+      "min": 2500,
+      "modal": 2650,
+      "max": 2800,
+      "unit": "INR/quintal",
+      "source": "S4",
+      "quantity": null
+    },
+    {
+      "date": "2026-12-05",
+      "market": "SMY Nagrota Bagwan",
+      "commodity": "Tomato",
+      "variety": null,
+      "grade": null,
+      "min": 2300,
+      "modal": 2400,
+      "max": 2500,
+      "unit": "INR/quintal",
+      "source": "S4",
+      "quantity": null
+    },
+    {
+      "date": "2026-12-05",
+      "market": "SMY Palampur",
+      "commodity": "Tomato",
+      "variety": null,
+      "grade": null,
+      "min": 2400,
+      "modal": 2500,
+      "max": 2600,
+      "unit": "INR/quintal",
+      "source": "S4",
+      "quantity": null
+    }
+  ]
+}

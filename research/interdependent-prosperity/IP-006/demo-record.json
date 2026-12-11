@@ -1,0 +1,105 @@
+{
+  "cycleId": "demo-cycle-1",
+  "quoteId": "G1",
+  "requestIds": [
+    "R1",
+    "R2",
+    "R3"
+  ],
+  "supplierAcceptanceRef": "synthetic:acceptance",
+  "outcomes": [
+    {
+      "requestId": "R1",
+      "buyerApprovalRef": "synthetic:approval:0",
+      "invoiceId": "I1",
+      "invoiceEvidenceRef": "synthetic:invoice:0",
+      "deliveryEvidenceRef": "synthetic:delivery:0",
+      "terms": {
+        "item": "Rice",
+        "grade": "Synthetic Grade A",
+        "unit": "kg",
+        "deliveryPoint": "DEMO-HUB",
+        "deliveryDay": "2026-12-15",
+        "paymentTerms": "net_7_days",
+        "returnTerms": "replace_rejected"
+      },
+      "fulfilledKg": 100,
+      "qualityConfirmed": true,
+      "costs": {
+        "item": 570000,
+        "tax": 0,
+        "freight": 2000,
+        "handling": 0,
+        "storage": 0,
+        "coordination": 1000,
+        "time": 2000,
+        "replacement": 6000,
+        "credits": 0
+      },
+      "paymentStatus": "paid",
+      "paymentEvidenceRef": "synthetic:payment:0"
+    },
+    {
+      "requestId": "R2",
+      "buyerApprovalRef": "synthetic:approval:1",
+      "invoiceId": "I2",
+      "invoiceEvidenceRef": "synthetic:invoice:1",
+      "deliveryEvidenceRef": "synthetic:delivery:1",
+      "terms": {
+        "item": "Rice",
+        "grade": "Synthetic Grade A",
+        "unit": "kg",
+        "deliveryPoint": "DEMO-HUB",
+        "deliveryDay": "2026-12-15",
+        "paymentTerms": "net_7_days",
+        "returnTerms": "replace_rejected"
+      },
+      "fulfilledKg": 200,
+      "qualityConfirmed": true,
+      "costs": {
+        "item": 1140000,
+        "tax": 0,
+        "freight": 4000,
+        "handling": 0,
+        "storage": 0,
+        "coordination": 2000,
+        "time": 2000,
+        "replacement": 0,
+        "credits": 0
+      },
+      "paymentStatus": "paid",
+      "paymentEvidenceRef": "synthetic:payment:1"
+    },
+    {
+      "requestId": "R3",
+      "buyerApprovalRef": "synthetic:approval:2",
+      "invoiceId": "I3",
+      "invoiceEvidenceRef": "synthetic:invoice:2",
+      "deliveryEvidenceRef": "synthetic:delivery:2",
+      "terms": {
+        "item": "Rice",
+        "grade": "Synthetic Grade A",
+        "unit": "kg",
+        "deliveryPoint": "DEMO-HUB",
+        "deliveryDay": "2026-12-15",
+        "paymentTerms": "net_7_days",
+        "returnTerms": "replace_rejected"
+      },
+      "fulfilledKg": 300,
+      "qualityConfirmed": true,
+      "costs": {
+        "item": 1710000,
+        "tax": 0,
+        "freight": 6000,
+        "handling": 0,
+        "storage": 0,
+        "coordination": 3000,
+        "time": 2000,
+        "replacement": 0,
+        "credits": 0
+      },
+      "paymentStatus": "unpaid",
+      "paymentEvidenceRef": null
+    }
+  ]
+}

@@ -1,0 +1,1552 @@
+{
+  "seed": 12082029,
+  "cases": 160,
+  "checks": 14366,
+  "summary": {
+    "dispersed": {
+      "cases": 40,
+      "eligibleOptions": 457,
+      "rejected": {
+        "consent": 66,
+        "fallbackEvidence": 34,
+        "optionEvidence": 34,
+        "ownerMinimum": 181,
+        "noGain": 46,
+        "time": 0,
+        "blocked": 104
+      },
+      "fcfs": {
+        "meanBuyerSavings": 1140.875,
+        "meanCoverage": 1040.875,
+        "positiveCoverageDays": 40,
+        "negativeCoverageDays": 0,
+        "noBookingDays": 0,
+        "bookings": 116,
+        "orgDays": 85,
+        "orgBookings": {
+          "O1": 58,
+          "O2": 39,
+          "O3": 11,
+          "O4": 8
+        },
+        "occupiedSlots": 279,
+        "serviceSlots": 163,
+        "unoccupiedAssetSlotsIncludingBlocked": 361,
+        "ownerFees": 36589
+      },
+      "money": {
+        "meanBuyerSavings": 1417.7,
+        "meanCoverage": 1317.7,
+        "positiveCoverageDays": 40,
+        "negativeCoverageDays": 0,
+        "noBookingDays": 0,
+        "bookings": 131,
+        "orgDays": 105,
+        "orgBookings": {
+          "O1": 43,
+          "O2": 51,
+          "O3": 17,
+          "O4": 20
+        },
+        "occupiedSlots": 318,
+        "serviceSlots": 187,
+        "unoccupiedAssetSlotsIncludingBlocked": 322,
+        "ownerFees": 41677
+      },
+      "access": {
+        "meanBuyerSavings": 1339.2,
+        "meanCoverage": 1239.2,
+        "positiveCoverageDays": 40,
+        "negativeCoverageDays": 0,
+        "noBookingDays": 0,
+        "bookings": 133,
+        "orgDays": 116,
+        "orgBookings": {
+          "O1": 41,
+          "O2": 44,
+          "O3": 20,
+          "O4": 28
+        },
+        "occupiedSlots": 321,
+        "serviceSlots": 188,
+        "unoccupiedAssetSlotsIncludingBlocked": 319,
+        "ownerFees": 42738
+      },
+      "paired": {
+        "moneyVsFcfsMean": 276.825,
+        "moneyBetterDays": 32,
+        "accessVsMoneyMean": -78.5,
+        "accessMoreOrgDays": 10
+      }
+    },
+    "peak": {
+      "cases": 40,
+      "eligibleOptions": 328,
+      "rejected": {
+        "consent": 50,
+        "fallbackEvidence": 38,
+        "optionEvidence": 32,
+        "ownerMinimum": 142,
+        "noGain": 32,
+        "time": 0,
+        "blocked": 104
+      },
+      "fcfs": {
+        "meanBuyerSavings": 452.625,
+        "meanCoverage": 352.625,
+        "positiveCoverageDays": 37,
+        "negativeCoverageDays": 3,
+        "noBookingDays": 0,
+        "bookings": 42,
+        "orgDays": 41,
+        "orgBookings": {
+          "O1": 36,
+          "O2": 3,
+          "O3": 3,
+          "O4": 0
+        },
+        "occupiedSlots": 108,
+        "serviceSlots": 66,
+        "unoccupiedAssetSlotsIncludingBlocked": 532,
+        "ownerFees": 12960
+      },
+      "money": {
+        "meanBuyerSavings": 687.85,
+        "meanCoverage": 587.85,
+        "positiveCoverageDays": 40,
+        "negativeCoverageDays": 0,
+        "noBookingDays": 0,
+        "bookings": 52,
+        "orgDays": 52,
+        "orgBookings": {
+          "O1": 15,
+          "O2": 19,
+          "O3": 9,
+          "O4": 9
+        },
+        "occupiedSlots": 125,
+        "serviceSlots": 73,
+        "unoccupiedAssetSlotsIncludingBlocked": 515,
+        "ownerFees": 15557
+      },
+      "access": {
+        "meanBuyerSavings": 685.525,
+        "meanCoverage": 585.525,
+        "positiveCoverageDays": 40,
+        "negativeCoverageDays": 0,
+        "noBookingDays": 0,
+        "bookings": 53,
+        "orgDays": 53,
+        "orgBookings": {
+          "O1": 14,
+          "O2": 19,
+          "O3": 10,
+          "O4": 10
+        },
+        "occupiedSlots": 126,
+        "serviceSlots": 73,
+        "unoccupiedAssetSlotsIncludingBlocked": 514,
+        "ownerFees": 15759
+      },
+      "paired": {
+        "moneyVsFcfsMean": 235.225,
+        "moneyBetterDays": 29,
+        "accessVsMoneyMean": -2.325,
+        "accessMoreOrgDays": 1
+      }
+    },
+    "high_burden": {
+      "cases": 40,
+      "eligibleOptions": 279,
+      "rejected": {
+        "consent": 126,
+        "fallbackEvidence": 34,
+        "optionEvidence": 33,
+        "ownerMinimum": 150,
+        "noGain": 216,
+        "time": 0,
+        "blocked": 52
+      },
+      "fcfs": {
+        "meanBuyerSavings": 568.35,
+        "meanCoverage": 80.85,
+        "positiveCoverageDays": 24,
+        "negativeCoverageDays": 15,
+        "noBookingDays": 1,
+        "bookings": 97,
+        "orgDays": 79,
+        "orgBookings": {
+          "O1": 42,
+          "O2": 29,
+          "O3": 15,
+          "O4": 11
+        },
+        "occupiedSlots": 243,
+        "serviceSlots": 146,
+        "unoccupiedAssetSlotsIncludingBlocked": 397,
+        "ownerFees": 30834
+      },
+      "money": {
+        "meanBuyerSavings": 659.225,
+        "meanCoverage": 171.725,
+        "positiveCoverageDays": 27,
+        "negativeCoverageDays": 12,
+        "noBookingDays": 1,
+        "bookings": 98,
+        "orgDays": 83,
+        "orgBookings": {
+          "O1": 35,
+          "O2": 32,
+          "O3": 13,
+          "O4": 18
+        },
+        "occupiedSlots": 240,
+        "serviceSlots": 142,
+        "unoccupiedAssetSlotsIncludingBlocked": 400,
+        "ownerFees": 30450
+      },
+      "access": {
+        "meanBuyerSavings": 610.525,
+        "meanCoverage": 123.025,
+        "positiveCoverageDays": 24,
+        "negativeCoverageDays": 15,
+        "noBookingDays": 1,
+        "bookings": 105,
+        "orgDays": 94,
+        "orgBookings": {
+          "O1": 35,
+          "O2": 31,
+          "O3": 17,
+          "O4": 22
+        },
+        "occupiedSlots": 258,
+        "serviceSlots": 153,
+        "unoccupiedAssetSlotsIncludingBlocked": 382,
+        "ownerFees": 33060
+      },
+      "paired": {
+        "moneyVsFcfsMean": 90.875,
+        "moneyBetterDays": 20,
+        "accessVsMoneyMean": -48.7,
+        "accessMoreOrgDays": 11
+      }
+    },
+    "incomplete": {
+      "cases": 40,
+      "eligibleOptions": 254,
+      "rejected": {
+        "consent": 152,
+        "fallbackEvidence": 38,
+        "optionEvidence": 328,
+        "ownerMinimum": 90,
+        "noGain": 27,
+        "time": 0,
+        "blocked": 49
+      },
+      "fcfs": {
+        "meanBuyerSavings": 797.65,
+        "meanCoverage": 697.65,
+        "positiveCoverageDays": 38,
+        "negativeCoverageDays": 2,
+        "noBookingDays": 0,
+        "bookings": 96,
+        "orgDays": 84,
+        "orgBookings": {
+          "O1": 46,
+          "O2": 27,
+          "O3": 10,
+          "O4": 13
+        },
+        "occupiedSlots": 225,
+        "serviceSlots": 129,
+        "unoccupiedAssetSlotsIncludingBlocked": 415,
+        "ownerFees": 30569
+      },
+      "money": {
+        "meanBuyerSavings": 967.15,
+        "meanCoverage": 867.15,
+        "positiveCoverageDays": 39,
+        "negativeCoverageDays": 1,
+        "noBookingDays": 0,
+        "bookings": 106,
+        "orgDays": 90,
+        "orgBookings": {
+          "O1": 33,
+          "O2": 38,
+          "O3": 15,
+          "O4": 20
+        },
+        "occupiedSlots": 251,
+        "serviceSlots": 145,
+        "unoccupiedAssetSlotsIncludingBlocked": 389,
+        "ownerFees": 34001
+      },
+      "access": {
+        "meanBuyerSavings": 925.175,
+        "meanCoverage": 825.175,
+        "positiveCoverageDays": 39,
+        "negativeCoverageDays": 1,
+        "noBookingDays": 0,
+        "bookings": 109,
+        "orgDays": 98,
+        "orgBookings": {
+          "O1": 38,
+          "O2": 32,
+          "O3": 16,
+          "O4": 23
+        },
+        "occupiedSlots": 258,
+        "serviceSlots": 149,
+        "unoccupiedAssetSlotsIncludingBlocked": 382,
+        "ownerFees": 35507
+      },
+      "paired": {
+        "moneyVsFcfsMean": 169.5,
+        "moneyBetterDays": 24,
+        "accessVsMoneyMean": -41.975,
+        "accessMoreOrgDays": 7
+      }
+    }
+  },
+  "fixtures": [
+    {
+      "input": {
+        "id": "conflict",
+        "regime": "fixture",
+        "slots": 8,
+        "assets": [
+          {
+            "id": "A",
+            "operator": "P",
+            "blocked": []
+          },
+          {
+            "id": "B",
+            "operator": "P",
+            "blocked": []
+          }
+        ],
+        "operators": [
+          {
+            "id": "P",
+            "blocked": []
+          }
+        ],
+        "requests": [
+          {
+            "id": "R0",
+            "org": "O1",
+            "optIn": true,
+            "fallbackEvidence": true,
+            "fallback": 370,
+            "duration": 2,
+            "earliest": 0,
+            "latest": 0,
+            "options": [
+              {
+                "id": "R0-A-0",
+                "asset": "A",
+                "start": 0,
+                "fee": 200,
+                "travel": 20,
+                "staff": 30,
+                "coordination": 20,
+                "minimum": 180,
+                "evidence": true
+              }
+            ]
+          },
+          {
+            "id": "R1",
+            "org": "O2",
+            "optIn": true,
+            "fallbackEvidence": true,
+            "fallback": 430,
+            "duration": 1,
+            "earliest": 0,
+            "latest": 0,
+            "options": [
+              {
+                "id": "R1-A-0",
+                "asset": "A",
+                "start": 0,
+                "fee": 200,
+                "travel": 20,
+                "staff": 30,
+                "coordination": 20,
+                "minimum": 180,
+                "evidence": true
+              }
+            ]
+          },
+          {
+            "id": "R2",
+            "org": "O3",
+            "optIn": true,
+            "fallbackEvidence": true,
+            "fallback": 430,
+            "duration": 1,
+            "earliest": 2,
+            "latest": 2,
+            "options": [
+              {
+                "id": "R2-A-2",
+                "asset": "A",
+                "start": 2,
+                "fee": 200,
+                "travel": 20,
+                "staff": 30,
+                "coordination": 20,
+                "minimum": 180,
+                "evidence": true
+              }
+            ]
+          }
+        ],
+        "overhead": 100
+      },
+      "rejected": {
+        "consent": 0,
+        "fallbackEvidence": 0,
+        "optionEvidence": 0,
+        "ownerMinimum": 0,
+        "noGain": 0,
+        "time": 0,
+        "blocked": 0
+      },
+      "eligible": 3,
+      "result": {
+        "fcfs": {
+          "selected": [
+            {
+              "request": "R0",
+              "org": "O1",
+              "optionId": "R0-A-0",
+              "asset": "A",
+              "operator": "P",
+              "start": 0,
+              "end": 3,
+              "gain": 100,
+              "spend": 270,
+              "fee": 200,
+              "travel": 20,
+              "staff": 30,
+              "coordination": 20
+            }
+          ],
+          "gain": 100,
+          "coverage": 0,
+          "overhead": 100,
+          "bookings": 1,
+          "orgs": [
+            "O1"
+          ],
+          "orgCount": 1,
+          "ownerFees": 200,
+          "occupiedSlots": 3,
+          "serviceSlots": 2,
+          "key": "R0-A-0|~|~"
+        },
+        "money": {
+          "selected": [
+            {
+              "request": "R1",
+              "org": "O2",
+              "optionId": "R1-A-0",
+              "asset": "A",
+              "operator": "P",
+              "start": 0,
+              "end": 2,
+              "gain": 160,
+              "spend": 270,
+              "fee": 200,
+              "travel": 20,
+              "staff": 30,
+              "coordination": 20
+            },
+            {
+              "request": "R2",
+              "org": "O3",
+              "optionId": "R2-A-2",
+              "asset": "A",
+              "operator": "P",
+              "start": 2,
+              "end": 4,
+              "gain": 160,
+              "spend": 270,
+              "fee": 200,
+              "travel": 20,
+              "staff": 30,
+              "coordination": 20
+            }
+          ],
+          "gain": 320,
+          "coverage": 220,
+          "overhead": 100,
+          "bookings": 2,
+          "orgs": [
+            "O2",
+            "O3"
+          ],
+          "orgCount": 2,
+          "ownerFees": 400,
+          "occupiedSlots": 4,
+          "serviceSlots": 2,
+          "key": "~|R1-A-0|R2-A-2",
+          "leaves": 5
+        },
+        "access": {
+          "selected": [
+            {
+              "request": "R1",
+              "org": "O2",
+              "optionId": "R1-A-0",
+              "asset": "A",
+              "operator": "P",
+              "start": 0,
+              "end": 2,
+              "gain": 160,
+              "spend": 270,
+              "fee": 200,
+              "travel": 20,
+              "staff": 30,
+              "coordination": 20
+            },
+            {
+              "request": "R2",
+              "org": "O3",
+              "optionId": "R2-A-2",
+              "asset": "A",
+              "operator": "P",
+              "start": 2,
+              "end": 4,
+              "gain": 160,
+              "spend": 270,
+              "fee": 200,
+              "travel": 20,
+              "staff": 30,
+              "coordination": 20
+            }
+          ],
+          "gain": 320,
+          "coverage": 220,
+          "overhead": 100,
+          "bookings": 2,
+          "orgs": [
+            "O2",
+            "O3"
+          ],
+          "orgCount": 2,
+          "ownerFees": 400,
+          "occupiedSlots": 4,
+          "serviceSlots": 2,
+          "key": "~|R1-A-0|R2-A-2",
+          "leaves": 5
+        }
+      }
+    },
+    {
+      "input": {
+        "id": "access",
+        "regime": "fixture",
+        "slots": 8,
+        "assets": [
+          {
+            "id": "A",
+            "operator": "P",
+            "blocked": []
+          },
+          {
+            "id": "B",
+            "operator": "P",
+            "blocked": []
+          }
+        ],
+        "operators": [
+          {
+            "id": "P",
+            "blocked": []
+          }
+        ],
+        "requests": [
+          {
+            "id": "R0",
+            "org": "O1",
+            "optIn": true,
+            "fallbackEvidence": true,
+            "fallback": 570,
+            "duration": 1,
+            "earliest": 0,
+            "latest": 0,
+            "options": [
+              {
+                "id": "R0-A-0",
+                "asset": "A",
+                "start": 0,
+                "fee": 200,
+                "travel": 20,
+                "staff": 30,
+                "coordination": 20,
+                "minimum": 180,
+                "evidence": true
+              }
+            ]
+          },
+          {
+            "id": "R1",
+            "org": "O1",
+            "optIn": true,
+            "fallbackEvidence": true,
+            "fallback": 520,
+            "duration": 1,
+            "earliest": 2,
+            "latest": 2,
+            "options": [
+              {
+                "id": "R1-A-2",
+                "asset": "A",
+                "start": 2,
+                "fee": 200,
+                "travel": 20,
+                "staff": 30,
+                "coordination": 20,
+                "minimum": 180,
+                "evidence": true
+              }
+            ]
+          },
+          {
+            "id": "R2",
+            "org": "O2",
+            "optIn": true,
+            "fallbackEvidence": true,
+            "fallback": 320,
+            "duration": 1,
+            "earliest": 2,
+            "latest": 2,
+            "options": [
+              {
+                "id": "R2-A-2",
+                "asset": "A",
+                "start": 2,
+                "fee": 200,
+                "travel": 20,
+                "staff": 30,
+                "coordination": 20,
+                "minimum": 180,
+                "evidence": true
+              }
+            ]
+          }
+        ],
+        "overhead": 100
+      },
+      "rejected": {
+        "consent": 0,
+        "fallbackEvidence": 0,
+        "optionEvidence": 0,
+        "ownerMinimum": 0,
+        "noGain": 0,
+        "time": 0,
+        "blocked": 0
+      },
+      "eligible": 3,
+      "result": {
+        "fcfs": {
+          "selected": [
+            {
+              "request": "R0",
+              "org": "O1",
+              "optionId": "R0-A-0",
+              "asset": "A",
+              "operator": "P",
+              "start": 0,
+              "end": 2,
+              "gain": 300,
+              "spend": 270,
+              "fee": 200,
+              "travel": 20,
+              "staff": 30,
+              "coordination": 20
+            },
+            {
+              "request": "R1",
+              "org": "O1",
+              "optionId": "R1-A-2",
+              "asset": "A",
+              "operator": "P",
+              "start": 2,
+              "end": 4,
+              "gain": 250,
+              "spend": 270,
+              "fee": 200,
+              "travel": 20,
+              "staff": 30,
+              "coordination": 20
+            }
+          ],
+          "gain": 550,
+          "coverage": 450,
+          "overhead": 100,
+          "bookings": 2,
+          "orgs": [
+            "O1"
+          ],
+          "orgCount": 1,
+          "ownerFees": 400,
+          "occupiedSlots": 4,
+          "serviceSlots": 2,
+          "key": "R0-A-0|R1-A-2|~"
+        },
+        "money": {
+          "selected": [
+            {
+              "request": "R0",
+              "org": "O1",
+              "optionId": "R0-A-0",
+              "asset": "A",
+              "operator": "P",
+              "start": 0,
+              "end": 2,
+              "gain": 300,
+              "spend": 270,
+              "fee": 200,
+              "travel": 20,
+              "staff": 30,
+              "coordination": 20
+            },
+            {
+              "request": "R1",
+              "org": "O1",
+              "optionId": "R1-A-2",
+              "asset": "A",
+              "operator": "P",
+              "start": 2,
+              "end": 4,
+              "gain": 250,
+              "spend": 270,
+              "fee": 200,
+              "travel": 20,
+              "staff": 30,
+              "coordination": 20
+            }
+          ],
+          "gain": 550,
+          "coverage": 450,
+          "overhead": 100,
+          "bookings": 2,
+          "orgs": [
+            "O1"
+          ],
+          "orgCount": 1,
+          "ownerFees": 400,
+          "occupiedSlots": 4,
+          "serviceSlots": 2,
+          "key": "R0-A-0|R1-A-2|~",
+          "leaves": 6
+        },
+        "access": {
+          "selected": [
+            {
+              "request": "R0",
+              "org": "O1",
+              "optionId": "R0-A-0",
+              "asset": "A",
+              "operator": "P",
+              "start": 0,
+              "end": 2,
+              "gain": 300,
+              "spend": 270,
+              "fee": 200,
+              "travel": 20,
+              "staff": 30,
+              "coordination": 20
+            },
+            {
+              "request": "R2",
+              "org": "O2",
+              "optionId": "R2-A-2",
+              "asset": "A",
+              "operator": "P",
+              "start": 2,
+              "end": 4,
+              "gain": 50,
+              "spend": 270,
+              "fee": 200,
+              "travel": 20,
+              "staff": 30,
+              "coordination": 20
+            }
+          ],
+          "gain": 350,
+          "coverage": 250,
+          "overhead": 100,
+          "bookings": 2,
+          "orgs": [
+            "O1",
+            "O2"
+          ],
+          "orgCount": 2,
+          "ownerFees": 400,
+          "occupiedSlots": 4,
+          "serviceSlots": 2,
+          "key": "R0-A-0|~|R2-A-2",
+          "leaves": 6
+        }
+      }
+    },
+    {
+      "input": {
+        "id": "operator",
+        "regime": "fixture",
+        "slots": 8,
+        "assets": [
+          {
+            "id": "A",
+            "operator": "P",
+            "blocked": []
+          },
+          {
+            "id": "B",
+            "operator": "P",
+            "blocked": []
+          }
+        ],
+        "operators": [
+          {
+            "id": "P",
+            "blocked": []
+          }
+        ],
+        "requests": [
+          {
+            "id": "R0",
+            "org": "O1",
+            "optIn": true,
+            "fallbackEvidence": true,
+            "fallback": 370,
+            "duration": 1,
+            "earliest": 0,
+            "latest": 0,
+            "options": [
+              {
+                "id": "R0-A-0",
+                "asset": "A",
+                "start": 0,
+                "fee": 200,
+                "travel": 20,
+                "staff": 30,
+                "coordination": 20,
+                "minimum": 180,
+                "evidence": true
+              }
+            ]
+          },
+          {
+            "id": "R1",
+            "org": "O2",
+            "optIn": true,
+            "fallbackEvidence": true,
+            "fallback": 420,
+            "duration": 1,
+            "earliest": 0,
+            "latest": 0,
+            "options": [
+              {
+                "id": "R1-A-0",
+                "asset": "B",
+                "start": 0,
+                "fee": 200,
+                "travel": 20,
+                "staff": 30,
+                "coordination": 20,
+                "minimum": 180,
+                "evidence": true
+              }
+            ]
+          }
+        ],
+        "overhead": 100
+      },
+      "rejected": {
+        "consent": 0,
+        "fallbackEvidence": 0,
+        "optionEvidence": 0,
+        "ownerMinimum": 0,
+        "noGain": 0,
+        "time": 0,
+        "blocked": 0
+      },
+      "eligible": 2,
+      "result": {
+        "fcfs": {
+          "selected": [
+            {
+              "request": "R0",
+              "org": "O1",
+              "optionId": "R0-A-0",
+              "asset": "A",
+              "operator": "P",
+              "start": 0,
+              "end": 2,
+              "gain": 100,
+              "spend": 270,
+              "fee": 200,
+              "travel": 20,
+              "staff": 30,
+              "coordination": 20
+            }
+          ],
+          "gain": 100,
+          "coverage": 0,
+          "overhead": 100,
+          "bookings": 1,
+          "orgs": [
+            "O1"
+          ],
+          "orgCount": 1,
+          "ownerFees": 200,
+          "occupiedSlots": 2,
+          "serviceSlots": 1,
+          "key": "R0-A-0|~"
+        },
+        "money": {
+          "selected": [
+            {
+              "request": "R1",
+              "org": "O2",
+              "optionId": "R1-A-0",
+              "asset": "B",
+              "operator": "P",
+              "start": 0,
+              "end": 2,
+              "gain": 150,
+              "spend": 270,
+              "fee": 200,
+              "travel": 20,
+              "staff": 30,
+              "coordination": 20
+            }
+          ],
+          "gain": 150,
+          "coverage": 50,
+          "overhead": 100,
+          "bookings": 1,
+          "orgs": [
+            "O2"
+          ],
+          "orgCount": 1,
+          "ownerFees": 200,
+          "occupiedSlots": 2,
+          "serviceSlots": 1,
+          "key": "~|R1-A-0",
+          "leaves": 3
+        },
+        "access": {
+          "selected": [
+            {
+              "request": "R1",
+              "org": "O2",
+              "optionId": "R1-A-0",
+              "asset": "B",
+              "operator": "P",
+              "start": 0,
+              "end": 2,
+              "gain": 150,
+              "spend": 270,
+              "fee": 200,
+              "travel": 20,
+              "staff": 30,
+              "coordination": 20
+            }
+          ],
+          "gain": 150,
+          "coverage": 50,
+          "overhead": 100,
+          "bookings": 1,
+          "orgs": [
+            "O2"
+          ],
+          "orgCount": 1,
+          "ownerFees": 200,
+          "occupiedSlots": 2,
+          "serviceSlots": 1,
+          "key": "~|R1-A-0",
+          "leaves": 3
+        }
+      }
+    },
+    {
+      "input": {
+        "id": "turnaround",
+        "regime": "fixture",
+        "slots": 8,
+        "assets": [
+          {
+            "id": "A",
+            "operator": "P",
+            "blocked": []
+          },
+          {
+            "id": "B",
+            "operator": "P",
+            "blocked": []
+          }
+        ],
+        "operators": [
+          {
+            "id": "P",
+            "blocked": []
+          }
+        ],
+        "requests": [
+          {
+            "id": "R0",
+            "org": "O1",
+            "optIn": true,
+            "fallbackEvidence": true,
+            "fallback": 370,
+            "duration": 1,
+            "earliest": 0,
+            "latest": 0,
+            "options": [
+              {
+                "id": "R0-A-0",
+                "asset": "A",
+                "start": 0,
+                "fee": 200,
+                "travel": 20,
+                "staff": 30,
+                "coordination": 20,
+                "minimum": 180,
+                "evidence": true
+              }
+            ]
+          },
+          {
+            "id": "R1",
+            "org": "O2",
+            "optIn": true,
+            "fallbackEvidence": true,
+            "fallback": 380,
+            "duration": 1,
+            "earliest": 1,
+            "latest": 1,
+            "options": [
+              {
+                "id": "R1-A-1",
+                "asset": "A",
+                "start": 1,
+                "fee": 200,
+                "travel": 20,
+                "staff": 30,
+                "coordination": 20,
+                "minimum": 180,
+                "evidence": true
+              }
+            ]
+          }
+        ],
+        "overhead": 100
+      },
+      "rejected": {
+        "consent": 0,
+        "fallbackEvidence": 0,
+        "optionEvidence": 0,
+        "ownerMinimum": 0,
+        "noGain": 0,
+        "time": 0,
+        "blocked": 0
+      },
+      "eligible": 2,
+      "result": {
+        "fcfs": {
+          "selected": [
+            {
+              "request": "R0",
+              "org": "O1",
+              "optionId": "R0-A-0",
+              "asset": "A",
+              "operator": "P",
+              "start": 0,
+              "end": 2,
+              "gain": 100,
+              "spend": 270,
+              "fee": 200,
+              "travel": 20,
+              "staff": 30,
+              "coordination": 20
+            }
+          ],
+          "gain": 100,
+          "coverage": 0,
+          "overhead": 100,
+          "bookings": 1,
+          "orgs": [
+            "O1"
+          ],
+          "orgCount": 1,
+          "ownerFees": 200,
+          "occupiedSlots": 2,
+          "serviceSlots": 1,
+          "key": "R0-A-0|~"
+        },
+        "money": {
+          "selected": [
+            {
+              "request": "R1",
+              "org": "O2",
+              "optionId": "R1-A-1",
+              "asset": "A",
+              "operator": "P",
+              "start": 1,
+              "end": 3,
+              "gain": 110,
+              "spend": 270,
+              "fee": 200,
+              "travel": 20,
+              "staff": 30,
+              "coordination": 20
+            }
+          ],
+          "gain": 110,
+          "coverage": 10,
+          "overhead": 100,
+          "bookings": 1,
+          "orgs": [
+            "O2"
+          ],
+          "orgCount": 1,
+          "ownerFees": 200,
+          "occupiedSlots": 2,
+          "serviceSlots": 1,
+          "key": "~|R1-A-1",
+          "leaves": 3
+        },
+        "access": {
+          "selected": [
+            {
+              "request": "R1",
+              "org": "O2",
+              "optionId": "R1-A-1",
+              "asset": "A",
+              "operator": "P",
+              "start": 1,
+              "end": 3,
+              "gain": 110,
+              "spend": 270,
+              "fee": 200,
+              "travel": 20,
+              "staff": 30,
+              "coordination": 20
+            }
+          ],
+          "gain": 110,
+          "coverage": 10,
+          "overhead": 100,
+          "bookings": 1,
+          "orgs": [
+            "O2"
+          ],
+          "orgCount": 1,
+          "ownerFees": 200,
+          "occupiedSlots": 2,
+          "serviceSlots": 1,
+          "key": "~|R1-A-1",
+          "leaves": 3
+        }
+      }
+    },
+    {
+      "input": {
+        "id": "invalid",
+        "regime": "fixture",
+        "slots": 8,
+        "assets": [
+          {
+            "id": "A",
+            "operator": "P",
+            "blocked": [
+              2
+            ]
+          },
+          {
+            "id": "B",
+            "operator": "P",
+            "blocked": []
+          }
+        ],
+        "operators": [
+          {
+            "id": "P",
+            "blocked": []
+          }
+        ],
+        "requests": [
+          {
+            "id": "R0",
+            "org": "O1",
+            "optIn": false,
+            "fallbackEvidence": true,
+            "fallback": 370,
+            "duration": 1,
+            "earliest": 0,
+            "latest": 0,
+            "options": [
+              {
+                "id": "R0-A-0",
+                "asset": "A",
+                "start": 0,
+                "fee": 200,
+                "travel": 20,
+                "staff": 30,
+                "coordination": 20,
+                "minimum": 180,
+                "evidence": true
+              }
+            ]
+          },
+          {
+            "id": "R1",
+            "org": "O2",
+            "optIn": true,
+            "fallbackEvidence": false,
+            "fallback": 370,
+            "duration": 1,
+            "earliest": 0,
+            "latest": 0,
+            "options": [
+              {
+                "id": "R1-A-0",
+                "asset": "A",
+                "start": 0,
+                "fee": 200,
+                "travel": 20,
+                "staff": 30,
+                "coordination": 20,
+                "minimum": 180,
+                "evidence": true
+              }
+            ]
+          },
+          {
+            "id": "R2",
+            "org": "O2",
+            "optIn": true,
+            "fallbackEvidence": true,
+            "fallback": 370,
+            "duration": 1,
+            "earliest": 0,
+            "latest": 0,
+            "options": [
+              {
+                "id": "R2-A-0",
+                "asset": "A",
+                "start": 0,
+                "fee": 200,
+                "travel": 20,
+                "staff": 30,
+                "coordination": 20,
+                "minimum": 180,
+                "evidence": false
+              }
+            ]
+          },
+          {
+            "id": "R3",
+            "org": "O3",
+            "optIn": true,
+            "fallbackEvidence": true,
+            "fallback": 370,
+            "duration": 1,
+            "earliest": 0,
+            "latest": 0,
+            "options": [
+              {
+                "id": "R3-A-0",
+                "asset": "A",
+                "start": 0,
+                "fee": 200,
+                "travel": 20,
+                "staff": 30,
+                "coordination": 20,
+                "minimum": 300,
+                "evidence": true
+              }
+            ]
+          },
+          {
+            "id": "R4",
+            "org": "O3",
+            "optIn": true,
+            "fallbackEvidence": true,
+            "fallback": 270,
+            "duration": 1,
+            "earliest": 0,
+            "latest": 0,
+            "options": [
+              {
+                "id": "R4-A-0",
+                "asset": "A",
+                "start": 0,
+                "fee": 200,
+                "travel": 20,
+                "staff": 30,
+                "coordination": 20,
+                "minimum": 180,
+                "evidence": true
+              }
+            ]
+          },
+          {
+            "id": "R5",
+            "org": "O4",
+            "optIn": true,
+            "fallbackEvidence": true,
+            "fallback": 370,
+            "duration": 1,
+            "earliest": 2,
+            "latest": 2,
+            "options": [
+              {
+                "id": "R5-A-2",
+                "asset": "A",
+                "start": 2,
+                "fee": 200,
+                "travel": 20,
+                "staff": 30,
+                "coordination": 20,
+                "minimum": 180,
+                "evidence": true
+              }
+            ]
+          }
+        ],
+        "overhead": 100
+      },
+      "rejected": {
+        "consent": 1,
+        "fallbackEvidence": 1,
+        "optionEvidence": 1,
+        "ownerMinimum": 1,
+        "noGain": 1,
+        "time": 0,
+        "blocked": 1
+      },
+      "eligible": 0,
+      "result": {
+        "fcfs": {
+          "selected": [],
+          "gain": 0,
+          "coverage": 0,
+          "overhead": 0,
+          "bookings": 0,
+          "orgs": [],
+          "orgCount": 0,
+          "ownerFees": 0,
+          "occupiedSlots": 0,
+          "serviceSlots": 0,
+          "key": "~|~|~|~|~|~"
+        },
+        "money": {
+          "selected": [],
+          "gain": 0,
+          "coverage": 0,
+          "overhead": 0,
+          "bookings": 0,
+          "orgs": [],
+          "orgCount": 0,
+          "ownerFees": 0,
+          "occupiedSlots": 0,
+          "serviceSlots": 0,
+          "key": "~|~|~|~|~|~",
+          "leaves": 1
+        },
+        "access": {
+          "selected": [],
+          "gain": 0,
+          "coverage": 0,
+          "overhead": 0,
+          "bookings": 0,
+          "orgs": [],
+          "orgCount": 0,
+          "ownerFees": 0,
+          "occupiedSlots": 0,
+          "serviceSlots": 0,
+          "key": "~|~|~|~|~|~",
+          "leaves": 1
+        }
+      }
+    },
+    {
+      "input": {
+        "id": "tie",
+        "regime": "fixture",
+        "slots": 8,
+        "assets": [
+          {
+            "id": "A",
+            "operator": "P",
+            "blocked": []
+          },
+          {
+            "id": "B",
+            "operator": "P",
+            "blocked": []
+          }
+        ],
+        "operators": [
+          {
+            "id": "P",
+            "blocked": []
+          }
+        ],
+        "requests": [
+          {
+            "id": "R0",
+            "org": "O1",
+            "optIn": true,
+            "fallbackEvidence": true,
+            "fallback": 370,
+            "duration": 1,
+            "earliest": 0,
+            "latest": 0,
+            "options": [
+              {
+                "id": "R0-A-0",
+                "asset": "A",
+                "start": 0,
+                "fee": 200,
+                "travel": 20,
+                "staff": 30,
+                "coordination": 20,
+                "minimum": 180,
+                "evidence": true
+              },
+              {
+                "id": "AAA",
+                "asset": "B",
+                "start": 0,
+                "fee": 200,
+                "travel": 20,
+                "staff": 30,
+                "coordination": 20,
+                "minimum": 180,
+                "evidence": true
+              }
+            ]
+          }
+        ],
+        "overhead": 100
+      },
+      "rejected": {
+        "consent": 0,
+        "fallbackEvidence": 0,
+        "optionEvidence": 0,
+        "ownerMinimum": 0,
+        "noGain": 0,
+        "time": 0,
+        "blocked": 0
+      },
+      "eligible": 2,
+      "result": {
+        "fcfs": {
+          "selected": [
+            {
+              "request": "R0",
+              "org": "O1",
+              "optionId": "AAA",
+              "asset": "B",
+              "operator": "P",
+              "start": 0,
+              "end": 2,
+              "gain": 100,
+              "spend": 270,
+              "fee": 200,
+              "travel": 20,
+              "staff": 30,
+              "coordination": 20
+            }
+          ],
+          "gain": 100,
+          "coverage": 0,
+          "overhead": 100,
+          "bookings": 1,
+          "orgs": [
+            "O1"
+          ],
+          "orgCount": 1,
+          "ownerFees": 200,
+          "occupiedSlots": 2,
+          "serviceSlots": 1,
+          "key": "AAA"
+        },
+        "money": {
+          "selected": [
+            {
+              "request": "R0",
+              "org": "O1",
+              "optionId": "AAA",
+              "asset": "B",
+              "operator": "P",
+              "start": 0,
+              "end": 2,
+              "gain": 100,
+              "spend": 270,
+              "fee": 200,
+              "travel": 20,
+              "staff": 30,
+              "coordination": 20
+            }
+          ],
+          "gain": 100,
+          "coverage": 0,
+          "overhead": 100,
+          "bookings": 1,
+          "orgs": [
+            "O1"
+          ],
+          "orgCount": 1,
+          "ownerFees": 200,
+          "occupiedSlots": 2,
+          "serviceSlots": 1,
+          "key": "AAA",
+          "leaves": 3
+        },
+        "access": {
+          "selected": [
+            {
+              "request": "R0",
+              "org": "O1",
+              "optionId": "AAA",
+              "asset": "B",
+              "operator": "P",
+              "start": 0,
+              "end": 2,
+              "gain": 100,
+              "spend": 270,
+              "fee": 200,
+              "travel": 20,
+              "staff": 30,
+              "coordination": 20
+            }
+          ],
+          "gain": 100,
+          "coverage": 0,
+          "overhead": 100,
+          "bookings": 1,
+          "orgs": [
+            "O1"
+          ],
+          "orgCount": 1,
+          "ownerFees": 200,
+          "occupiedSlots": 2,
+          "serviceSlots": 1,
+          "key": "AAA",
+          "leaves": 3
+        }
+      }
+    }
+  ],
+  "deterministicReplay": true
+}
