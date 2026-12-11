@@ -1,0 +1,15 @@
+{
+  "scenario_id": "global_illustration_v1",
+  "input_status": "illustrative_assumptions_not_observations",
+  "regions": [
+    {
+      "id": "world_illustration",
+      "population": 8300000000,
+      "floor_m2_per_person": 30,
+      "final_energy_gj_per_person_year": 40,
+      "material_tonnes_per_person_year": 5,
+      "household_water_l_per_person_day": 100,
+      "motorized_passenger_km_per_person_year": 10000
+    }
+  ]
+}

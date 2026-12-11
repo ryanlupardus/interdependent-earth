@@ -1,0 +1,28 @@
+{
+  "days_per_model_year": 365,
+  "feasibility_status": "not_assessed",
+  "input_status": "illustrative_assumptions_not_observations",
+  "population": 8300000000,
+  "regions": [
+    {
+      "id": "world_illustration",
+      "illustrative_cap_comparisons": {},
+      "population": 8300000000,
+      "requirements": {
+        "annual_direct_household_water_m3": 302950000000.0,
+        "annual_final_energy_gj": 332000000000,
+        "annual_material_footprint_tonnes": 41500000000,
+        "annual_motorized_passenger_km": 83000000000000,
+        "floor_stock_m2": 249000000000
+      }
+    }
+  ],
+  "scenario_id": "global_illustration_v1",
+  "totals": {
+    "annual_direct_household_water_m3": 302950000000.0,
+    "annual_final_energy_gj": 332000000000,
+    "annual_material_footprint_tonnes": 41500000000,
+    "annual_motorized_passenger_km": 83000000000000,
+    "floor_stock_m2": 249000000000
+  }
+}

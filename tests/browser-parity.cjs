@@ -1,0 +1,17 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const {spawnSync} = require('node:child_process');
+const {calculate} = require('../docs/calculator.js');
+const root = path.resolve(__dirname,'..');
+const scenario = JSON.parse(fs.readFileSync(path.join(root,'scenarios/global_illustration.json'),'utf8'));
+const r = scenario.regions[0];
+const input = {population:r.population,floor:r.floor_m2_per_person,energy:r.final_energy_gj_per_person_year,materials:r.material_tonnes_per_person_year,water:r.household_water_l_per_person_day,travel:r.motorized_passenger_km_per_person_year};
+const retained = JSON.parse(fs.readFileSync(path.join(root,'results/global_illustration.json'),'utf8'));
+assert.deepEqual(calculate(input),retained.totals);
+const cli = spawnSync('python',['-m','iei','scenarios/global_illustration.json'],{cwd:root,encoding:'utf8'});
+assert.equal(cli.status,0,cli.stderr);
+assert.deepEqual(calculate(input),JSON.parse(cli.stdout).totals);
+assert.equal(calculate({...input,population:1000}).annual_direct_household_water_m3,36500);
+for (const invalid of [{...input,population:0},{...input,population:1.5},{...input,water:-1},{...input,energy:Infinity},{...input,travel:NaN},{...input,floor:1e308}]) assert.throws(()=>calculate(invalid));
+console.log('Browser arithmetic: 9 assertions passed (including live Python parity).');

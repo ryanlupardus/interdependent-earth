@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this starter research software if used; it is not a validated global feasibility model."
+title: "Interdependent Earth Initiative: Earth Ledger"
+type: software
+authors:
+  - name: "Vajraya Labs"
+version: 0.1.0
+abstract: "Illustrative physical resource accounting and research framework for universal material access."
