@@ -1,0 +1,26 @@
+# VITA-004 — Field protocol discussion draft
+NOT AN AUTHORIZED STUDY OR RECRUITMENT MATERIAL. Supersede with host-approved and independently reviewed protocol if warranted.
+
+## Practical question
+Does an existing, host-selected noncritical shared-resource or repair-booking process become less burdensome after ordinary coordination is simplified, and do affected people gain control of the time saved? Do not create a community activity merely to collect a metric. Preserve ability to choose no activity. This complements rather than replaces [IP-009](../../interdependent-prosperity/IP-009/FEASIBILITY.md), including its budget, consent, comparative quality, payment, and legal/ethics gates.
+
+## Stages
+G0: No participant contact before appropriate authority, host invitation, founder work/role and funding review. Ask authorized willing host which existing workflow is problematic. Stop if there is no meaningful need, or an existing method solves it.
+G1: Host selects noncritical recurring task; map all affected workers and users, existing service quality and fallback. Agree scope, participant permissions, compensation for research burden, data control, exit, grievance, costs, meaningful tolerances and reviewer. Consent separately for voluntary time report, no conditions on service. Do not involve minors or essential services.
+G2: Observe existing practice without changing it, for host-defined representative cycles (existing IP-009 suggests 4–8 weeks). Log ordinary service evidence and paid/unpaid operating/research labor. Identify comparable windows prospectively, not after outcomes are known. Establish whether window report is understandable, low burden and valid in local language.
+G3: Paired shadow comparison with same information and existing workflow/spreadsheet. Count actual human time, preparation, errors, review, costs, service quality and fallback. A shadow time reduction is technical capacity only, never actual returned time.
+G4: Only if separate operational approval granted, preserve ordinary service/pay and release saved time for those who want it. Host and worker agree how additional work will be avoided and how duties will remain covered. Optional accessible participation opportunities may be offered without payment contingent on attendance; no participation quotas. Compare before/after matched periods and assess displacement in the wider cycle. Do not withhold assistance to test disengagement. Use existing IP-017 exit tests in tabletop mode, no deliberate essential interruption.
+G5: Independent review, participant-led discussion of benefits/harms, preserve negative results. A small pilot establishes acceptability/feasibility only. A later causal study requires sufficiently many independent units, power based on pilot variability, consented assignment, interference/spillover evaluation, attrition/denominator rules and preregistration. Consider equal-cost unrestricted assistance vs time-release support vs time-release plus optional accessible opportunities; ordinary support remains available. Do not introduce a token.
+
+## Optional minimal report (draft, local custody only)
+A matched window of agreed duration W minutes, disclosed before observation. If you freely choose to answer:
+1. Of those W minutes, approximately how many could you decide how to use, without having to remain available or risking your pay, needed services or rights? [0..W / unsure / prefer not to answer]
+2. What was the longest uninterrupted period of such time? [0..W / unsure / prefer not to answer]
+3. Was necessary work moved to another time or person? [yes/no/unsure/prefer not to answer]. If yes, optional broad description with no identifying details.
+4. Were pay, necessary services, workload, and ability to decline preserved? Separate questions for each; allow unsure/decline.
+Optional participant-defined reflection: Did the change make something you wanted to do easier? No description of what that was required. No tracking of leisure, consciousness, relationships, location, digital behavior, religious practice or personal worth.
+
+Use local codes only with consent; prefer aggregate reporting under independent review, no raw human records in public GitHub or unauthorized AI. No disclosure of small identifiable groups; retain uncertainty if safe aggregation impossible. Agree short retention/deletion schedule locally. Never reward answers, observed control time or participation rates. Compensate agreed research effort fairly regardless of answer or refusal.
+
+## Review gate
+Separate (a) equivalent delivered service, (b) all actual costs and fair compensation, (c) technical hours saved, (d) reported control in comparable windows, (e) workload displacement across roles and over the full cycle, (f) optional access and participant-described barriers, (g) grievance/exit. No composite score. Do not claim confirmed net release where comparability, income, service, distribution or missingness is unresolved. A lower bound above zero is not causal proof; review harm and quality separately even with positive group means. Stop/revise for new burdens, coerced participation, privacy or safety concerns, unaffordable recurring costs, no host permission, or superior simpler alternative. No loss of ordinary services on refusal/withdrawal.

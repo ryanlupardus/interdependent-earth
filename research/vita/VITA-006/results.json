@@ -1,0 +1,4541 @@
+{
+  "status": "SYNTHETIC_ACCOUNTING_FRONTIER",
+  "N": 100,
+  "issue": 10,
+  "P": 1000,
+  "initial": [
+    {
+      "grant": 0,
+      "floor": 6,
+      "loss": 0,
+      "redeem": 25,
+      "available": 1000,
+      "claim": 150,
+      "needed": 150,
+      "max_project": 850,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 1000,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 800,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 600,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 400,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 6,
+      "loss": 0,
+      "redeem": 50,
+      "available": 1000,
+      "claim": 300,
+      "needed": 300,
+      "max_project": 700,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 1000,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 800,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 600,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 400,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 6,
+      "loss": 0,
+      "redeem": 100,
+      "available": 1000,
+      "claim": 600,
+      "needed": 600,
+      "max_project": 400,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 1000,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 800,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 600,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 400,
+          "claim": 600,
+          "shortfall": 200,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 6,
+      "loss": 10,
+      "redeem": 25,
+      "available": 1000,
+      "claim": 150,
+      "needed": 167,
+      "max_project": 833,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 900,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 720,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 540,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 360,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 6,
+      "loss": 10,
+      "redeem": 50,
+      "available": 1000,
+      "claim": 300,
+      "needed": 334,
+      "max_project": 666,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 900,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 720,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 540,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 360,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 6,
+      "loss": 10,
+      "redeem": 100,
+      "available": 1000,
+      "claim": 600,
+      "needed": 667,
+      "max_project": 333,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 900,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 720,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 540,
+          "claim": 600,
+          "shortfall": 60,
+          "passes": false
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 360,
+          "claim": 600,
+          "shortfall": 240,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 6,
+      "loss": 25,
+      "redeem": 25,
+      "available": 1000,
+      "claim": 150,
+      "needed": 200,
+      "max_project": 800,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 750,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 600,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 450,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 300,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 6,
+      "loss": 25,
+      "redeem": 50,
+      "available": 1000,
+      "claim": 300,
+      "needed": 400,
+      "max_project": 600,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 750,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 600,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 450,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 300,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 6,
+      "loss": 25,
+      "redeem": 100,
+      "available": 1000,
+      "claim": 600,
+      "needed": 800,
+      "max_project": 200,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 750,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 600,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 450,
+          "claim": 600,
+          "shortfall": 150,
+          "passes": false
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 300,
+          "claim": 600,
+          "shortfall": 300,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 8,
+      "loss": 0,
+      "redeem": 25,
+      "available": 1000,
+      "claim": 200,
+      "needed": 200,
+      "max_project": 800,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 1000,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 800,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 600,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 400,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 8,
+      "loss": 0,
+      "redeem": 50,
+      "available": 1000,
+      "claim": 400,
+      "needed": 400,
+      "max_project": 600,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 1000,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 800,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 600,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 400,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 8,
+      "loss": 0,
+      "redeem": 100,
+      "available": 1000,
+      "claim": 800,
+      "needed": 800,
+      "max_project": 200,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 1000,
+          "claim": 800,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 800,
+          "claim": 800,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 600,
+          "claim": 800,
+          "shortfall": 200,
+          "passes": false
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 400,
+          "claim": 800,
+          "shortfall": 400,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 8,
+      "loss": 10,
+      "redeem": 25,
+      "available": 1000,
+      "claim": 200,
+      "needed": 223,
+      "max_project": 777,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 900,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 720,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 540,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 360,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 8,
+      "loss": 10,
+      "redeem": 50,
+      "available": 1000,
+      "claim": 400,
+      "needed": 445,
+      "max_project": 555,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 900,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 720,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 540,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 360,
+          "claim": 400,
+          "shortfall": 40,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 8,
+      "loss": 10,
+      "redeem": 100,
+      "available": 1000,
+      "claim": 800,
+      "needed": 889,
+      "max_project": 111,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 900,
+          "claim": 800,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 720,
+          "claim": 800,
+          "shortfall": 80,
+          "passes": false
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 540,
+          "claim": 800,
+          "shortfall": 260,
+          "passes": false
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 360,
+          "claim": 800,
+          "shortfall": 440,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 8,
+      "loss": 25,
+      "redeem": 25,
+      "available": 1000,
+      "claim": 200,
+      "needed": 267,
+      "max_project": 733,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 750,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 600,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 450,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 300,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 8,
+      "loss": 25,
+      "redeem": 50,
+      "available": 1000,
+      "claim": 400,
+      "needed": 534,
+      "max_project": 466,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 750,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 600,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 450,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 300,
+          "claim": 400,
+          "shortfall": 100,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 8,
+      "loss": 25,
+      "redeem": 100,
+      "available": 1000,
+      "claim": 800,
+      "needed": 1067,
+      "max_project": null,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 750,
+          "claim": 800,
+          "shortfall": 50,
+          "passes": false
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 600,
+          "claim": 800,
+          "shortfall": 200,
+          "passes": false
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 450,
+          "claim": 800,
+          "shortfall": 350,
+          "passes": false
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 300,
+          "claim": 800,
+          "shortfall": 500,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 10,
+      "loss": 0,
+      "redeem": 25,
+      "available": 1000,
+      "claim": 250,
+      "needed": 250,
+      "max_project": 750,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 1000,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 800,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 600,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 400,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 10,
+      "loss": 0,
+      "redeem": 50,
+      "available": 1000,
+      "claim": 500,
+      "needed": 500,
+      "max_project": 500,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 1000,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 800,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 600,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 400,
+          "claim": 500,
+          "shortfall": 100,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 10,
+      "loss": 0,
+      "redeem": 100,
+      "available": 1000,
+      "claim": 1000,
+      "needed": 1000,
+      "max_project": 0,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 1000,
+          "claim": 1000,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 800,
+          "claim": 1000,
+          "shortfall": 200,
+          "passes": false
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 600,
+          "claim": 1000,
+          "shortfall": 400,
+          "passes": false
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 400,
+          "claim": 1000,
+          "shortfall": 600,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 10,
+      "loss": 10,
+      "redeem": 25,
+      "available": 1000,
+      "claim": 250,
+      "needed": 278,
+      "max_project": 722,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 900,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 720,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 540,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 360,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 10,
+      "loss": 10,
+      "redeem": 50,
+      "available": 1000,
+      "claim": 500,
+      "needed": 556,
+      "max_project": 444,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 900,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 720,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 540,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 360,
+          "claim": 500,
+          "shortfall": 140,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 10,
+      "loss": 10,
+      "redeem": 100,
+      "available": 1000,
+      "claim": 1000,
+      "needed": 1112,
+      "max_project": null,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 900,
+          "claim": 1000,
+          "shortfall": 100,
+          "passes": false
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 720,
+          "claim": 1000,
+          "shortfall": 280,
+          "passes": false
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 540,
+          "claim": 1000,
+          "shortfall": 460,
+          "passes": false
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 360,
+          "claim": 1000,
+          "shortfall": 640,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 10,
+      "loss": 25,
+      "redeem": 25,
+      "available": 1000,
+      "claim": 250,
+      "needed": 334,
+      "max_project": 666,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 750,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 600,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 450,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 300,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 10,
+      "loss": 25,
+      "redeem": 50,
+      "available": 1000,
+      "claim": 500,
+      "needed": 667,
+      "max_project": 333,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 750,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 600,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 450,
+          "claim": 500,
+          "shortfall": 50,
+          "passes": false
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 300,
+          "claim": 500,
+          "shortfall": 200,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 0,
+      "floor": 10,
+      "loss": 25,
+      "redeem": 100,
+      "available": 1000,
+      "claim": 1000,
+      "needed": 1334,
+      "max_project": null,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1000,
+          "post": 750,
+          "claim": 1000,
+          "shortfall": 250,
+          "passes": false
+        },
+        {
+          "project": 200,
+          "reserve": 800,
+          "post": 600,
+          "claim": 1000,
+          "shortfall": 400,
+          "passes": false
+        },
+        {
+          "project": 400,
+          "reserve": 600,
+          "post": 450,
+          "claim": 1000,
+          "shortfall": 550,
+          "passes": false
+        },
+        {
+          "project": 600,
+          "reserve": 400,
+          "post": 300,
+          "claim": 1000,
+          "shortfall": 700,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 6,
+      "loss": 0,
+      "redeem": 25,
+      "available": 1200,
+      "claim": 150,
+      "needed": 150,
+      "max_project": 1050,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 1200,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 1000,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 800,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 600,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 6,
+      "loss": 0,
+      "redeem": 50,
+      "available": 1200,
+      "claim": 300,
+      "needed": 300,
+      "max_project": 900,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 1200,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 1000,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 800,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 600,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 6,
+      "loss": 0,
+      "redeem": 100,
+      "available": 1200,
+      "claim": 600,
+      "needed": 600,
+      "max_project": 600,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 1200,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 1000,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 800,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 600,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 6,
+      "loss": 10,
+      "redeem": 25,
+      "available": 1200,
+      "claim": 150,
+      "needed": 167,
+      "max_project": 1033,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 1080,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 900,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 720,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 540,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 6,
+      "loss": 10,
+      "redeem": 50,
+      "available": 1200,
+      "claim": 300,
+      "needed": 334,
+      "max_project": 866,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 1080,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 900,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 720,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 540,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 6,
+      "loss": 10,
+      "redeem": 100,
+      "available": 1200,
+      "claim": 600,
+      "needed": 667,
+      "max_project": 533,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 1080,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 900,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 720,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 540,
+          "claim": 600,
+          "shortfall": 60,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 6,
+      "loss": 25,
+      "redeem": 25,
+      "available": 1200,
+      "claim": 150,
+      "needed": 200,
+      "max_project": 1000,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 900,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 750,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 600,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 450,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 6,
+      "loss": 25,
+      "redeem": 50,
+      "available": 1200,
+      "claim": 300,
+      "needed": 400,
+      "max_project": 800,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 900,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 750,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 600,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 450,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 6,
+      "loss": 25,
+      "redeem": 100,
+      "available": 1200,
+      "claim": 600,
+      "needed": 800,
+      "max_project": 400,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 900,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 750,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 600,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 450,
+          "claim": 600,
+          "shortfall": 150,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 8,
+      "loss": 0,
+      "redeem": 25,
+      "available": 1200,
+      "claim": 200,
+      "needed": 200,
+      "max_project": 1000,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 1200,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 1000,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 800,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 600,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 8,
+      "loss": 0,
+      "redeem": 50,
+      "available": 1200,
+      "claim": 400,
+      "needed": 400,
+      "max_project": 800,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 1200,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 1000,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 800,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 600,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 8,
+      "loss": 0,
+      "redeem": 100,
+      "available": 1200,
+      "claim": 800,
+      "needed": 800,
+      "max_project": 400,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 1200,
+          "claim": 800,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 1000,
+          "claim": 800,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 800,
+          "claim": 800,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 600,
+          "claim": 800,
+          "shortfall": 200,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 8,
+      "loss": 10,
+      "redeem": 25,
+      "available": 1200,
+      "claim": 200,
+      "needed": 223,
+      "max_project": 977,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 1080,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 900,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 720,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 540,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 8,
+      "loss": 10,
+      "redeem": 50,
+      "available": 1200,
+      "claim": 400,
+      "needed": 445,
+      "max_project": 755,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 1080,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 900,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 720,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 540,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 8,
+      "loss": 10,
+      "redeem": 100,
+      "available": 1200,
+      "claim": 800,
+      "needed": 889,
+      "max_project": 311,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 1080,
+          "claim": 800,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 900,
+          "claim": 800,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 720,
+          "claim": 800,
+          "shortfall": 80,
+          "passes": false
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 540,
+          "claim": 800,
+          "shortfall": 260,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 8,
+      "loss": 25,
+      "redeem": 25,
+      "available": 1200,
+      "claim": 200,
+      "needed": 267,
+      "max_project": 933,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 900,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 750,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 600,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 450,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 8,
+      "loss": 25,
+      "redeem": 50,
+      "available": 1200,
+      "claim": 400,
+      "needed": 534,
+      "max_project": 666,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 900,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 750,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 600,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 450,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 8,
+      "loss": 25,
+      "redeem": 100,
+      "available": 1200,
+      "claim": 800,
+      "needed": 1067,
+      "max_project": 133,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 900,
+          "claim": 800,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 750,
+          "claim": 800,
+          "shortfall": 50,
+          "passes": false
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 600,
+          "claim": 800,
+          "shortfall": 200,
+          "passes": false
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 450,
+          "claim": 800,
+          "shortfall": 350,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 10,
+      "loss": 0,
+      "redeem": 25,
+      "available": 1200,
+      "claim": 250,
+      "needed": 250,
+      "max_project": 950,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 1200,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 1000,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 800,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 600,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 10,
+      "loss": 0,
+      "redeem": 50,
+      "available": 1200,
+      "claim": 500,
+      "needed": 500,
+      "max_project": 700,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 1200,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 1000,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 800,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 600,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 10,
+      "loss": 0,
+      "redeem": 100,
+      "available": 1200,
+      "claim": 1000,
+      "needed": 1000,
+      "max_project": 200,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 1200,
+          "claim": 1000,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 1000,
+          "claim": 1000,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 800,
+          "claim": 1000,
+          "shortfall": 200,
+          "passes": false
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 600,
+          "claim": 1000,
+          "shortfall": 400,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 10,
+      "loss": 10,
+      "redeem": 25,
+      "available": 1200,
+      "claim": 250,
+      "needed": 278,
+      "max_project": 922,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 1080,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 900,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 720,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 540,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 10,
+      "loss": 10,
+      "redeem": 50,
+      "available": 1200,
+      "claim": 500,
+      "needed": 556,
+      "max_project": 644,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 1080,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 900,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 720,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 540,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 10,
+      "loss": 10,
+      "redeem": 100,
+      "available": 1200,
+      "claim": 1000,
+      "needed": 1112,
+      "max_project": 88,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 1080,
+          "claim": 1000,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 900,
+          "claim": 1000,
+          "shortfall": 100,
+          "passes": false
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 720,
+          "claim": 1000,
+          "shortfall": 280,
+          "passes": false
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 540,
+          "claim": 1000,
+          "shortfall": 460,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 10,
+      "loss": 25,
+      "redeem": 25,
+      "available": 1200,
+      "claim": 250,
+      "needed": 334,
+      "max_project": 866,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 900,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 750,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 600,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 450,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 10,
+      "loss": 25,
+      "redeem": 50,
+      "available": 1200,
+      "claim": 500,
+      "needed": 667,
+      "max_project": 533,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 900,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 750,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 600,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 450,
+          "claim": 500,
+          "shortfall": 50,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 200,
+      "floor": 10,
+      "loss": 25,
+      "redeem": 100,
+      "available": 1200,
+      "claim": 1000,
+      "needed": 1334,
+      "max_project": null,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1200,
+          "post": 900,
+          "claim": 1000,
+          "shortfall": 100,
+          "passes": false
+        },
+        {
+          "project": 200,
+          "reserve": 1000,
+          "post": 750,
+          "claim": 1000,
+          "shortfall": 250,
+          "passes": false
+        },
+        {
+          "project": 400,
+          "reserve": 800,
+          "post": 600,
+          "claim": 1000,
+          "shortfall": 400,
+          "passes": false
+        },
+        {
+          "project": 600,
+          "reserve": 600,
+          "post": 450,
+          "claim": 1000,
+          "shortfall": 550,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 6,
+      "loss": 0,
+      "redeem": 25,
+      "available": 1500,
+      "claim": 150,
+      "needed": 150,
+      "max_project": 1350,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1500,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 1300,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 1100,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 900,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 6,
+      "loss": 0,
+      "redeem": 50,
+      "available": 1500,
+      "claim": 300,
+      "needed": 300,
+      "max_project": 1200,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1500,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 1300,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 1100,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 900,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 6,
+      "loss": 0,
+      "redeem": 100,
+      "available": 1500,
+      "claim": 600,
+      "needed": 600,
+      "max_project": 900,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1500,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 1300,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 1100,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 900,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 6,
+      "loss": 10,
+      "redeem": 25,
+      "available": 1500,
+      "claim": 150,
+      "needed": 167,
+      "max_project": 1333,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1350,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 1170,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 990,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 810,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 6,
+      "loss": 10,
+      "redeem": 50,
+      "available": 1500,
+      "claim": 300,
+      "needed": 334,
+      "max_project": 1166,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1350,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 1170,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 990,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 810,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 6,
+      "loss": 10,
+      "redeem": 100,
+      "available": 1500,
+      "claim": 600,
+      "needed": 667,
+      "max_project": 833,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1350,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 1170,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 990,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 810,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 6,
+      "loss": 25,
+      "redeem": 25,
+      "available": 1500,
+      "claim": 150,
+      "needed": 200,
+      "max_project": 1300,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1125,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 975,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 825,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 675,
+          "claim": 150,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 6,
+      "loss": 25,
+      "redeem": 50,
+      "available": 1500,
+      "claim": 300,
+      "needed": 400,
+      "max_project": 1100,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1125,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 975,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 825,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 675,
+          "claim": 300,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 6,
+      "loss": 25,
+      "redeem": 100,
+      "available": 1500,
+      "claim": 600,
+      "needed": 800,
+      "max_project": 700,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1125,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 975,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 825,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 675,
+          "claim": 600,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 8,
+      "loss": 0,
+      "redeem": 25,
+      "available": 1500,
+      "claim": 200,
+      "needed": 200,
+      "max_project": 1300,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1500,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 1300,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 1100,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 900,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 8,
+      "loss": 0,
+      "redeem": 50,
+      "available": 1500,
+      "claim": 400,
+      "needed": 400,
+      "max_project": 1100,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1500,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 1300,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 1100,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 900,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 8,
+      "loss": 0,
+      "redeem": 100,
+      "available": 1500,
+      "claim": 800,
+      "needed": 800,
+      "max_project": 700,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1500,
+          "claim": 800,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 1300,
+          "claim": 800,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 1100,
+          "claim": 800,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 900,
+          "claim": 800,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 8,
+      "loss": 10,
+      "redeem": 25,
+      "available": 1500,
+      "claim": 200,
+      "needed": 223,
+      "max_project": 1277,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1350,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 1170,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 990,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 810,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 8,
+      "loss": 10,
+      "redeem": 50,
+      "available": 1500,
+      "claim": 400,
+      "needed": 445,
+      "max_project": 1055,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1350,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 1170,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 990,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 810,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 8,
+      "loss": 10,
+      "redeem": 100,
+      "available": 1500,
+      "claim": 800,
+      "needed": 889,
+      "max_project": 611,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1350,
+          "claim": 800,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 1170,
+          "claim": 800,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 990,
+          "claim": 800,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 810,
+          "claim": 800,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 8,
+      "loss": 25,
+      "redeem": 25,
+      "available": 1500,
+      "claim": 200,
+      "needed": 267,
+      "max_project": 1233,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1125,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 975,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 825,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 675,
+          "claim": 200,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 8,
+      "loss": 25,
+      "redeem": 50,
+      "available": 1500,
+      "claim": 400,
+      "needed": 534,
+      "max_project": 966,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1125,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 975,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 825,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 675,
+          "claim": 400,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 8,
+      "loss": 25,
+      "redeem": 100,
+      "available": 1500,
+      "claim": 800,
+      "needed": 1067,
+      "max_project": 433,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1125,
+          "claim": 800,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 975,
+          "claim": 800,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 825,
+          "claim": 800,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 675,
+          "claim": 800,
+          "shortfall": 125,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 10,
+      "loss": 0,
+      "redeem": 25,
+      "available": 1500,
+      "claim": 250,
+      "needed": 250,
+      "max_project": 1250,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1500,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 1300,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 1100,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 900,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 10,
+      "loss": 0,
+      "redeem": 50,
+      "available": 1500,
+      "claim": 500,
+      "needed": 500,
+      "max_project": 1000,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1500,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 1300,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 1100,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 900,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 10,
+      "loss": 0,
+      "redeem": 100,
+      "available": 1500,
+      "claim": 1000,
+      "needed": 1000,
+      "max_project": 500,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1500,
+          "claim": 1000,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 1300,
+          "claim": 1000,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 1100,
+          "claim": 1000,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 900,
+          "claim": 1000,
+          "shortfall": 100,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 10,
+      "loss": 10,
+      "redeem": 25,
+      "available": 1500,
+      "claim": 250,
+      "needed": 278,
+      "max_project": 1222,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1350,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 1170,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 990,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 810,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 10,
+      "loss": 10,
+      "redeem": 50,
+      "available": 1500,
+      "claim": 500,
+      "needed": 556,
+      "max_project": 944,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1350,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 1170,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 990,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 810,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 10,
+      "loss": 10,
+      "redeem": 100,
+      "available": 1500,
+      "claim": 1000,
+      "needed": 1112,
+      "max_project": 388,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1350,
+          "claim": 1000,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 1170,
+          "claim": 1000,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 990,
+          "claim": 1000,
+          "shortfall": 10,
+          "passes": false
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 810,
+          "claim": 1000,
+          "shortfall": 190,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 10,
+      "loss": 25,
+      "redeem": 25,
+      "available": 1500,
+      "claim": 250,
+      "needed": 334,
+      "max_project": 1166,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1125,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 975,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 825,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 675,
+          "claim": 250,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 10,
+      "loss": 25,
+      "redeem": 50,
+      "available": 1500,
+      "claim": 500,
+      "needed": 667,
+      "max_project": 833,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1125,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 975,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 825,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 675,
+          "claim": 500,
+          "shortfall": 0,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "grant": 500,
+      "floor": 10,
+      "loss": 25,
+      "redeem": 100,
+      "available": 1500,
+      "claim": 1000,
+      "needed": 1334,
+      "max_project": 166,
+      "sample": [
+        {
+          "project": 0,
+          "reserve": 1500,
+          "post": 1125,
+          "claim": 1000,
+          "shortfall": 0,
+          "passes": true
+        },
+        {
+          "project": 200,
+          "reserve": 1300,
+          "post": 975,
+          "claim": 1000,
+          "shortfall": 25,
+          "passes": false
+        },
+        {
+          "project": 400,
+          "reserve": 1100,
+          "post": 825,
+          "claim": 1000,
+          "shortfall": 175,
+          "passes": false
+        },
+        {
+          "project": 600,
+          "reserve": 900,
+          "post": 675,
+          "claim": 1000,
+          "shortfall": 325,
+          "passes": false
+        }
+      ]
+    }
+  ],
+  "growth": [
+    {
+      "loss": 0,
+      "surplus": 0,
+      "inflation": 0,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1000,
+      "opening": 1000,
+      "required": 0,
+      "minimum_surplus": 100,
+      "feasible": false,
+      "max_reserve_if_community_funded": null
+    },
+    {
+      "loss": 0,
+      "surplus": 0,
+      "inflation": 0,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1050,
+      "opening": 1000,
+      "required": 50,
+      "minimum_surplus": 150,
+      "feasible": false,
+      "max_reserve_if_community_funded": null
+    },
+    {
+      "loss": 0,
+      "surplus": 0,
+      "inflation": 3,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1030,
+      "opening": 1000,
+      "required": 30,
+      "minimum_surplus": 130,
+      "feasible": false,
+      "max_reserve_if_community_funded": null
+    },
+    {
+      "loss": 0,
+      "surplus": 0,
+      "inflation": 3,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1082,
+      "opening": 1000,
+      "required": 82,
+      "minimum_surplus": 182,
+      "feasible": false,
+      "max_reserve_if_community_funded": null
+    },
+    {
+      "loss": 0,
+      "surplus": 100,
+      "inflation": 0,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1000,
+      "opening": 1000,
+      "required": 0,
+      "minimum_surplus": 100,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1000
+    },
+    {
+      "loss": 0,
+      "surplus": 100,
+      "inflation": 0,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1050,
+      "opening": 1000,
+      "required": 50,
+      "minimum_surplus": 150,
+      "feasible": false,
+      "max_reserve_if_community_funded": 1000
+    },
+    {
+      "loss": 0,
+      "surplus": 100,
+      "inflation": 3,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1030,
+      "opening": 1000,
+      "required": 30,
+      "minimum_surplus": 130,
+      "feasible": false,
+      "max_reserve_if_community_funded": 1000
+    },
+    {
+      "loss": 0,
+      "surplus": 100,
+      "inflation": 3,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1082,
+      "opening": 1000,
+      "required": 82,
+      "minimum_surplus": 182,
+      "feasible": false,
+      "max_reserve_if_community_funded": 1000
+    },
+    {
+      "loss": 0,
+      "surplus": 200,
+      "inflation": 0,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1000,
+      "opening": 1000,
+      "required": 0,
+      "minimum_surplus": 100,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1100
+    },
+    {
+      "loss": 0,
+      "surplus": 200,
+      "inflation": 0,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1050,
+      "opening": 1000,
+      "required": 50,
+      "minimum_surplus": 150,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1100
+    },
+    {
+      "loss": 0,
+      "surplus": 200,
+      "inflation": 3,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1030,
+      "opening": 1000,
+      "required": 30,
+      "minimum_surplus": 130,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1100
+    },
+    {
+      "loss": 0,
+      "surplus": 200,
+      "inflation": 3,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1082,
+      "opening": 1000,
+      "required": 82,
+      "minimum_surplus": 182,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1100
+    },
+    {
+      "loss": 0,
+      "surplus": 300,
+      "inflation": 0,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1000,
+      "opening": 1000,
+      "required": 0,
+      "minimum_surplus": 100,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1200
+    },
+    {
+      "loss": 0,
+      "surplus": 300,
+      "inflation": 0,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1050,
+      "opening": 1000,
+      "required": 50,
+      "minimum_surplus": 150,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1200
+    },
+    {
+      "loss": 0,
+      "surplus": 300,
+      "inflation": 3,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1030,
+      "opening": 1000,
+      "required": 30,
+      "minimum_surplus": 130,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1200
+    },
+    {
+      "loss": 0,
+      "surplus": 300,
+      "inflation": 3,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1082,
+      "opening": 1000,
+      "required": 82,
+      "minimum_surplus": 182,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1200
+    },
+    {
+      "loss": 0,
+      "surplus": 500,
+      "inflation": 0,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1000,
+      "opening": 1000,
+      "required": 0,
+      "minimum_surplus": 100,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1400
+    },
+    {
+      "loss": 0,
+      "surplus": 500,
+      "inflation": 0,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1050,
+      "opening": 1000,
+      "required": 50,
+      "minimum_surplus": 150,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1400
+    },
+    {
+      "loss": 0,
+      "surplus": 500,
+      "inflation": 3,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1030,
+      "opening": 1000,
+      "required": 30,
+      "minimum_surplus": 130,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1400
+    },
+    {
+      "loss": 0,
+      "surplus": 500,
+      "inflation": 3,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1082,
+      "opening": 1000,
+      "required": 82,
+      "minimum_surplus": 182,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1400
+    },
+    {
+      "loss": 100,
+      "surplus": 0,
+      "inflation": 0,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1000,
+      "opening": 900,
+      "required": 100,
+      "minimum_surplus": 200,
+      "feasible": false,
+      "max_reserve_if_community_funded": null
+    },
+    {
+      "loss": 100,
+      "surplus": 0,
+      "inflation": 0,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1050,
+      "opening": 900,
+      "required": 150,
+      "minimum_surplus": 250,
+      "feasible": false,
+      "max_reserve_if_community_funded": null
+    },
+    {
+      "loss": 100,
+      "surplus": 0,
+      "inflation": 3,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1030,
+      "opening": 900,
+      "required": 130,
+      "minimum_surplus": 230,
+      "feasible": false,
+      "max_reserve_if_community_funded": null
+    },
+    {
+      "loss": 100,
+      "surplus": 0,
+      "inflation": 3,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1082,
+      "opening": 900,
+      "required": 182,
+      "minimum_surplus": 282,
+      "feasible": false,
+      "max_reserve_if_community_funded": null
+    },
+    {
+      "loss": 100,
+      "surplus": 100,
+      "inflation": 0,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1000,
+      "opening": 900,
+      "required": 100,
+      "minimum_surplus": 200,
+      "feasible": false,
+      "max_reserve_if_community_funded": 900
+    },
+    {
+      "loss": 100,
+      "surplus": 100,
+      "inflation": 0,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1050,
+      "opening": 900,
+      "required": 150,
+      "minimum_surplus": 250,
+      "feasible": false,
+      "max_reserve_if_community_funded": 900
+    },
+    {
+      "loss": 100,
+      "surplus": 100,
+      "inflation": 3,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1030,
+      "opening": 900,
+      "required": 130,
+      "minimum_surplus": 230,
+      "feasible": false,
+      "max_reserve_if_community_funded": 900
+    },
+    {
+      "loss": 100,
+      "surplus": 100,
+      "inflation": 3,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1082,
+      "opening": 900,
+      "required": 182,
+      "minimum_surplus": 282,
+      "feasible": false,
+      "max_reserve_if_community_funded": 900
+    },
+    {
+      "loss": 100,
+      "surplus": 200,
+      "inflation": 0,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1000,
+      "opening": 900,
+      "required": 100,
+      "minimum_surplus": 200,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1000
+    },
+    {
+      "loss": 100,
+      "surplus": 200,
+      "inflation": 0,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1050,
+      "opening": 900,
+      "required": 150,
+      "minimum_surplus": 250,
+      "feasible": false,
+      "max_reserve_if_community_funded": 1000
+    },
+    {
+      "loss": 100,
+      "surplus": 200,
+      "inflation": 3,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1030,
+      "opening": 900,
+      "required": 130,
+      "minimum_surplus": 230,
+      "feasible": false,
+      "max_reserve_if_community_funded": 1000
+    },
+    {
+      "loss": 100,
+      "surplus": 200,
+      "inflation": 3,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1082,
+      "opening": 900,
+      "required": 182,
+      "minimum_surplus": 282,
+      "feasible": false,
+      "max_reserve_if_community_funded": 1000
+    },
+    {
+      "loss": 100,
+      "surplus": 300,
+      "inflation": 0,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1000,
+      "opening": 900,
+      "required": 100,
+      "minimum_surplus": 200,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1100
+    },
+    {
+      "loss": 100,
+      "surplus": 300,
+      "inflation": 0,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1050,
+      "opening": 900,
+      "required": 150,
+      "minimum_surplus": 250,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1100
+    },
+    {
+      "loss": 100,
+      "surplus": 300,
+      "inflation": 3,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1030,
+      "opening": 900,
+      "required": 130,
+      "minimum_surplus": 230,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1100
+    },
+    {
+      "loss": 100,
+      "surplus": 300,
+      "inflation": 3,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1082,
+      "opening": 900,
+      "required": 182,
+      "minimum_surplus": 282,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1100
+    },
+    {
+      "loss": 100,
+      "surplus": 500,
+      "inflation": 0,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1000,
+      "opening": 900,
+      "required": 100,
+      "minimum_surplus": 200,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1300
+    },
+    {
+      "loss": 100,
+      "surplus": 500,
+      "inflation": 0,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1050,
+      "opening": 900,
+      "required": 150,
+      "minimum_surplus": 250,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1300
+    },
+    {
+      "loss": 100,
+      "surplus": 500,
+      "inflation": 3,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1030,
+      "opening": 900,
+      "required": 130,
+      "minimum_surplus": 230,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1300
+    },
+    {
+      "loss": 100,
+      "surplus": 500,
+      "inflation": 3,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1082,
+      "opening": 900,
+      "required": 182,
+      "minimum_surplus": 282,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1300
+    },
+    {
+      "loss": 250,
+      "surplus": 0,
+      "inflation": 0,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1000,
+      "opening": 750,
+      "required": 250,
+      "minimum_surplus": 350,
+      "feasible": false,
+      "max_reserve_if_community_funded": null
+    },
+    {
+      "loss": 250,
+      "surplus": 0,
+      "inflation": 0,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1050,
+      "opening": 750,
+      "required": 300,
+      "minimum_surplus": 400,
+      "feasible": false,
+      "max_reserve_if_community_funded": null
+    },
+    {
+      "loss": 250,
+      "surplus": 0,
+      "inflation": 3,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1030,
+      "opening": 750,
+      "required": 280,
+      "minimum_surplus": 380,
+      "feasible": false,
+      "max_reserve_if_community_funded": null
+    },
+    {
+      "loss": 250,
+      "surplus": 0,
+      "inflation": 3,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1082,
+      "opening": 750,
+      "required": 332,
+      "minimum_surplus": 432,
+      "feasible": false,
+      "max_reserve_if_community_funded": null
+    },
+    {
+      "loss": 250,
+      "surplus": 100,
+      "inflation": 0,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1000,
+      "opening": 750,
+      "required": 250,
+      "minimum_surplus": 350,
+      "feasible": false,
+      "max_reserve_if_community_funded": 750
+    },
+    {
+      "loss": 250,
+      "surplus": 100,
+      "inflation": 0,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1050,
+      "opening": 750,
+      "required": 300,
+      "minimum_surplus": 400,
+      "feasible": false,
+      "max_reserve_if_community_funded": 750
+    },
+    {
+      "loss": 250,
+      "surplus": 100,
+      "inflation": 3,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1030,
+      "opening": 750,
+      "required": 280,
+      "minimum_surplus": 380,
+      "feasible": false,
+      "max_reserve_if_community_funded": 750
+    },
+    {
+      "loss": 250,
+      "surplus": 100,
+      "inflation": 3,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1082,
+      "opening": 750,
+      "required": 332,
+      "minimum_surplus": 432,
+      "feasible": false,
+      "max_reserve_if_community_funded": 750
+    },
+    {
+      "loss": 250,
+      "surplus": 200,
+      "inflation": 0,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1000,
+      "opening": 750,
+      "required": 250,
+      "minimum_surplus": 350,
+      "feasible": false,
+      "max_reserve_if_community_funded": 850
+    },
+    {
+      "loss": 250,
+      "surplus": 200,
+      "inflation": 0,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1050,
+      "opening": 750,
+      "required": 300,
+      "minimum_surplus": 400,
+      "feasible": false,
+      "max_reserve_if_community_funded": 850
+    },
+    {
+      "loss": 250,
+      "surplus": 200,
+      "inflation": 3,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1030,
+      "opening": 750,
+      "required": 280,
+      "minimum_surplus": 380,
+      "feasible": false,
+      "max_reserve_if_community_funded": 850
+    },
+    {
+      "loss": 250,
+      "surplus": 200,
+      "inflation": 3,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1082,
+      "opening": 750,
+      "required": 332,
+      "minimum_surplus": 432,
+      "feasible": false,
+      "max_reserve_if_community_funded": 850
+    },
+    {
+      "loss": 250,
+      "surplus": 300,
+      "inflation": 0,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1000,
+      "opening": 750,
+      "required": 250,
+      "minimum_surplus": 350,
+      "feasible": false,
+      "max_reserve_if_community_funded": 950
+    },
+    {
+      "loss": 250,
+      "surplus": 300,
+      "inflation": 0,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1050,
+      "opening": 750,
+      "required": 300,
+      "minimum_surplus": 400,
+      "feasible": false,
+      "max_reserve_if_community_funded": 950
+    },
+    {
+      "loss": 250,
+      "surplus": 300,
+      "inflation": 3,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1030,
+      "opening": 750,
+      "required": 280,
+      "minimum_surplus": 380,
+      "feasible": false,
+      "max_reserve_if_community_funded": 950
+    },
+    {
+      "loss": 250,
+      "surplus": 300,
+      "inflation": 3,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1082,
+      "opening": 750,
+      "required": 332,
+      "minimum_surplus": 432,
+      "feasible": false,
+      "max_reserve_if_community_funded": 950
+    },
+    {
+      "loss": 250,
+      "surplus": 500,
+      "inflation": 0,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1000,
+      "opening": 750,
+      "required": 250,
+      "minimum_surplus": 350,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1150
+    },
+    {
+      "loss": 250,
+      "surplus": 500,
+      "inflation": 0,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1050,
+      "opening": 750,
+      "required": 300,
+      "minimum_surplus": 400,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1150
+    },
+    {
+      "loss": 250,
+      "surplus": 500,
+      "inflation": 3,
+      "realGrowth": 0,
+      "communityFloor": 100,
+      "target": 1030,
+      "opening": 750,
+      "required": 280,
+      "minimum_surplus": 380,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1150
+    },
+    {
+      "loss": 250,
+      "surplus": 500,
+      "inflation": 3,
+      "realGrowth": 5,
+      "communityFloor": 100,
+      "target": 1082,
+      "opening": 750,
+      "required": 332,
+      "minimum_surplus": 432,
+      "feasible": true,
+      "max_reserve_if_community_funded": 1150
+    }
+  ],
+  "priority": [
+    {
+      "reserve": 600,
+      "early": 0,
+      "earlyPaid": 0,
+      "latePaid": 600,
+      "earlyPerUnit": null,
+      "latePerUnit": 6,
+      "proRataPerUnit": 6,
+      "shiftToEarly": 0
+    },
+    {
+      "reserve": 600,
+      "early": 20,
+      "earlyPaid": 200,
+      "latePaid": 400,
+      "earlyPerUnit": 10,
+      "latePerUnit": 5,
+      "proRataPerUnit": 6,
+      "shiftToEarly": 80
+    },
+    {
+      "reserve": 600,
+      "early": 40,
+      "earlyPaid": 400,
+      "latePaid": 200,
+      "earlyPerUnit": 10,
+      "latePerUnit": 3.3333333333333335,
+      "proRataPerUnit": 6,
+      "shiftToEarly": 160
+    },
+    {
+      "reserve": 600,
+      "early": 60,
+      "earlyPaid": 600,
+      "latePaid": 0,
+      "earlyPerUnit": 10,
+      "latePerUnit": 0,
+      "proRataPerUnit": 6,
+      "shiftToEarly": 240
+    },
+    {
+      "reserve": 600,
+      "early": 80,
+      "earlyPaid": 600,
+      "latePaid": 0,
+      "earlyPerUnit": 7.5,
+      "latePerUnit": 0,
+      "proRataPerUnit": 6,
+      "shiftToEarly": 120
+    },
+    {
+      "reserve": 600,
+      "early": 100,
+      "earlyPaid": 600,
+      "latePaid": 0,
+      "earlyPerUnit": 6,
+      "latePerUnit": null,
+      "proRataPerUnit": 6,
+      "shiftToEarly": 0
+    },
+    {
+      "reserve": 800,
+      "early": 0,
+      "earlyPaid": 0,
+      "latePaid": 800,
+      "earlyPerUnit": null,
+      "latePerUnit": 8,
+      "proRataPerUnit": 8,
+      "shiftToEarly": 0
+    },
+    {
+      "reserve": 800,
+      "early": 20,
+      "earlyPaid": 200,
+      "latePaid": 600,
+      "earlyPerUnit": 10,
+      "latePerUnit": 7.5,
+      "proRataPerUnit": 8,
+      "shiftToEarly": 40
+    },
+    {
+      "reserve": 800,
+      "early": 40,
+      "earlyPaid": 400,
+      "latePaid": 400,
+      "earlyPerUnit": 10,
+      "latePerUnit": 6.666666666666667,
+      "proRataPerUnit": 8,
+      "shiftToEarly": 80
+    },
+    {
+      "reserve": 800,
+      "early": 60,
+      "earlyPaid": 600,
+      "latePaid": 200,
+      "earlyPerUnit": 10,
+      "latePerUnit": 5,
+      "proRataPerUnit": 8,
+      "shiftToEarly": 120
+    },
+    {
+      "reserve": 800,
+      "early": 80,
+      "earlyPaid": 800,
+      "latePaid": 0,
+      "earlyPerUnit": 10,
+      "latePerUnit": 0,
+      "proRataPerUnit": 8,
+      "shiftToEarly": 160
+    },
+    {
+      "reserve": 800,
+      "early": 100,
+      "earlyPaid": 800,
+      "latePaid": 0,
+      "earlyPerUnit": 8,
+      "latePerUnit": null,
+      "proRataPerUnit": 8,
+      "shiftToEarly": 0
+    },
+    {
+      "reserve": 1000,
+      "early": 0,
+      "earlyPaid": 0,
+      "latePaid": 1000,
+      "earlyPerUnit": null,
+      "latePerUnit": 10,
+      "proRataPerUnit": 10,
+      "shiftToEarly": 0
+    },
+    {
+      "reserve": 1000,
+      "early": 20,
+      "earlyPaid": 200,
+      "latePaid": 800,
+      "earlyPerUnit": 10,
+      "latePerUnit": 10,
+      "proRataPerUnit": 10,
+      "shiftToEarly": 0
+    },
+    {
+      "reserve": 1000,
+      "early": 40,
+      "earlyPaid": 400,
+      "latePaid": 600,
+      "earlyPerUnit": 10,
+      "latePerUnit": 10,
+      "proRataPerUnit": 10,
+      "shiftToEarly": 0
+    },
+    {
+      "reserve": 1000,
+      "early": 60,
+      "earlyPaid": 600,
+      "latePaid": 400,
+      "earlyPerUnit": 10,
+      "latePerUnit": 10,
+      "proRataPerUnit": 10,
+      "shiftToEarly": 0
+    },
+    {
+      "reserve": 1000,
+      "early": 80,
+      "earlyPaid": 800,
+      "latePaid": 200,
+      "earlyPerUnit": 10,
+      "latePerUnit": 10,
+      "proRataPerUnit": 10,
+      "shiftToEarly": 0
+    },
+    {
+      "reserve": 1000,
+      "early": 100,
+      "earlyPaid": 1000,
+      "latePaid": 0,
+      "earlyPerUnit": 10,
+      "latePerUnit": null,
+      "proRataPerUnit": 10,
+      "shiftToEarly": 0
+    }
+  ],
+  "checks": {
+    "allocations": 99981,
+    "surplusChecks": 13260,
+    "priorityChecks": 18
+  }
+}

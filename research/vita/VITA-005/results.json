@@ -1,0 +1,2721 @@
+{
+  "status": "SYNTHETIC_EXACT",
+  "names": [
+    "weekday daytime",
+    "weekday evening",
+    "weekend"
+  ],
+  "baseline": [
+    2,
+    2,
+    1
+  ],
+  "capacity": [
+    2,
+    3,
+    2
+  ],
+  "scenarios": [
+    {
+      "id": "evening_demand",
+      "accept": [
+        2,
+        2,
+        3,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "mixed_demand",
+      "accept": [
+        1,
+        2,
+        6,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "fixed_schedule_stress",
+      "accept": [
+        1,
+        1,
+        2,
+        2,
+        4
+      ]
+    }
+  ],
+  "checks": 180,
+  "results": [
+    {
+      "id": "declared",
+      "bounds": [
+        {
+          "mask": 1,
+          "slots": [
+            "weekday daytime"
+          ],
+          "confined_max": 1,
+          "capacity": 2,
+          "reward_cap": 1
+        },
+        {
+          "mask": 2,
+          "slots": [
+            "weekday evening"
+          ],
+          "confined_max": 2,
+          "capacity": 3,
+          "reward_cap": 1
+        },
+        {
+          "mask": 3,
+          "slots": [
+            "weekday daytime",
+            "weekday evening"
+          ],
+          "confined_max": 4,
+          "capacity": 5,
+          "reward_cap": 1
+        },
+        {
+          "mask": 4,
+          "slots": [
+            "weekend"
+          ],
+          "confined_max": 1,
+          "capacity": 2,
+          "reward_cap": 1
+        },
+        {
+          "mask": 5,
+          "slots": [
+            "weekday daytime",
+            "weekend"
+          ],
+          "confined_max": 2,
+          "capacity": 4,
+          "reward_cap": 2
+        },
+        {
+          "mask": 6,
+          "slots": [
+            "weekday evening",
+            "weekend"
+          ],
+          "confined_max": 3,
+          "capacity": 5,
+          "reward_cap": 2
+        },
+        {
+          "mask": 7,
+          "slots": [
+            "weekday daytime",
+            "weekday evening",
+            "weekend"
+          ],
+          "confined_max": 5,
+          "capacity": 7,
+          "reward_cap": 2
+        }
+      ],
+      "rows": [
+        {
+          "rewards": [
+            0,
+            0,
+            0
+          ],
+          "aggregate": true,
+          "safe": true,
+          "incrementOnly": true,
+          "violations": [],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": true,
+              "assignment": [
+                1,
+                1,
+                0,
+                0,
+                2
+              ]
+            },
+            {
+              "id": "mixed_demand",
+              "ok": true,
+              "assignment": [
+                0,
+                1,
+                1,
+                0,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            0,
+            1
+          ],
+          "aggregate": true,
+          "safe": true,
+          "incrementOnly": true,
+          "violations": [],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": true,
+              "assignment": [
+                1,
+                1,
+                0,
+                0,
+                2
+              ]
+            },
+            {
+              "id": "mixed_demand",
+              "ok": true,
+              "assignment": [
+                0,
+                1,
+                1,
+                0,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            0,
+            2
+          ],
+          "aggregate": true,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            4
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            1,
+            0
+          ],
+          "aggregate": true,
+          "safe": true,
+          "incrementOnly": true,
+          "violations": [],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": true,
+              "assignment": [
+                1,
+                1,
+                0,
+                0,
+                2
+              ]
+            },
+            {
+              "id": "mixed_demand",
+              "ok": true,
+              "assignment": [
+                0,
+                1,
+                1,
+                0,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            1,
+            1
+          ],
+          "aggregate": true,
+          "safe": true,
+          "incrementOnly": true,
+          "violations": [],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": true,
+              "assignment": [
+                1,
+                1,
+                0,
+                0,
+                2
+              ]
+            },
+            {
+              "id": "mixed_demand",
+              "ok": true,
+              "assignment": [
+                0,
+                1,
+                1,
+                0,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            1,
+            2
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            4,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            2,
+            0
+          ],
+          "aggregate": true,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            2,
+            3
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": true,
+              "assignment": [
+                0,
+                1,
+                2,
+                0,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            2,
+            1
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            2,
+            3,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            2,
+            2
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            2,
+            3,
+            4,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            3,
+            0
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            2,
+            3,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            3,
+            1
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            2,
+            3,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            3,
+            2
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            2,
+            3,
+            4,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            0,
+            0
+          ],
+          "aggregate": true,
+          "safe": true,
+          "incrementOnly": false,
+          "violations": [],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": true,
+              "assignment": [
+                1,
+                1,
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "mixed_demand",
+              "ok": true,
+              "assignment": [
+                0,
+                1,
+                1,
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            0,
+            1
+          ],
+          "aggregate": true,
+          "safe": true,
+          "incrementOnly": false,
+          "violations": [],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": true,
+              "assignment": [
+                1,
+                1,
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "mixed_demand",
+              "ok": true,
+              "assignment": [
+                0,
+                1,
+                1,
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            0,
+            2
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            4,
+            5,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            1,
+            0
+          ],
+          "aggregate": true,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            3
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": true,
+              "assignment": [
+                0,
+                1,
+                2,
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            1,
+            1
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            3,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            1,
+            2
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            2,
+            0
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            2,
+            3,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            2,
+            1
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            2,
+            3,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            2,
+            2
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            3,
+            0
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            2,
+            3,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            3,
+            1
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            2,
+            3,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            3,
+            2
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            0,
+            0
+          ],
+          "aggregate": true,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            3
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            0,
+            1
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            3,
+            5,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            0,
+            2
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            3,
+            4,
+            5,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            1,
+            0
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            3,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            1,
+            1
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            3,
+            5,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            1,
+            2
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            2,
+            0
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            2,
+            3,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            2,
+            1
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            2,
+            2
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            3,
+            0
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            3,
+            1
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            3,
+            2
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        }
+      ],
+      "two_reward_vectors": [
+        {
+          "rewards": [
+            0,
+            0,
+            2
+          ],
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            4
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            1,
+            1
+          ],
+          "safe": true,
+          "incrementOnly": true,
+          "violations": []
+        },
+        {
+          "rewards": [
+            0,
+            2,
+            0
+          ],
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            2,
+            3
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            0,
+            1
+          ],
+          "safe": true,
+          "incrementOnly": false,
+          "violations": []
+        },
+        {
+          "rewards": [
+            1,
+            1,
+            0
+          ],
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            3
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            0,
+            0
+          ],
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            3
+          ]
+        }
+      ],
+      "safe_two": 2,
+      "unsafe_two": 4
+    },
+    {
+      "id": "stress_added",
+      "bounds": [
+        {
+          "mask": 1,
+          "slots": [
+            "weekday daytime"
+          ],
+          "confined_max": 2,
+          "capacity": 2,
+          "reward_cap": 0
+        },
+        {
+          "mask": 2,
+          "slots": [
+            "weekday evening"
+          ],
+          "confined_max": 2,
+          "capacity": 3,
+          "reward_cap": 1
+        },
+        {
+          "mask": 3,
+          "slots": [
+            "weekday daytime",
+            "weekday evening"
+          ],
+          "confined_max": 4,
+          "capacity": 5,
+          "reward_cap": 1
+        },
+        {
+          "mask": 4,
+          "slots": [
+            "weekend"
+          ],
+          "confined_max": 1,
+          "capacity": 2,
+          "reward_cap": 1
+        },
+        {
+          "mask": 5,
+          "slots": [
+            "weekday daytime",
+            "weekend"
+          ],
+          "confined_max": 3,
+          "capacity": 4,
+          "reward_cap": 1
+        },
+        {
+          "mask": 6,
+          "slots": [
+            "weekday evening",
+            "weekend"
+          ],
+          "confined_max": 3,
+          "capacity": 5,
+          "reward_cap": 2
+        },
+        {
+          "mask": 7,
+          "slots": [
+            "weekday daytime",
+            "weekday evening",
+            "weekend"
+          ],
+          "confined_max": 5,
+          "capacity": 7,
+          "reward_cap": 2
+        }
+      ],
+      "rows": [
+        {
+          "rewards": [
+            0,
+            0,
+            0
+          ],
+          "aggregate": true,
+          "safe": true,
+          "incrementOnly": true,
+          "violations": [],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": true,
+              "assignment": [
+                1,
+                1,
+                0,
+                0,
+                2
+              ]
+            },
+            {
+              "id": "mixed_demand",
+              "ok": true,
+              "assignment": [
+                0,
+                1,
+                1,
+                0,
+                2
+              ]
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": true,
+              "assignment": [
+                0,
+                0,
+                1,
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            0,
+            1
+          ],
+          "aggregate": true,
+          "safe": true,
+          "incrementOnly": true,
+          "violations": [],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": true,
+              "assignment": [
+                1,
+                1,
+                0,
+                0,
+                2
+              ]
+            },
+            {
+              "id": "mixed_demand",
+              "ok": true,
+              "assignment": [
+                0,
+                1,
+                1,
+                0,
+                2
+              ]
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": true,
+              "assignment": [
+                0,
+                0,
+                1,
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            0,
+            2
+          ],
+          "aggregate": true,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            4,
+            5
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            1,
+            0
+          ],
+          "aggregate": true,
+          "safe": true,
+          "incrementOnly": true,
+          "violations": [],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": true,
+              "assignment": [
+                1,
+                1,
+                0,
+                0,
+                2
+              ]
+            },
+            {
+              "id": "mixed_demand",
+              "ok": true,
+              "assignment": [
+                0,
+                1,
+                1,
+                0,
+                2
+              ]
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": true,
+              "assignment": [
+                0,
+                0,
+                1,
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            1,
+            1
+          ],
+          "aggregate": true,
+          "safe": true,
+          "incrementOnly": true,
+          "violations": [],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": true,
+              "assignment": [
+                1,
+                1,
+                0,
+                0,
+                2
+              ]
+            },
+            {
+              "id": "mixed_demand",
+              "ok": true,
+              "assignment": [
+                0,
+                1,
+                1,
+                0,
+                2
+              ]
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": true,
+              "assignment": [
+                0,
+                0,
+                1,
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            1,
+            2
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            2,
+            0
+          ],
+          "aggregate": true,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            2,
+            3
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": true,
+              "assignment": [
+                0,
+                1,
+                2,
+                0,
+                2
+              ]
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            2,
+            1
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            2,
+            3,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            2,
+            2
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            3,
+            0
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            2,
+            3,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            3,
+            1
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            2,
+            3,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            3,
+            2
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            0,
+            0
+          ],
+          "aggregate": true,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": true,
+              "assignment": [
+                1,
+                1,
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "mixed_demand",
+              "ok": true,
+              "assignment": [
+                0,
+                1,
+                1,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            0,
+            1
+          ],
+          "aggregate": true,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            5
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": true,
+              "assignment": [
+                1,
+                1,
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "mixed_demand",
+              "ok": true,
+              "assignment": [
+                0,
+                1,
+                1,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            0,
+            2
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            4,
+            5,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            1,
+            0
+          ],
+          "aggregate": true,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            3
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": true,
+              "assignment": [
+                0,
+                1,
+                2,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            1,
+            1
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            3,
+            5,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            1,
+            2
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            2,
+            0
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            2,
+            3,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            2,
+            1
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            2,
+            2
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            3,
+            0
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            3,
+            1
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            3,
+            2
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            0,
+            0
+          ],
+          "aggregate": true,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            3,
+            5
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            0,
+            1
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            3,
+            5,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            0,
+            2
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            3,
+            4,
+            5,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            1,
+            0
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            3,
+            5,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            1,
+            1
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            3,
+            5,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            1,
+            2
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            2,
+            0
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            2,
+            1
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            2,
+            2
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            3,
+            0
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            3,
+            1
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            3,
+            2
+          ],
+          "aggregate": false,
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "per": [
+            {
+              "id": "evening_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "mixed_demand",
+              "ok": false,
+              "assignment": null
+            },
+            {
+              "id": "fixed_schedule_stress",
+              "ok": false,
+              "assignment": null
+            }
+          ]
+        }
+      ],
+      "two_reward_vectors": [
+        {
+          "rewards": [
+            0,
+            0,
+            2
+          ],
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            4,
+            5
+          ]
+        },
+        {
+          "rewards": [
+            0,
+            1,
+            1
+          ],
+          "safe": true,
+          "incrementOnly": true,
+          "violations": []
+        },
+        {
+          "rewards": [
+            0,
+            2,
+            0
+          ],
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            2,
+            3
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            0,
+            1
+          ],
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            5
+          ]
+        },
+        {
+          "rewards": [
+            1,
+            1,
+            0
+          ],
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            3
+          ]
+        },
+        {
+          "rewards": [
+            2,
+            0,
+            0
+          ],
+          "safe": false,
+          "incrementOnly": false,
+          "violations": [
+            1,
+            3,
+            5
+          ]
+        }
+      ],
+      "safe_two": 1,
+      "unsafe_two": 5
+    }
+  ]
+}

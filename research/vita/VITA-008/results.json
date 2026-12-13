@@ -1,0 +1,1152 @@
+{
+  "status": "SYNTHETIC_SCENARIO_CHECK_NOT_EMPIRICAL",
+  "q": 10,
+  "H": 10,
+  "requiredBuffer": 0,
+  "normalized": [
+    {
+      "source": "Swiss household goods",
+      "doi": "10.1016/j.clrc.2024.100210",
+      "rebound": [
+        102,
+        102
+      ],
+      "residualPer100": [
+        -2,
+        -2
+      ]
+    },
+    {
+      "source": "UK food sharing, GHG",
+      "doi": "10.1111/jiec.13319",
+      "rebound": [
+        59,
+        94
+      ],
+      "residualPer100": [
+        6,
+        41
+      ]
+    },
+    {
+      "source": "Municipal furniture reuse",
+      "doi": "10.1016/j.spc.2024.12.019",
+      "rebound": [
+        82,
+        167
+      ],
+      "residualPer100": [
+        -67,
+        18
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "normal",
+      "S": 100,
+      "D": 200,
+      "m": 3,
+      "g": 5,
+      "u": 1,
+      "slopeTenths": 25,
+      "passing": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "rows": [
+        {
+          "h": 0,
+          "remaining": 100,
+          "cashOK": true,
+          "netHours": -1,
+          "emissionsTenths": -100,
+          "qualifies": false
+        },
+        {
+          "h": 1,
+          "remaining": 90,
+          "cashOK": true,
+          "netHours": 0,
+          "emissionsTenths": -75,
+          "qualifies": false
+        },
+        {
+          "h": 2,
+          "remaining": 80,
+          "cashOK": true,
+          "netHours": 1,
+          "emissionsTenths": -50,
+          "qualifies": false
+        },
+        {
+          "h": 3,
+          "remaining": 70,
+          "cashOK": true,
+          "netHours": 2,
+          "emissionsTenths": -25,
+          "qualifies": false
+        },
+        {
+          "h": 4,
+          "remaining": 60,
+          "cashOK": true,
+          "netHours": 3,
+          "emissionsTenths": 0,
+          "qualifies": false
+        },
+        {
+          "h": 5,
+          "remaining": 50,
+          "cashOK": true,
+          "netHours": 4,
+          "emissionsTenths": 25,
+          "qualifies": true
+        },
+        {
+          "h": 6,
+          "remaining": 40,
+          "cashOK": true,
+          "netHours": 5,
+          "emissionsTenths": 50,
+          "qualifies": true
+        },
+        {
+          "h": 7,
+          "remaining": 30,
+          "cashOK": true,
+          "netHours": 6,
+          "emissionsTenths": 75,
+          "qualifies": true
+        },
+        {
+          "h": 8,
+          "remaining": 20,
+          "cashOK": true,
+          "netHours": 7,
+          "emissionsTenths": 100,
+          "qualifies": true
+        },
+        {
+          "h": 9,
+          "remaining": 10,
+          "cashOK": true,
+          "netHours": 8,
+          "emissionsTenths": 125,
+          "qualifies": true
+        },
+        {
+          "h": 10,
+          "remaining": 0,
+          "cashOK": true,
+          "netHours": 9,
+          "emissionsTenths": 150,
+          "qualifies": true
+        }
+      ]
+    },
+    {
+      "id": "weak_savings",
+      "S": 40,
+      "D": 80,
+      "m": 3,
+      "g": 5,
+      "u": 1,
+      "slopeTenths": 25,
+      "passing": [
+        2,
+        3,
+        4
+      ],
+      "rows": [
+        {
+          "h": 0,
+          "remaining": 40,
+          "cashOK": true,
+          "netHours": -1,
+          "emissionsTenths": -40,
+          "qualifies": false
+        },
+        {
+          "h": 1,
+          "remaining": 30,
+          "cashOK": true,
+          "netHours": 0,
+          "emissionsTenths": -15,
+          "qualifies": false
+        },
+        {
+          "h": 2,
+          "remaining": 20,
+          "cashOK": true,
+          "netHours": 1,
+          "emissionsTenths": 10,
+          "qualifies": true
+        },
+        {
+          "h": 3,
+          "remaining": 10,
+          "cashOK": true,
+          "netHours": 2,
+          "emissionsTenths": 35,
+          "qualifies": true
+        },
+        {
+          "h": 4,
+          "remaining": 0,
+          "cashOK": true,
+          "netHours": 3,
+          "emissionsTenths": 60,
+          "qualifies": true
+        },
+        {
+          "h": 5,
+          "remaining": -10,
+          "cashOK": false,
+          "netHours": 4,
+          "emissionsTenths": null,
+          "qualifies": false
+        },
+        {
+          "h": 6,
+          "remaining": -20,
+          "cashOK": false,
+          "netHours": 5,
+          "emissionsTenths": null,
+          "qualifies": false
+        },
+        {
+          "h": 7,
+          "remaining": -30,
+          "cashOK": false,
+          "netHours": 6,
+          "emissionsTenths": null,
+          "qualifies": false
+        },
+        {
+          "h": 8,
+          "remaining": -40,
+          "cashOK": false,
+          "netHours": 7,
+          "emissionsTenths": null,
+          "qualifies": false
+        },
+        {
+          "h": 9,
+          "remaining": -50,
+          "cashOK": false,
+          "netHours": 8,
+          "emissionsTenths": null,
+          "qualifies": false
+        },
+        {
+          "h": 10,
+          "remaining": -60,
+          "cashOK": false,
+          "netHours": 9,
+          "emissionsTenths": null,
+          "qualifies": false
+        }
+      ]
+    },
+    {
+      "id": "time_rebound",
+      "S": 100,
+      "D": 200,
+      "m": 3,
+      "g": 40,
+      "u": 1,
+      "slopeTenths": -10,
+      "passing": [],
+      "rows": [
+        {
+          "h": 0,
+          "remaining": 100,
+          "cashOK": true,
+          "netHours": -1,
+          "emissionsTenths": -100,
+          "qualifies": false
+        },
+        {
+          "h": 1,
+          "remaining": 90,
+          "cashOK": true,
+          "netHours": 0,
+          "emissionsTenths": -110,
+          "qualifies": false
+        },
+        {
+          "h": 2,
+          "remaining": 80,
+          "cashOK": true,
+          "netHours": 1,
+          "emissionsTenths": -120,
+          "qualifies": false
+        },
+        {
+          "h": 3,
+          "remaining": 70,
+          "cashOK": true,
+          "netHours": 2,
+          "emissionsTenths": -130,
+          "qualifies": false
+        },
+        {
+          "h": 4,
+          "remaining": 60,
+          "cashOK": true,
+          "netHours": 3,
+          "emissionsTenths": -140,
+          "qualifies": false
+        },
+        {
+          "h": 5,
+          "remaining": 50,
+          "cashOK": true,
+          "netHours": 4,
+          "emissionsTenths": -150,
+          "qualifies": false
+        },
+        {
+          "h": 6,
+          "remaining": 40,
+          "cashOK": true,
+          "netHours": 5,
+          "emissionsTenths": -160,
+          "qualifies": false
+        },
+        {
+          "h": 7,
+          "remaining": 30,
+          "cashOK": true,
+          "netHours": 6,
+          "emissionsTenths": -170,
+          "qualifies": false
+        },
+        {
+          "h": 8,
+          "remaining": 20,
+          "cashOK": true,
+          "netHours": 7,
+          "emissionsTenths": -180,
+          "qualifies": false
+        },
+        {
+          "h": 9,
+          "remaining": 10,
+          "cashOK": true,
+          "netHours": 8,
+          "emissionsTenths": -190,
+          "qualifies": false
+        },
+        {
+          "h": 10,
+          "remaining": 0,
+          "cashOK": true,
+          "netHours": 9,
+          "emissionsTenths": -200,
+          "qualifies": false
+        }
+      ]
+    },
+    {
+      "id": "shifted_work",
+      "S": 40,
+      "D": 80,
+      "m": 3,
+      "g": 5,
+      "u": 4,
+      "slopeTenths": 25,
+      "passing": [],
+      "rows": [
+        {
+          "h": 0,
+          "remaining": 40,
+          "cashOK": true,
+          "netHours": -4,
+          "emissionsTenths": -40,
+          "qualifies": false
+        },
+        {
+          "h": 1,
+          "remaining": 30,
+          "cashOK": true,
+          "netHours": -3,
+          "emissionsTenths": -15,
+          "qualifies": false
+        },
+        {
+          "h": 2,
+          "remaining": 20,
+          "cashOK": true,
+          "netHours": -2,
+          "emissionsTenths": 10,
+          "qualifies": false
+        },
+        {
+          "h": 3,
+          "remaining": 10,
+          "cashOK": true,
+          "netHours": -1,
+          "emissionsTenths": 35,
+          "qualifies": false
+        },
+        {
+          "h": 4,
+          "remaining": 0,
+          "cashOK": true,
+          "netHours": 0,
+          "emissionsTenths": 60,
+          "qualifies": false
+        },
+        {
+          "h": 5,
+          "remaining": -10,
+          "cashOK": false,
+          "netHours": 1,
+          "emissionsTenths": null,
+          "qualifies": false
+        },
+        {
+          "h": 6,
+          "remaining": -20,
+          "cashOK": false,
+          "netHours": 2,
+          "emissionsTenths": null,
+          "qualifies": false
+        },
+        {
+          "h": 7,
+          "remaining": -30,
+          "cashOK": false,
+          "netHours": 3,
+          "emissionsTenths": null,
+          "qualifies": false
+        },
+        {
+          "h": 8,
+          "remaining": -40,
+          "cashOK": false,
+          "netHours": 4,
+          "emissionsTenths": null,
+          "qualifies": false
+        },
+        {
+          "h": 9,
+          "remaining": -50,
+          "cashOK": false,
+          "netHours": 5,
+          "emissionsTenths": null,
+          "qualifies": false
+        },
+        {
+          "h": 10,
+          "remaining": -60,
+          "cashOK": false,
+          "netHours": 6,
+          "emissionsTenths": null,
+          "qualifies": false
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "two_savings_levels",
+      "ids": [
+        "normal",
+        "weak_savings"
+      ],
+      "fixed": [],
+      "signals": [
+        40,
+        100
+      ],
+      "conditionalPolicies": [
+        {
+          "choices": {
+            "40": 2,
+            "100": 5
+          },
+          "results": [
+            {
+              "world": "normal",
+              "h": 5,
+              "row": {
+                "h": 5,
+                "remaining": 50,
+                "cashOK": true,
+                "netHours": 4,
+                "emissionsTenths": 25,
+                "qualifies": true
+              }
+            },
+            {
+              "world": "weak_savings",
+              "h": 2,
+              "row": {
+                "h": 2,
+                "remaining": 20,
+                "cashOK": true,
+                "netHours": 1,
+                "emissionsTenths": 10,
+                "qualifies": true
+              }
+            }
+          ]
+        },
+        {
+          "choices": {
+            "40": 2,
+            "100": 6
+          },
+          "results": [
+            {
+              "world": "normal",
+              "h": 6,
+              "row": {
+                "h": 6,
+                "remaining": 40,
+                "cashOK": true,
+                "netHours": 5,
+                "emissionsTenths": 50,
+                "qualifies": true
+              }
+            },
+            {
+              "world": "weak_savings",
+              "h": 2,
+              "row": {
+                "h": 2,
+                "remaining": 20,
+                "cashOK": true,
+                "netHours": 1,
+                "emissionsTenths": 10,
+                "qualifies": true
+              }
+            }
+          ]
+        },
+        {
+          "choices": {
+            "40": 2,
+            "100": 7
+          },
+          "results": [
+            {
+              "world": "normal",
+              "h": 7,
+              "row": {
+                "h": 7,
+                "remaining": 30,
+                "cashOK": true,
+                "netHours": 6,
+                "emissionsTenths": 75,
+                "qualifies": true
+              }
+            },
+            {
+              "world": "weak_savings",
+              "h": 2,
+              "row": {
+                "h": 2,
+                "remaining": 20,
+                "cashOK": true,
+                "netHours": 1,
+                "emissionsTenths": 10,
+                "qualifies": true
+              }
+            }
+          ]
+        },
+        {
+          "choices": {
+            "40": 2,
+            "100": 8
+          },
+          "results": [
+            {
+              "world": "normal",
+              "h": 8,
+              "row": {
+                "h": 8,
+                "remaining": 20,
+                "cashOK": true,
+                "netHours": 7,
+                "emissionsTenths": 100,
+                "qualifies": true
+              }
+            },
+            {
+              "world": "weak_savings",
+              "h": 2,
+              "row": {
+                "h": 2,
+                "remaining": 20,
+                "cashOK": true,
+                "netHours": 1,
+                "emissionsTenths": 10,
+                "qualifies": true
+              }
+            }
+          ]
+        },
+        {
+          "choices": {
+            "40": 2,
+            "100": 9
+          },
+          "results": [
+            {
+              "world": "normal",
+              "h": 9,
+              "row": {
+                "h": 9,
+                "remaining": 10,
+                "cashOK": true,
+                "netHours": 8,
+                "emissionsTenths": 125,
+                "qualifies": true
+              }
+            },
+            {
+              "world": "weak_savings",
+              "h": 2,
+              "row": {
+                "h": 2,
+                "remaining": 20,
+                "cashOK": true,
+                "netHours": 1,
+                "emissionsTenths": 10,
+                "qualifies": true
+              }
+            }
+          ]
+        },
+        {
+          "choices": {
+            "40": 2,
+            "100": 10
+          },
+          "results": [
+            {
+              "world": "normal",
+              "h": 10,
+              "row": {
+                "h": 10,
+                "remaining": 0,
+                "cashOK": true,
+                "netHours": 9,
+                "emissionsTenths": 150,
+                "qualifies": true
+              }
+            },
+            {
+              "world": "weak_savings",
+              "h": 2,
+              "row": {
+                "h": 2,
+                "remaining": 20,
+                "cashOK": true,
+                "netHours": 1,
+                "emissionsTenths": 10,
+                "qualifies": true
+              }
+            }
+          ]
+        },
+        {
+          "choices": {
+            "40": 3,
+            "100": 5
+          },
+          "results": [
+            {
+              "world": "normal",
+              "h": 5,
+              "row": {
+                "h": 5,
+                "remaining": 50,
+                "cashOK": true,
+                "netHours": 4,
+                "emissionsTenths": 25,
+                "qualifies": true
+              }
+            },
+            {
+              "world": "weak_savings",
+              "h": 3,
+              "row": {
+                "h": 3,
+                "remaining": 10,
+                "cashOK": true,
+                "netHours": 2,
+                "emissionsTenths": 35,
+                "qualifies": true
+              }
+            }
+          ]
+        },
+        {
+          "choices": {
+            "40": 3,
+            "100": 6
+          },
+          "results": [
+            {
+              "world": "normal",
+              "h": 6,
+              "row": {
+                "h": 6,
+                "remaining": 40,
+                "cashOK": true,
+                "netHours": 5,
+                "emissionsTenths": 50,
+                "qualifies": true
+              }
+            },
+            {
+              "world": "weak_savings",
+              "h": 3,
+              "row": {
+                "h": 3,
+                "remaining": 10,
+                "cashOK": true,
+                "netHours": 2,
+                "emissionsTenths": 35,
+                "qualifies": true
+              }
+            }
+          ]
+        },
+        {
+          "choices": {
+            "40": 3,
+            "100": 7
+          },
+          "results": [
+            {
+              "world": "normal",
+              "h": 7,
+              "row": {
+                "h": 7,
+                "remaining": 30,
+                "cashOK": true,
+                "netHours": 6,
+                "emissionsTenths": 75,
+                "qualifies": true
+              }
+            },
+            {
+              "world": "weak_savings",
+              "h": 3,
+              "row": {
+                "h": 3,
+                "remaining": 10,
+                "cashOK": true,
+                "netHours": 2,
+                "emissionsTenths": 35,
+                "qualifies": true
+              }
+            }
+          ]
+        },
+        {
+          "choices": {
+            "40": 3,
+            "100": 8
+          },
+          "results": [
+            {
+              "world": "normal",
+              "h": 8,
+              "row": {
+                "h": 8,
+                "remaining": 20,
+                "cashOK": true,
+                "netHours": 7,
+                "emissionsTenths": 100,
+                "qualifies": true
+              }
+            },
+            {
+              "world": "weak_savings",
+              "h": 3,
+              "row": {
+                "h": 3,
+                "remaining": 10,
+                "cashOK": true,
+                "netHours": 2,
+                "emissionsTenths": 35,
+                "qualifies": true
+              }
+            }
+          ]
+        },
+        {
+          "choices": {
+            "40": 3,
+            "100": 9
+          },
+          "results": [
+            {
+              "world": "normal",
+              "h": 9,
+              "row": {
+                "h": 9,
+                "remaining": 10,
+                "cashOK": true,
+                "netHours": 8,
+                "emissionsTenths": 125,
+                "qualifies": true
+              }
+            },
+            {
+              "world": "weak_savings",
+              "h": 3,
+              "row": {
+                "h": 3,
+                "remaining": 10,
+                "cashOK": true,
+                "netHours": 2,
+                "emissionsTenths": 35,
+                "qualifies": true
+              }
+            }
+          ]
+        },
+        {
+          "choices": {
+            "40": 3,
+            "100": 10
+          },
+          "results": [
+            {
+              "world": "normal",
+              "h": 10,
+              "row": {
+                "h": 10,
+                "remaining": 0,
+                "cashOK": true,
+                "netHours": 9,
+                "emissionsTenths": 150,
+                "qualifies": true
+              }
+            },
+            {
+              "world": "weak_savings",
+              "h": 3,
+              "row": {
+                "h": 3,
+                "remaining": 10,
+                "cashOK": true,
+                "netHours": 2,
+                "emissionsTenths": 35,
+                "qualifies": true
+              }
+            }
+          ]
+        },
+        {
+          "choices": {
+            "40": 4,
+            "100": 5
+          },
+          "results": [
+            {
+              "world": "normal",
+              "h": 5,
+              "row": {
+                "h": 5,
+                "remaining": 50,
+                "cashOK": true,
+                "netHours": 4,
+                "emissionsTenths": 25,
+                "qualifies": true
+              }
+            },
+            {
+              "world": "weak_savings",
+              "h": 4,
+              "row": {
+                "h": 4,
+                "remaining": 0,
+                "cashOK": true,
+                "netHours": 3,
+                "emissionsTenths": 60,
+                "qualifies": true
+              }
+            }
+          ]
+        },
+        {
+          "choices": {
+            "40": 4,
+            "100": 6
+          },
+          "results": [
+            {
+              "world": "normal",
+              "h": 6,
+              "row": {
+                "h": 6,
+                "remaining": 40,
+                "cashOK": true,
+                "netHours": 5,
+                "emissionsTenths": 50,
+                "qualifies": true
+              }
+            },
+            {
+              "world": "weak_savings",
+              "h": 4,
+              "row": {
+                "h": 4,
+                "remaining": 0,
+                "cashOK": true,
+                "netHours": 3,
+                "emissionsTenths": 60,
+                "qualifies": true
+              }
+            }
+          ]
+        },
+        {
+          "choices": {
+            "40": 4,
+            "100": 7
+          },
+          "results": [
+            {
+              "world": "normal",
+              "h": 7,
+              "row": {
+                "h": 7,
+                "remaining": 30,
+                "cashOK": true,
+                "netHours": 6,
+                "emissionsTenths": 75,
+                "qualifies": true
+              }
+            },
+            {
+              "world": "weak_savings",
+              "h": 4,
+              "row": {
+                "h": 4,
+                "remaining": 0,
+                "cashOK": true,
+                "netHours": 3,
+                "emissionsTenths": 60,
+                "qualifies": true
+              }
+            }
+          ]
+        },
+        {
+          "choices": {
+            "40": 4,
+            "100": 8
+          },
+          "results": [
+            {
+              "world": "normal",
+              "h": 8,
+              "row": {
+                "h": 8,
+                "remaining": 20,
+                "cashOK": true,
+                "netHours": 7,
+                "emissionsTenths": 100,
+                "qualifies": true
+              }
+            },
+            {
+              "world": "weak_savings",
+              "h": 4,
+              "row": {
+                "h": 4,
+                "remaining": 0,
+                "cashOK": true,
+                "netHours": 3,
+                "emissionsTenths": 60,
+                "qualifies": true
+              }
+            }
+          ]
+        },
+        {
+          "choices": {
+            "40": 4,
+            "100": 9
+          },
+          "results": [
+            {
+              "world": "normal",
+              "h": 9,
+              "row": {
+                "h": 9,
+                "remaining": 10,
+                "cashOK": true,
+                "netHours": 8,
+                "emissionsTenths": 125,
+                "qualifies": true
+              }
+            },
+            {
+              "world": "weak_savings",
+              "h": 4,
+              "row": {
+                "h": 4,
+                "remaining": 0,
+                "cashOK": true,
+                "netHours": 3,
+                "emissionsTenths": 60,
+                "qualifies": true
+              }
+            }
+          ]
+        },
+        {
+          "choices": {
+            "40": 4,
+            "100": 10
+          },
+          "results": [
+            {
+              "world": "normal",
+              "h": 10,
+              "row": {
+                "h": 10,
+                "remaining": 0,
+                "cashOK": true,
+                "netHours": 9,
+                "emissionsTenths": 150,
+                "qualifies": true
+              }
+            },
+            {
+              "world": "weak_savings",
+              "h": 4,
+              "row": {
+                "h": 4,
+                "remaining": 0,
+                "cashOK": true,
+                "netHours": 3,
+                "emissionsTenths": 60,
+                "qualifies": true
+              }
+            }
+          ]
+        }
+      ],
+      "perfectInformation": true,
+      "independent": [
+        {
+          "id": "normal",
+          "passing": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "id": "weak_savings",
+          "passing": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unobserved_time_rebound",
+      "ids": [
+        "normal",
+        "weak_savings",
+        "time_rebound"
+      ],
+      "fixed": [],
+      "signals": [
+        40,
+        100
+      ],
+      "conditionalPolicies": [],
+      "perfectInformation": false,
+      "independent": [
+        {
+          "id": "normal",
+          "passing": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "id": "weak_savings",
+          "passing": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "id": "time_rebound",
+          "passing": []
+        }
+      ]
+    },
+    {
+      "id": "burden_shift_stress",
+      "ids": [
+        "normal",
+        "weak_savings",
+        "shifted_work"
+      ],
+      "fixed": [],
+      "signals": [
+        40,
+        100
+      ],
+      "conditionalPolicies": [],
+      "perfectInformation": false,
+      "independent": [
+        {
+          "id": "normal",
+          "passing": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "id": "weak_savings",
+          "passing": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "id": "shifted_work",
+          "passing": []
+        }
+      ]
+    }
+  ],
+  "policyEvaluations": 363
+}
