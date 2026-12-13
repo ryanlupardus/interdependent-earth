@@ -1,0 +1,820 @@
+{
+  "assertions": 3304,
+  "referenceChecks": 840,
+  "monotonicity": 1638,
+  "grid": 819,
+  "results": {
+    "linked": {
+      "normal": {
+        "staffOK": true,
+        "cashOK": true,
+        "rights": true,
+        "pass": true,
+        "minimumReserve": 0,
+        "minimumAdditionalReserve": 0,
+        "finalCash": 0,
+        "steps": [
+          {
+            "t": 1,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 0
+          },
+          {
+            "t": 2,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 0
+          },
+          {
+            "t": 3,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 0
+          }
+        ]
+      },
+      "abstain": {
+        "staffOK": true,
+        "cashOK": false,
+        "rights": true,
+        "pass": false,
+        "minimumReserve": 6,
+        "minimumAdditionalReserve": 6,
+        "finalCash": -6,
+        "steps": [
+          {
+            "t": 1,
+            "receipts": 8,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": -2
+          },
+          {
+            "t": 2,
+            "receipts": 8,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": -4
+          },
+          {
+            "t": 3,
+            "receipts": 8,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": -6
+          }
+        ]
+      },
+      "joint": {
+        "staffOK": true,
+        "cashOK": false,
+        "rights": true,
+        "pass": false,
+        "minimumReserve": 11,
+        "minimumAdditionalReserve": 11,
+        "finalCash": -11,
+        "steps": [
+          {
+            "t": 1,
+            "receipts": 8,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": -2
+          },
+          {
+            "t": 2,
+            "receipts": 8,
+            "regular": 2,
+            "replacement": 2,
+            "short": 0,
+            "fullCost": 15,
+            "cash": -9
+          },
+          {
+            "t": 3,
+            "receipts": 8,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": -11
+          }
+        ]
+      }
+    },
+    "buffer": {
+      "normal": {
+        "staffOK": true,
+        "cashOK": true,
+        "rights": true,
+        "pass": true,
+        "minimumReserve": 0,
+        "minimumAdditionalReserve": 0,
+        "finalCash": 6,
+        "steps": [
+          {
+            "t": 1,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 6
+          },
+          {
+            "t": 2,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 6
+          },
+          {
+            "t": 3,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 6
+          }
+        ]
+      },
+      "abstain": {
+        "staffOK": true,
+        "cashOK": true,
+        "rights": true,
+        "pass": true,
+        "minimumReserve": 6,
+        "minimumAdditionalReserve": 0,
+        "finalCash": 0,
+        "steps": [
+          {
+            "t": 1,
+            "receipts": 8,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 4
+          },
+          {
+            "t": 2,
+            "receipts": 8,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 2
+          },
+          {
+            "t": 3,
+            "receipts": 8,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 0
+          }
+        ]
+      },
+      "joint": {
+        "staffOK": true,
+        "cashOK": false,
+        "rights": true,
+        "pass": false,
+        "minimumReserve": 11,
+        "minimumAdditionalReserve": 5,
+        "finalCash": -5,
+        "steps": [
+          {
+            "t": 1,
+            "receipts": 8,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 4
+          },
+          {
+            "t": 2,
+            "receipts": 8,
+            "regular": 2,
+            "replacement": 2,
+            "short": 0,
+            "fullCost": 15,
+            "cash": -3
+          },
+          {
+            "t": 3,
+            "receipts": 8,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": -5
+          }
+        ]
+      }
+    },
+    "secured": {
+      "normal": {
+        "staffOK": true,
+        "cashOK": true,
+        "rights": true,
+        "pass": true,
+        "minimumReserve": 0,
+        "minimumAdditionalReserve": 0,
+        "finalCash": 6,
+        "steps": [
+          {
+            "t": 1,
+            "receipts": 12,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 2
+          },
+          {
+            "t": 2,
+            "receipts": 12,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 4
+          },
+          {
+            "t": 3,
+            "receipts": 12,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 6
+          }
+        ]
+      },
+      "abstain": {
+        "staffOK": true,
+        "cashOK": true,
+        "rights": true,
+        "pass": true,
+        "minimumReserve": 0,
+        "minimumAdditionalReserve": 0,
+        "finalCash": 0,
+        "steps": [
+          {
+            "t": 1,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 0
+          },
+          {
+            "t": 2,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 0
+          },
+          {
+            "t": 3,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 0
+          }
+        ]
+      },
+      "joint": {
+        "staffOK": true,
+        "cashOK": false,
+        "rights": true,
+        "pass": false,
+        "minimumReserve": 5,
+        "minimumAdditionalReserve": 5,
+        "finalCash": -5,
+        "steps": [
+          {
+            "t": 1,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 0
+          },
+          {
+            "t": 2,
+            "receipts": 10,
+            "regular": 2,
+            "replacement": 2,
+            "short": 0,
+            "fullCost": 15,
+            "cash": -5
+          },
+          {
+            "t": 3,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": -5
+          }
+        ]
+      }
+    },
+    "backloaded": {
+      "normal": {
+        "staffOK": true,
+        "cashOK": false,
+        "rights": true,
+        "pass": false,
+        "minimumReserve": 8,
+        "minimumAdditionalReserve": 8,
+        "finalCash": 6,
+        "steps": [
+          {
+            "t": 1,
+            "receipts": 2,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": -8
+          },
+          {
+            "t": 2,
+            "receipts": 12,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": -6
+          },
+          {
+            "t": 3,
+            "receipts": 22,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 6
+          }
+        ]
+      },
+      "abstain": {
+        "staffOK": true,
+        "cashOK": false,
+        "rights": true,
+        "pass": false,
+        "minimumReserve": 10,
+        "minimumAdditionalReserve": 10,
+        "finalCash": 0,
+        "steps": [
+          {
+            "t": 1,
+            "receipts": 0,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": -10
+          },
+          {
+            "t": 2,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": -10
+          },
+          {
+            "t": 3,
+            "receipts": 20,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 0
+          }
+        ]
+      },
+      "joint": {
+        "staffOK": true,
+        "cashOK": false,
+        "rights": true,
+        "pass": false,
+        "minimumReserve": 15,
+        "minimumAdditionalReserve": 15,
+        "finalCash": -5,
+        "steps": [
+          {
+            "t": 1,
+            "receipts": 0,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": -10
+          },
+          {
+            "t": 2,
+            "receipts": 10,
+            "regular": 2,
+            "replacement": 2,
+            "short": 0,
+            "fullCost": 15,
+            "cash": -15
+          },
+          {
+            "t": 3,
+            "receipts": 20,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": -5
+          }
+        ]
+      }
+    },
+    "cashOnly": {
+      "normal": {
+        "staffOK": true,
+        "cashOK": true,
+        "rights": true,
+        "pass": true,
+        "minimumReserve": 0,
+        "minimumAdditionalReserve": 0,
+        "finalCash": 16,
+        "steps": [
+          {
+            "t": 1,
+            "receipts": 12,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 12
+          },
+          {
+            "t": 2,
+            "receipts": 12,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 14
+          },
+          {
+            "t": 3,
+            "receipts": 12,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 16
+          }
+        ]
+      },
+      "abstain": {
+        "staffOK": true,
+        "cashOK": true,
+        "rights": true,
+        "pass": true,
+        "minimumReserve": 0,
+        "minimumAdditionalReserve": 0,
+        "finalCash": 10,
+        "steps": [
+          {
+            "t": 1,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 10
+          },
+          {
+            "t": 2,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 10
+          },
+          {
+            "t": 3,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 10
+          }
+        ]
+      },
+      "joint": {
+        "staffOK": false,
+        "cashOK": true,
+        "rights": true,
+        "pass": false,
+        "minimumReserve": 5,
+        "minimumAdditionalReserve": 0,
+        "finalCash": 5,
+        "steps": [
+          {
+            "t": 1,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 10
+          },
+          {
+            "t": 2,
+            "receipts": 10,
+            "regular": 2,
+            "replacement": 0,
+            "short": 2,
+            "fullCost": 15,
+            "cash": 5
+          },
+          {
+            "t": 3,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 5
+          }
+        ]
+      }
+    },
+    "stressReady": {
+      "normal": {
+        "staffOK": true,
+        "cashOK": true,
+        "rights": true,
+        "pass": true,
+        "minimumReserve": 0,
+        "minimumAdditionalReserve": 0,
+        "finalCash": 11,
+        "steps": [
+          {
+            "t": 1,
+            "receipts": 12,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 7
+          },
+          {
+            "t": 2,
+            "receipts": 12,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 9
+          },
+          {
+            "t": 3,
+            "receipts": 12,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 11
+          }
+        ]
+      },
+      "abstain": {
+        "staffOK": true,
+        "cashOK": true,
+        "rights": true,
+        "pass": true,
+        "minimumReserve": 0,
+        "minimumAdditionalReserve": 0,
+        "finalCash": 5,
+        "steps": [
+          {
+            "t": 1,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 5
+          },
+          {
+            "t": 2,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 5
+          },
+          {
+            "t": 3,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 5
+          }
+        ]
+      },
+      "joint": {
+        "staffOK": true,
+        "cashOK": true,
+        "rights": true,
+        "pass": true,
+        "minimumReserve": 5,
+        "minimumAdditionalReserve": 0,
+        "finalCash": 0,
+        "steps": [
+          {
+            "t": 1,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 5
+          },
+          {
+            "t": 2,
+            "receipts": 10,
+            "regular": 2,
+            "replacement": 2,
+            "short": 0,
+            "fullCost": 15,
+            "cash": 0
+          },
+          {
+            "t": 3,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 0
+          }
+        ]
+      }
+    },
+    "gated": {
+      "normal": {
+        "staffOK": true,
+        "cashOK": true,
+        "rights": false,
+        "pass": false,
+        "minimumReserve": 0,
+        "minimumAdditionalReserve": 0,
+        "finalCash": 11,
+        "steps": [
+          {
+            "t": 1,
+            "receipts": 12,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 7
+          },
+          {
+            "t": 2,
+            "receipts": 12,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 9
+          },
+          {
+            "t": 3,
+            "receipts": 12,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 11
+          }
+        ]
+      },
+      "abstain": {
+        "staffOK": true,
+        "cashOK": true,
+        "rights": false,
+        "pass": false,
+        "minimumReserve": 0,
+        "minimumAdditionalReserve": 0,
+        "finalCash": 5,
+        "steps": [
+          {
+            "t": 1,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 5
+          },
+          {
+            "t": 2,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 5
+          },
+          {
+            "t": 3,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 5
+          }
+        ]
+      },
+      "joint": {
+        "staffOK": true,
+        "cashOK": true,
+        "rights": false,
+        "pass": false,
+        "minimumReserve": 5,
+        "minimumAdditionalReserve": 0,
+        "finalCash": 0,
+        "steps": [
+          {
+            "t": 1,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 5
+          },
+          {
+            "t": 2,
+            "receipts": 10,
+            "regular": 2,
+            "replacement": 2,
+            "short": 0,
+            "fullCost": 15,
+            "cash": 0
+          },
+          {
+            "t": 3,
+            "receipts": 10,
+            "regular": 3,
+            "replacement": 0,
+            "short": 0,
+            "fullCost": 10,
+            "cash": 0
+          }
+        ]
+      }
+    }
+  }
+}
