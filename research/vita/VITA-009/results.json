@@ -1,0 +1,911 @@
+{
+  "status": "SYNTHETIC_IDENTIFIABILITY_CHECK",
+  "population": 8,
+  "slots": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "pairTypes": [
+    "AB",
+    "AC",
+    "AD",
+    "BC",
+    "BD",
+    "CD"
+  ],
+  "worlds": [
+    {
+      "counts": [
+        0,
+        0,
+        4,
+        4,
+        0,
+        0
+      ],
+      "marg": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "coverage": [
+        {
+          "pair": "AB",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "AC",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "AD",
+          "coverage": 4,
+          "twoOptions": 4
+        },
+        {
+          "pair": "BC",
+          "coverage": 4,
+          "twoOptions": 4
+        },
+        {
+          "pair": "BD",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "CD",
+          "coverage": 8,
+          "twoOptions": 0
+        }
+      ],
+      "best": 8,
+      "average": 6.666666666666667
+    },
+    {
+      "counts": [
+        0,
+        1,
+        3,
+        3,
+        1,
+        0
+      ],
+      "marg": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "coverage": [
+        {
+          "pair": "AB",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "AC",
+          "coverage": 7,
+          "twoOptions": 1
+        },
+        {
+          "pair": "AD",
+          "coverage": 5,
+          "twoOptions": 3
+        },
+        {
+          "pair": "BC",
+          "coverage": 5,
+          "twoOptions": 3
+        },
+        {
+          "pair": "BD",
+          "coverage": 7,
+          "twoOptions": 1
+        },
+        {
+          "pair": "CD",
+          "coverage": 8,
+          "twoOptions": 0
+        }
+      ],
+      "best": 8,
+      "average": 6.666666666666667
+    },
+    {
+      "counts": [
+        0,
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "marg": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "coverage": [
+        {
+          "pair": "AB",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "AC",
+          "coverage": 6,
+          "twoOptions": 2
+        },
+        {
+          "pair": "AD",
+          "coverage": 6,
+          "twoOptions": 2
+        },
+        {
+          "pair": "BC",
+          "coverage": 6,
+          "twoOptions": 2
+        },
+        {
+          "pair": "BD",
+          "coverage": 6,
+          "twoOptions": 2
+        },
+        {
+          "pair": "CD",
+          "coverage": 8,
+          "twoOptions": 0
+        }
+      ],
+      "best": 8,
+      "average": 6.666666666666667
+    },
+    {
+      "counts": [
+        0,
+        3,
+        1,
+        1,
+        3,
+        0
+      ],
+      "marg": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "coverage": [
+        {
+          "pair": "AB",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "AC",
+          "coverage": 5,
+          "twoOptions": 3
+        },
+        {
+          "pair": "AD",
+          "coverage": 7,
+          "twoOptions": 1
+        },
+        {
+          "pair": "BC",
+          "coverage": 7,
+          "twoOptions": 1
+        },
+        {
+          "pair": "BD",
+          "coverage": 5,
+          "twoOptions": 3
+        },
+        {
+          "pair": "CD",
+          "coverage": 8,
+          "twoOptions": 0
+        }
+      ],
+      "best": 8,
+      "average": 6.666666666666667
+    },
+    {
+      "counts": [
+        0,
+        4,
+        0,
+        0,
+        4,
+        0
+      ],
+      "marg": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "coverage": [
+        {
+          "pair": "AB",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "AC",
+          "coverage": 4,
+          "twoOptions": 4
+        },
+        {
+          "pair": "AD",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "BC",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "BD",
+          "coverage": 4,
+          "twoOptions": 4
+        },
+        {
+          "pair": "CD",
+          "coverage": 8,
+          "twoOptions": 0
+        }
+      ],
+      "best": 8,
+      "average": 6.666666666666667
+    },
+    {
+      "counts": [
+        1,
+        0,
+        3,
+        3,
+        0,
+        1
+      ],
+      "marg": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "coverage": [
+        {
+          "pair": "AB",
+          "coverage": 7,
+          "twoOptions": 1
+        },
+        {
+          "pair": "AC",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "AD",
+          "coverage": 5,
+          "twoOptions": 3
+        },
+        {
+          "pair": "BC",
+          "coverage": 5,
+          "twoOptions": 3
+        },
+        {
+          "pair": "BD",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "CD",
+          "coverage": 7,
+          "twoOptions": 1
+        }
+      ],
+      "best": 8,
+      "average": 6.666666666666667
+    },
+    {
+      "counts": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      "marg": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "coverage": [
+        {
+          "pair": "AB",
+          "coverage": 7,
+          "twoOptions": 1
+        },
+        {
+          "pair": "AC",
+          "coverage": 7,
+          "twoOptions": 1
+        },
+        {
+          "pair": "AD",
+          "coverage": 6,
+          "twoOptions": 2
+        },
+        {
+          "pair": "BC",
+          "coverage": 6,
+          "twoOptions": 2
+        },
+        {
+          "pair": "BD",
+          "coverage": 7,
+          "twoOptions": 1
+        },
+        {
+          "pair": "CD",
+          "coverage": 7,
+          "twoOptions": 1
+        }
+      ],
+      "best": 7,
+      "average": 6.666666666666667
+    },
+    {
+      "counts": [
+        1,
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      "marg": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "coverage": [
+        {
+          "pair": "AB",
+          "coverage": 7,
+          "twoOptions": 1
+        },
+        {
+          "pair": "AC",
+          "coverage": 6,
+          "twoOptions": 2
+        },
+        {
+          "pair": "AD",
+          "coverage": 7,
+          "twoOptions": 1
+        },
+        {
+          "pair": "BC",
+          "coverage": 7,
+          "twoOptions": 1
+        },
+        {
+          "pair": "BD",
+          "coverage": 6,
+          "twoOptions": 2
+        },
+        {
+          "pair": "CD",
+          "coverage": 7,
+          "twoOptions": 1
+        }
+      ],
+      "best": 7,
+      "average": 6.666666666666667
+    },
+    {
+      "counts": [
+        1,
+        3,
+        0,
+        0,
+        3,
+        1
+      ],
+      "marg": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "coverage": [
+        {
+          "pair": "AB",
+          "coverage": 7,
+          "twoOptions": 1
+        },
+        {
+          "pair": "AC",
+          "coverage": 5,
+          "twoOptions": 3
+        },
+        {
+          "pair": "AD",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "BC",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "BD",
+          "coverage": 5,
+          "twoOptions": 3
+        },
+        {
+          "pair": "CD",
+          "coverage": 7,
+          "twoOptions": 1
+        }
+      ],
+      "best": 8,
+      "average": 6.666666666666667
+    },
+    {
+      "counts": [
+        2,
+        0,
+        2,
+        2,
+        0,
+        2
+      ],
+      "marg": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "coverage": [
+        {
+          "pair": "AB",
+          "coverage": 6,
+          "twoOptions": 2
+        },
+        {
+          "pair": "AC",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "AD",
+          "coverage": 6,
+          "twoOptions": 2
+        },
+        {
+          "pair": "BC",
+          "coverage": 6,
+          "twoOptions": 2
+        },
+        {
+          "pair": "BD",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "CD",
+          "coverage": 6,
+          "twoOptions": 2
+        }
+      ],
+      "best": 8,
+      "average": 6.666666666666667
+    },
+    {
+      "counts": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "marg": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "coverage": [
+        {
+          "pair": "AB",
+          "coverage": 6,
+          "twoOptions": 2
+        },
+        {
+          "pair": "AC",
+          "coverage": 7,
+          "twoOptions": 1
+        },
+        {
+          "pair": "AD",
+          "coverage": 7,
+          "twoOptions": 1
+        },
+        {
+          "pair": "BC",
+          "coverage": 7,
+          "twoOptions": 1
+        },
+        {
+          "pair": "BD",
+          "coverage": 7,
+          "twoOptions": 1
+        },
+        {
+          "pair": "CD",
+          "coverage": 6,
+          "twoOptions": 2
+        }
+      ],
+      "best": 7,
+      "average": 6.666666666666667
+    },
+    {
+      "counts": [
+        2,
+        2,
+        0,
+        0,
+        2,
+        2
+      ],
+      "marg": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "coverage": [
+        {
+          "pair": "AB",
+          "coverage": 6,
+          "twoOptions": 2
+        },
+        {
+          "pair": "AC",
+          "coverage": 6,
+          "twoOptions": 2
+        },
+        {
+          "pair": "AD",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "BC",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "BD",
+          "coverage": 6,
+          "twoOptions": 2
+        },
+        {
+          "pair": "CD",
+          "coverage": 6,
+          "twoOptions": 2
+        }
+      ],
+      "best": 8,
+      "average": 6.666666666666667
+    },
+    {
+      "counts": [
+        3,
+        0,
+        1,
+        1,
+        0,
+        3
+      ],
+      "marg": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "coverage": [
+        {
+          "pair": "AB",
+          "coverage": 5,
+          "twoOptions": 3
+        },
+        {
+          "pair": "AC",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "AD",
+          "coverage": 7,
+          "twoOptions": 1
+        },
+        {
+          "pair": "BC",
+          "coverage": 7,
+          "twoOptions": 1
+        },
+        {
+          "pair": "BD",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "CD",
+          "coverage": 5,
+          "twoOptions": 3
+        }
+      ],
+      "best": 8,
+      "average": 6.666666666666667
+    },
+    {
+      "counts": [
+        3,
+        1,
+        0,
+        0,
+        1,
+        3
+      ],
+      "marg": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "coverage": [
+        {
+          "pair": "AB",
+          "coverage": 5,
+          "twoOptions": 3
+        },
+        {
+          "pair": "AC",
+          "coverage": 7,
+          "twoOptions": 1
+        },
+        {
+          "pair": "AD",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "BC",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "BD",
+          "coverage": 7,
+          "twoOptions": 1
+        },
+        {
+          "pair": "CD",
+          "coverage": 5,
+          "twoOptions": 3
+        }
+      ],
+      "best": 8,
+      "average": 6.666666666666667
+    },
+    {
+      "counts": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "marg": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "coverage": [
+        {
+          "pair": "AB",
+          "coverage": 4,
+          "twoOptions": 4
+        },
+        {
+          "pair": "AC",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "AD",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "BC",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "BD",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "CD",
+          "coverage": 4,
+          "twoOptions": 4
+        }
+      ],
+      "best": 8,
+      "average": 6.666666666666667
+    }
+  ],
+  "verifiedWorlds": 15,
+  "summaries": [
+    {
+      "pair": "AB",
+      "min": 4,
+      "max": 8
+    },
+    {
+      "pair": "AC",
+      "min": 4,
+      "max": 8
+    },
+    {
+      "pair": "AD",
+      "min": 4,
+      "max": 8
+    },
+    {
+      "pair": "BC",
+      "min": 4,
+      "max": 8
+    },
+    {
+      "pair": "BD",
+      "min": 4,
+      "max": 8
+    },
+    {
+      "pair": "CD",
+      "min": 4,
+      "max": 8
+    }
+  ],
+  "bestCoverageRange": [
+    7,
+    8
+  ],
+  "uniformPairExpectedCoverage": 6.666666666666667,
+  "oneCancellationCoverage": 4,
+  "examples": [
+    {
+      "counts": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "marg": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "coverage": [
+        {
+          "pair": "AB",
+          "coverage": 4,
+          "twoOptions": 4
+        },
+        {
+          "pair": "AC",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "AD",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "BC",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "BD",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "CD",
+          "coverage": 4,
+          "twoOptions": 4
+        }
+      ],
+      "best": 8,
+      "average": 6.666666666666667
+    },
+    {
+      "counts": [
+        0,
+        4,
+        0,
+        0,
+        4,
+        0
+      ],
+      "marg": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "coverage": [
+        {
+          "pair": "AB",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "AC",
+          "coverage": 4,
+          "twoOptions": 4
+        },
+        {
+          "pair": "AD",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "BC",
+          "coverage": 8,
+          "twoOptions": 0
+        },
+        {
+          "pair": "BD",
+          "coverage": 4,
+          "twoOptions": 4
+        },
+        {
+          "pair": "CD",
+          "coverage": 8,
+          "twoOptions": 0
+        }
+      ],
+      "best": 8,
+      "average": 6.666666666666667
+    }
+  ]
+}
