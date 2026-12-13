@@ -1,0 +1,85 @@
+{
+  "scope": "static substring and line checks only; no live IP-043 execution",
+  "sourceAudit": [
+    {
+      "file": 0,
+      "id": "same-operator-keys",
+      "needle": "keys=Object.fromEntries([...p.roles,'journal','account'].map(k=>[k,c.generateKeyPairSync('ed25519')]))",
+      "path": "research/interdependent-prosperity/IP-043/app.cjs",
+      "blob": "b88c27090c1312db12be0cd67d1b17da2978780c",
+      "line": 12
+    },
+    {
+      "file": 0,
+      "id": "historical-not-current",
+      "needle": "standing:'HISTORICAL_NOT_CURRENT',mode:'SYNTHETIC',policy,archive:db.exportLog(cp),actionAuthority:'NONE'",
+      "path": "research/interdependent-prosperity/IP-043/app.cjs",
+      "blob": "b88c27090c1312db12be0cd67d1b17da2978780c",
+      "line": 38
+    },
+    {
+      "file": 0,
+      "id": "stale-form-rejected",
+      "needle": "ok(data.get('checkpoint')===cp.head,'stale_form')",
+      "path": "research/interdependent-prosperity/IP-043/app.cjs",
+      "blob": "b88c27090c1312db12be0cd67d1b17da2978780c",
+      "line": 25
+    },
+    {
+      "file": 0,
+      "id": "append-before-success",
+      "needle": "act(new URLSearchParams(Buffer.concat(chunks).toString('utf8')));res.writeHead(303",
+      "path": "research/interdependent-prosperity/IP-043/app.cjs",
+      "blob": "b88c27090c1312db12be0cd67d1b17da2978780c",
+      "line": 38
+    },
+    {
+      "file": 0,
+      "id": "error-response",
+      "needle": "send(409,render('',e.message))",
+      "path": "research/interdependent-prosperity/IP-043/app.cjs",
+      "blob": "b88c27090c1312db12be0cd67d1b17da2978780c",
+      "line": 38
+    },
+    {
+      "file": 1,
+      "id": "withdrawal-transition",
+      "needle": "case 'withdraw':shape(b,['proposal']);ok(['PROPOSED','APPROVED'].includes(state)",
+      "path": "research/interdependent-prosperity/IP-042/participation.cjs",
+      "blob": "bb661db0fb557a8aee160326a1a86f14b10a8d69",
+      "line": 21
+    },
+    {
+      "file": 1,
+      "id": "reserved-dispute-slot",
+      "needle": "ok(pin.count<23||event.kind==='dispute','reserved_dispute_slot')",
+      "path": "research/interdependent-prosperity/IP-042/participation.cjs",
+      "blob": "bb661db0fb557a8aee160326a1a86f14b10a8d69",
+      "line": 38
+    },
+    {
+      "file": 1,
+      "id": "bounded-replay",
+      "needle": "events.length<=24,'event_limit'",
+      "path": "research/interdependent-prosperity/IP-042/participation.cjs",
+      "blob": "bb661db0fb557a8aee160326a1a86f14b10a8d69",
+      "line": 13
+    },
+    {
+      "file": 2,
+      "id": "no-independent-authority",
+      "needle": "One operator holds every role key",
+      "path": "research/interdependent-prosperity/IP-043/RESULT.md",
+      "blob": "d26d971ca6fe7a7e6b03f938fdaf8d82a74da8ae",
+      "line": 11
+    },
+    {
+      "file": 2,
+      "id": "capacity-withdrawal-limitation",
+      "needle": "This can also prevent withdrawal before observation at capacity",
+      "path": "research/interdependent-prosperity/IP-043/RESULT.md",
+      "blob": "d26d971ca6fe7a7e6b03f938fdaf8d82a74da8ae",
+      "line": 11
+    }
+  ]
+}
