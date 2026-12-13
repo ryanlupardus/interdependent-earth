@@ -1,0 +1,5798 @@
+{
+  "checks": 9,
+  "profileCount": 81,
+  "baseCount": 27,
+  "stressCount": 17,
+  "singleCount": 17,
+  "mixedCount": 0,
+  "baseMixedCount": 5,
+  "individual": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "menuCount": 256,
+  "guaranteedMenuCount": 1,
+  "best": {
+    "profile": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "costs": [
+      28700,
+      57200,
+      85700,
+      114200
+    ],
+    "stress": [
+      29250,
+      58300,
+      87350,
+      116400
+    ],
+    "saving": 18200,
+    "stressSaving": 12700,
+    "baseOK": true,
+    "stressOK": true,
+    "reasons": []
+  },
+  "bestSingle": {
+    "profile": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "costs": [
+      28700,
+      57200,
+      85700,
+      114200
+    ],
+    "stress": [
+      29250,
+      58300,
+      87350,
+      116400
+    ],
+    "saving": 18200,
+    "stressSaving": 12700,
+    "baseOK": true,
+    "stressOK": true,
+    "reasons": []
+  },
+  "all1": {
+    "profile": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "costs": [
+      28700,
+      57200,
+      85700,
+      114200
+    ],
+    "stress": [
+      29250,
+      58300,
+      87350,
+      116400
+    ],
+    "saving": 18200,
+    "stressSaving": 12700,
+    "baseOK": true,
+    "stressOK": true,
+    "reasons": []
+  },
+  "all2": {
+    "profile": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "costs": [
+      29100,
+      58000,
+      86900,
+      115800
+    ],
+    "stress": [
+      29650,
+      59100,
+      88550,
+      118000
+    ],
+    "saving": 14200,
+    "stressSaving": 8700,
+    "baseOK": true,
+    "stressOK": true,
+    "reasons": []
+  },
+  "withdrawals": [
+    {
+      "offer": 1,
+      "outcomes": [
+        {
+          "profile": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "costs": [
+            31000,
+            57422,
+            86033,
+            114645
+          ],
+          "stress": [
+            31000,
+            58589,
+            87783,
+            116978
+          ],
+          "saving": 14900,
+          "stressSaving": 9650,
+          "baseOK": true,
+          "stressOK": true,
+          "reasons": []
+        },
+        {
+          "profile": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "costs": [
+            28950,
+            61000,
+            86450,
+            115200
+          ],
+          "stress": [
+            29575,
+            61000,
+            88325,
+            117700
+          ],
+          "saving": 12400,
+          "stressSaving": 7400,
+          "baseOK": true,
+          "stressOK": true,
+          "reasons": []
+        },
+        {
+          "profile": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "costs": [
+            29129,
+            58057,
+            91000,
+            115914
+          ],
+          "stress": [
+            29808,
+            59414,
+            91000,
+            118628
+          ],
+          "saving": 9900,
+          "stressSaving": 5150,
+          "baseOK": true,
+          "stressOK": true,
+          "reasons": []
+        },
+        {
+          "profile": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "costs": [
+            29367,
+            58533,
+            87700,
+            121000
+          ],
+          "stress": [
+            30117,
+            60033,
+            89950,
+            121000
+          ],
+          "saving": 7400,
+          "stressSaving": 2900,
+          "baseOK": true,
+          "stressOK": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "offer": 2,
+      "outcomes": [
+        {
+          "profile": [
+            0,
+            2,
+            2,
+            2
+          ],
+          "costs": [
+            31000,
+            58089,
+            87033,
+            115978
+          ],
+          "stress": [
+            31000,
+            59256,
+            88783,
+            118311
+          ],
+          "saving": 11900,
+          "stressSaving": 6650,
+          "baseOK": true,
+          "stressOK": true,
+          "reasons": []
+        },
+        {
+          "profile": [
+            2,
+            0,
+            2,
+            2
+          ],
+          "costs": [
+            29200,
+            61000,
+            87200,
+            116200
+          ],
+          "stress": [
+            29825,
+            61000,
+            89075,
+            118700
+          ],
+          "saving": 10400,
+          "stressSaving": 5400,
+          "baseOK": true,
+          "stressOK": true,
+          "reasons": []
+        },
+        {
+          "profile": [
+            2,
+            2,
+            0,
+            2
+          ],
+          "costs": [
+            29271,
+            58343,
+            91000,
+            116486
+          ],
+          "stress": [
+            29950,
+            59700,
+            91000,
+            119200
+          ],
+          "saving": 8900,
+          "stressSaving": 4150,
+          "baseOK": true,
+          "stressOK": true,
+          "reasons": []
+        },
+        {
+          "profile": [
+            2,
+            2,
+            2,
+            0
+          ],
+          "costs": [
+            29367,
+            58533,
+            87700,
+            121000
+          ],
+          "stress": [
+            30117,
+            60033,
+            89950,
+            121000
+          ],
+          "saving": 7400,
+          "stressSaving": 2900,
+          "baseOK": true,
+          "stressOK": true,
+          "reasons": []
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "profile": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "costs": [
+        31000,
+        61000,
+        91000,
+        121000
+      ],
+      "stress": [
+        31000,
+        61000,
+        91000,
+        121000
+      ],
+      "saving": 0,
+      "stressSaving": 0,
+      "baseOK": true,
+      "stressOK": true,
+      "reasons": []
+    },
+    {
+      "profile": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "costs": [
+        37700,
+        61000,
+        91000,
+        121000
+      ],
+      "stress": [
+        40950,
+        61000,
+        91000,
+        121000
+      ],
+      "saving": -6700,
+      "stressSaving": -9950,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "costs": [
+        32700,
+        61000,
+        91000,
+        121000
+      ],
+      "stress": [
+        35950,
+        61000,
+        91000,
+        121000
+      ],
+      "saving": -1700,
+      "stressSaving": -4950,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "costs": [
+        31000,
+        65200,
+        91000,
+        121000
+      ],
+      "stress": [
+        31000,
+        68700,
+        91000,
+        121000
+      ],
+      "saving": -4200,
+      "stressSaving": -7700,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "costs": [
+        31033,
+        61867,
+        91000,
+        121000
+      ],
+      "stress": [
+        32283,
+        64367,
+        91000,
+        121000
+      ],
+      "saving": -900,
+      "stressSaving": -4650,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "costs": [
+        32700,
+        65200,
+        91000,
+        121000
+      ],
+      "stress": [
+        35950,
+        68700,
+        91000,
+        121000
+      ],
+      "saving": -5900,
+      "stressSaving": -12650,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "costs": [
+        31000,
+        61200,
+        91000,
+        121000
+      ],
+      "stress": [
+        31000,
+        64700,
+        91000,
+        121000
+      ],
+      "saving": -200,
+      "stressSaving": -3700,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "costs": [
+        37700,
+        61200,
+        91000,
+        121000
+      ],
+      "stress": [
+        40950,
+        64700,
+        91000,
+        121000
+      ],
+      "saving": -6900,
+      "stressSaving": -13650,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "costs": [
+        30033,
+        59867,
+        91000,
+        121000
+      ],
+      "stress": [
+        31283,
+        62367,
+        91000,
+        121000
+      ],
+      "saving": 2100,
+      "stressSaving": -1650,
+      "baseOK": true,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "costs": [
+        31000,
+        61000,
+        92700,
+        121000
+      ],
+      "stress": [
+        31000,
+        61000,
+        96450,
+        121000
+      ],
+      "saving": -1700,
+      "stressSaving": -5450,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "costs": [
+        30200,
+        61000,
+        90200,
+        121000
+      ],
+      "stress": [
+        31200,
+        61000,
+        93200,
+        121000
+      ],
+      "saving": 1600,
+      "stressSaving": -2400,
+      "baseOK": true,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "costs": [
+        32700,
+        61000,
+        92700,
+        121000
+      ],
+      "stress": [
+        35950,
+        61000,
+        96450,
+        121000
+      ],
+      "saving": -3400,
+      "stressSaving": -10400,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "costs": [
+        31000,
+        59200,
+        88700,
+        121000
+      ],
+      "stress": [
+        31000,
+        60900,
+        91250,
+        121000
+      ],
+      "saving": 4100,
+      "stressSaving": -150,
+      "baseOK": true,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "costs": [
+        29367,
+        58533,
+        87700,
+        121000
+      ],
+      "stress": [
+        30117,
+        60033,
+        89950,
+        121000
+      ],
+      "saving": 7400,
+      "stressSaving": 2900,
+      "baseOK": true,
+      "stressOK": true,
+      "reasons": []
+    },
+    {
+      "profile": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "costs": [
+        32700,
+        59200,
+        88700,
+        121000
+      ],
+      "stress": [
+        35950,
+        60900,
+        91250,
+        121000
+      ],
+      "saving": 2400,
+      "stressSaving": -5100,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "costs": [
+        31000,
+        61200,
+        92700,
+        121000
+      ],
+      "stress": [
+        31000,
+        64700,
+        96450,
+        121000
+      ],
+      "saving": -1900,
+      "stressSaving": -9150,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "costs": [
+        30200,
+        61200,
+        90200,
+        121000
+      ],
+      "stress": [
+        31200,
+        64700,
+        93200,
+        121000
+      ],
+      "saving": 1400,
+      "stressSaving": -6100,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        2,
+        1,
+        0
+      ],
+      "costs": [
+        30033,
+        59867,
+        92700,
+        121000
+      ],
+      "stress": [
+        31283,
+        62367,
+        96450,
+        121000
+      ],
+      "saving": 400,
+      "stressSaving": -7100,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "costs": [
+        31000,
+        61000,
+        89700,
+        121000
+      ],
+      "stress": [
+        31000,
+        61000,
+        93450,
+        121000
+      ],
+      "saving": 1300,
+      "stressSaving": -2450,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "costs": [
+        37700,
+        61000,
+        89700,
+        121000
+      ],
+      "stress": [
+        40950,
+        61000,
+        93450,
+        121000
+      ],
+      "saving": -5400,
+      "stressSaving": -12400,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "costs": [
+        29700,
+        61000,
+        88700,
+        121000
+      ],
+      "stress": [
+        30700,
+        61000,
+        91700,
+        121000
+      ],
+      "saving": 3600,
+      "stressSaving": -400,
+      "baseOK": true,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "costs": [
+        31000,
+        65200,
+        89700,
+        121000
+      ],
+      "stress": [
+        31000,
+        68700,
+        93450,
+        121000
+      ],
+      "saving": -2900,
+      "stressSaving": -10150,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "costs": [
+        31033,
+        61867,
+        89700,
+        121000
+      ],
+      "stress": [
+        32283,
+        64367,
+        93450,
+        121000
+      ],
+      "saving": 400,
+      "stressSaving": -7100,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        1,
+        2,
+        0
+      ],
+      "costs": [
+        29700,
+        65200,
+        88700,
+        121000
+      ],
+      "stress": [
+        30700,
+        68700,
+        91700,
+        121000
+      ],
+      "saving": -600,
+      "stressSaving": -8100,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        0,
+        2,
+        2,
+        0
+      ],
+      "costs": [
+        31000,
+        58800,
+        88100,
+        121000
+      ],
+      "stress": [
+        31000,
+        60500,
+        90650,
+        121000
+      ],
+      "saving": 5100,
+      "stressSaving": 850,
+      "baseOK": true,
+      "stressOK": true,
+      "reasons": []
+    },
+    {
+      "profile": [
+        1,
+        2,
+        2,
+        0
+      ],
+      "costs": [
+        37700,
+        58800,
+        88100,
+        121000
+      ],
+      "stress": [
+        40950,
+        60500,
+        90650,
+        121000
+      ],
+      "saving": -1600,
+      "stressSaving": -9100,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "costs": [
+        29367,
+        58533,
+        87700,
+        121000
+      ],
+      "stress": [
+        30117,
+        60033,
+        89950,
+        121000
+      ],
+      "saving": 7400,
+      "stressSaving": 2900,
+      "baseOK": true,
+      "stressOK": true,
+      "reasons": []
+    },
+    {
+      "profile": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "costs": [
+        31000,
+        61000,
+        91000,
+        120200
+      ],
+      "stress": [
+        31000,
+        61000,
+        91000,
+        124200
+      ],
+      "saving": 800,
+      "stressSaving": -3200,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "costs": [
+        29700,
+        61000,
+        91000,
+        118200
+      ],
+      "stress": [
+        30550,
+        61000,
+        91000,
+        121600
+      ],
+      "saving": 4100,
+      "stressSaving": -150,
+      "baseOK": true,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "costs": [
+        32700,
+        61000,
+        91000,
+        120200
+      ],
+      "stress": [
+        35950,
+        61000,
+        91000,
+        124200
+      ],
+      "saving": -900,
+      "stressSaving": -8150,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "costs": [
+        31000,
+        58533,
+        91000,
+        116867
+      ],
+      "stress": [
+        31000,
+        60033,
+        91000,
+        119867
+      ],
+      "saving": 6600,
+      "stressSaving": 2100,
+      "baseOK": true,
+      "stressOK": true,
+      "reasons": []
+    },
+    {
+      "profile": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "costs": [
+        29129,
+        58057,
+        91000,
+        115914
+      ],
+      "stress": [
+        29808,
+        59414,
+        91000,
+        118628
+      ],
+      "saving": 9900,
+      "stressSaving": 5150,
+      "baseOK": true,
+      "stressOK": true,
+      "reasons": []
+    },
+    {
+      "profile": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "costs": [
+        32700,
+        58533,
+        91000,
+        116867
+      ],
+      "stress": [
+        35950,
+        60033,
+        91000,
+        119867
+      ],
+      "saving": 4900,
+      "stressSaving": -2850,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "costs": [
+        31000,
+        61200,
+        91000,
+        120200
+      ],
+      "stress": [
+        31000,
+        64700,
+        91000,
+        124200
+      ],
+      "saving": 600,
+      "stressSaving": -6900,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "costs": [
+        29700,
+        61200,
+        91000,
+        118200
+      ],
+      "stress": [
+        30550,
+        64700,
+        91000,
+        121600
+      ],
+      "saving": 3900,
+      "stressSaving": -3850,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        2,
+        0,
+        1
+      ],
+      "costs": [
+        30033,
+        59867,
+        91000,
+        120200
+      ],
+      "stress": [
+        31283,
+        62367,
+        91000,
+        124200
+      ],
+      "saving": 2900,
+      "stressSaving": -4850,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "costs": [
+        31000,
+        61000,
+        86986,
+        115914
+      ],
+      "stress": [
+        31000,
+        61000,
+        89022,
+        118628
+      ],
+      "saving": 9100,
+      "stressSaving": 4350,
+      "baseOK": true,
+      "stressOK": true,
+      "reasons": []
+    },
+    {
+      "profile": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "costs": [
+        28950,
+        61000,
+        86450,
+        115200
+      ],
+      "stress": [
+        29575,
+        61000,
+        88325,
+        117700
+      ],
+      "saving": 12400,
+      "stressSaving": 7400,
+      "baseOK": true,
+      "stressOK": true,
+      "reasons": []
+    },
+    {
+      "profile": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "costs": [
+        32700,
+        61000,
+        86986,
+        115914
+      ],
+      "stress": [
+        35950,
+        61000,
+        89022,
+        118628
+      ],
+      "saving": 7400,
+      "stressSaving": -600,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "costs": [
+        31000,
+        57422,
+        86033,
+        114645
+      ],
+      "stress": [
+        31000,
+        58589,
+        87783,
+        116978
+      ],
+      "saving": 14900,
+      "stressSaving": 9650,
+      "baseOK": true,
+      "stressOK": true,
+      "reasons": []
+    },
+    {
+      "profile": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "costs": [
+        28700,
+        57200,
+        85700,
+        114200
+      ],
+      "stress": [
+        29250,
+        58300,
+        87350,
+        116400
+      ],
+      "saving": 18200,
+      "stressSaving": 12700,
+      "baseOK": true,
+      "stressOK": true,
+      "reasons": []
+    },
+    {
+      "profile": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "costs": [
+        32700,
+        57422,
+        86033,
+        114645
+      ],
+      "stress": [
+        35950,
+        58589,
+        87783,
+        116978
+      ],
+      "saving": 13200,
+      "stressSaving": 4700,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "costs": [
+        31000,
+        61200,
+        86986,
+        115914
+      ],
+      "stress": [
+        31000,
+        64700,
+        89022,
+        118628
+      ],
+      "saving": 8900,
+      "stressSaving": 650,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "costs": [
+        28950,
+        61200,
+        86450,
+        115200
+      ],
+      "stress": [
+        29575,
+        64700,
+        88325,
+        117700
+      ],
+      "saving": 12200,
+      "stressSaving": 3700,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "costs": [
+        30033,
+        59867,
+        86986,
+        115914
+      ],
+      "stress": [
+        31283,
+        62367,
+        89022,
+        118628
+      ],
+      "saving": 11200,
+      "stressSaving": 2700,
+      "baseOK": true,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "costs": [
+        31000,
+        61000,
+        89700,
+        120200
+      ],
+      "stress": [
+        31000,
+        61000,
+        93450,
+        124200
+      ],
+      "saving": 2100,
+      "stressSaving": -5650,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "costs": [
+        29700,
+        61000,
+        89700,
+        118200
+      ],
+      "stress": [
+        30550,
+        61000,
+        93450,
+        121600
+      ],
+      "saving": 5400,
+      "stressSaving": -2600,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "costs": [
+        29700,
+        61000,
+        88700,
+        120200
+      ],
+      "stress": [
+        30700,
+        61000,
+        91700,
+        124200
+      ],
+      "saving": 4400,
+      "stressSaving": -3600,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "costs": [
+        31000,
+        58533,
+        89700,
+        116867
+      ],
+      "stress": [
+        31000,
+        60033,
+        93450,
+        119867
+      ],
+      "saving": 7900,
+      "stressSaving": -350,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "costs": [
+        29129,
+        58057,
+        89700,
+        115914
+      ],
+      "stress": [
+        29808,
+        59414,
+        93450,
+        118628
+      ],
+      "saving": 11200,
+      "stressSaving": 2700,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "costs": [
+        29700,
+        58533,
+        88700,
+        116867
+      ],
+      "stress": [
+        30700,
+        60033,
+        91700,
+        119867
+      ],
+      "saving": 10200,
+      "stressSaving": 1700,
+      "baseOK": true,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        0,
+        2,
+        2,
+        1
+      ],
+      "costs": [
+        31000,
+        58800,
+        88100,
+        120200
+      ],
+      "stress": [
+        31000,
+        60500,
+        90650,
+        124200
+      ],
+      "saving": 5900,
+      "stressSaving": -2350,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "costs": [
+        29700,
+        58800,
+        88100,
+        118200
+      ],
+      "stress": [
+        30550,
+        60500,
+        90650,
+        121600
+      ],
+      "saving": 9200,
+      "stressSaving": 700,
+      "baseOK": true,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "costs": [
+        29367,
+        58533,
+        87700,
+        120200
+      ],
+      "stress": [
+        30117,
+        60033,
+        89950,
+        124200
+      ],
+      "saving": 8200,
+      "stressSaving": -300,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "costs": [
+        31000,
+        61000,
+        91000,
+        118200
+      ],
+      "stress": [
+        31000,
+        61000,
+        91000,
+        122200
+      ],
+      "saving": 2800,
+      "stressSaving": -1200,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        1,
+        0,
+        0,
+        2
+      ],
+      "costs": [
+        37700,
+        61000,
+        91000,
+        118200
+      ],
+      "stress": [
+        40950,
+        61000,
+        91000,
+        122200
+      ],
+      "saving": -3900,
+      "stressSaving": -11150,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "costs": [
+        29500,
+        61000,
+        91000,
+        117400
+      ],
+      "stress": [
+        30350,
+        61000,
+        91000,
+        120800
+      ],
+      "saving": 5100,
+      "stressSaving": 850,
+      "baseOK": true,
+      "stressOK": true,
+      "reasons": []
+    },
+    {
+      "profile": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "costs": [
+        31000,
+        65200,
+        91000,
+        118200
+      ],
+      "stress": [
+        31000,
+        68700,
+        91000,
+        122200
+      ],
+      "saving": -1400,
+      "stressSaving": -8900,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "costs": [
+        31033,
+        61867,
+        91000,
+        118200
+      ],
+      "stress": [
+        32283,
+        64367,
+        91000,
+        122200
+      ],
+      "saving": 1900,
+      "stressSaving": -5850,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        1,
+        0,
+        2
+      ],
+      "costs": [
+        29500,
+        65200,
+        91000,
+        117400
+      ],
+      "stress": [
+        30350,
+        68700,
+        91000,
+        120800
+      ],
+      "saving": 900,
+      "stressSaving": -6850,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "costs": [
+        31000,
+        58533,
+        91000,
+        116867
+      ],
+      "stress": [
+        31000,
+        60033,
+        91000,
+        119867
+      ],
+      "saving": 6600,
+      "stressSaving": 2100,
+      "baseOK": true,
+      "stressOK": true,
+      "reasons": []
+    },
+    {
+      "profile": [
+        1,
+        2,
+        0,
+        2
+      ],
+      "costs": [
+        37700,
+        58533,
+        91000,
+        116867
+      ],
+      "stress": [
+        40950,
+        60033,
+        91000,
+        119867
+      ],
+      "saving": -100,
+      "stressSaving": -7850,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        2,
+        0,
+        2
+      ],
+      "costs": [
+        29271,
+        58343,
+        91000,
+        116486
+      ],
+      "stress": [
+        29950,
+        59700,
+        91000,
+        119200
+      ],
+      "saving": 8900,
+      "stressSaving": 4150,
+      "baseOK": true,
+      "stressOK": true,
+      "reasons": []
+    },
+    {
+      "profile": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "costs": [
+        31000,
+        61000,
+        92700,
+        118200
+      ],
+      "stress": [
+        31000,
+        61000,
+        96450,
+        122200
+      ],
+      "saving": 1100,
+      "stressSaving": -6650,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "costs": [
+        30200,
+        61000,
+        90200,
+        118200
+      ],
+      "stress": [
+        31200,
+        61000,
+        93200,
+        122200
+      ],
+      "saving": 4400,
+      "stressSaving": -3600,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        0,
+        1,
+        2
+      ],
+      "costs": [
+        29500,
+        61000,
+        92700,
+        117400
+      ],
+      "stress": [
+        30350,
+        61000,
+        96450,
+        120800
+      ],
+      "saving": 3400,
+      "stressSaving": -4600,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "costs": [
+        31000,
+        59200,
+        88700,
+        118200
+      ],
+      "stress": [
+        31000,
+        60900,
+        91250,
+        122200
+      ],
+      "saving": 6900,
+      "stressSaving": -1350,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        },
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "costs": [
+        29367,
+        58533,
+        87700,
+        118200
+      ],
+      "stress": [
+        30117,
+        60033,
+        89950,
+        122200
+      ],
+      "saving": 10200,
+      "stressSaving": 1700,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 2,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 2,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "costs": [
+        29500,
+        59200,
+        88700,
+        117400
+      ],
+      "stress": [
+        30350,
+        60900,
+        91250,
+        120800
+      ],
+      "saving": 9200,
+      "stressSaving": 700,
+      "baseOK": true,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        0,
+        2,
+        1,
+        2
+      ],
+      "costs": [
+        31000,
+        58533,
+        92700,
+        116867
+      ],
+      "stress": [
+        31000,
+        60033,
+        96450,
+        119867
+      ],
+      "saving": 4900,
+      "stressSaving": -3350,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "costs": [
+        30200,
+        58533,
+        90200,
+        116867
+      ],
+      "stress": [
+        31200,
+        60033,
+        93200,
+        119867
+      ],
+      "saving": 8200,
+      "stressSaving": -300,
+      "baseOK": true,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "costs": [
+        29271,
+        58343,
+        92700,
+        116486
+      ],
+      "stress": [
+        29950,
+        59700,
+        96450,
+        119200
+      ],
+      "saving": 7200,
+      "stressSaving": -1300,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "costs": [
+        31000,
+        61000,
+        87414,
+        116486
+      ],
+      "stress": [
+        31000,
+        61000,
+        89450,
+        119200
+      ],
+      "saving": 8100,
+      "stressSaving": 3350,
+      "baseOK": true,
+      "stressOK": true,
+      "reasons": []
+    },
+    {
+      "profile": [
+        1,
+        0,
+        2,
+        2
+      ],
+      "costs": [
+        37700,
+        61000,
+        87414,
+        116486
+      ],
+      "stress": [
+        40950,
+        61000,
+        89450,
+        119200
+      ],
+      "saving": 1400,
+      "stressSaving": -6600,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        0,
+        2,
+        2
+      ],
+      "costs": [
+        29200,
+        61000,
+        87200,
+        116200
+      ],
+      "stress": [
+        29825,
+        61000,
+        89075,
+        118700
+      ],
+      "saving": 10400,
+      "stressSaving": 5400,
+      "baseOK": true,
+      "stressOK": true,
+      "reasons": []
+    },
+    {
+      "profile": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "costs": [
+        31000,
+        65200,
+        87414,
+        116486
+      ],
+      "stress": [
+        31000,
+        68700,
+        89450,
+        119200
+      ],
+      "saving": 3900,
+      "stressSaving": -4350,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "costs": [
+        31033,
+        61867,
+        87414,
+        116486
+      ],
+      "stress": [
+        32283,
+        64367,
+        89450,
+        119200
+      ],
+      "saving": 7200,
+      "stressSaving": -1300,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "costs": [
+        29200,
+        65200,
+        87200,
+        116200
+      ],
+      "stress": [
+        29825,
+        68700,
+        89075,
+        118700
+      ],
+      "saving": 6200,
+      "stressSaving": -2300,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "costs": [
+        31000,
+        58089,
+        87033,
+        115978
+      ],
+      "stress": [
+        31000,
+        59256,
+        88783,
+        118311
+      ],
+      "saving": 11900,
+      "stressSaving": 6650,
+      "baseOK": true,
+      "stressOK": true,
+      "reasons": []
+    },
+    {
+      "profile": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "costs": [
+        37700,
+        58089,
+        87033,
+        115978
+      ],
+      "stress": [
+        40950,
+        59256,
+        88783,
+        118311
+      ],
+      "saving": 5200,
+      "stressSaving": -3300,
+      "baseOK": false,
+      "stressOK": false,
+      "reasons": [
+        {
+          "offer": 1,
+          "code": "minimum-or-capacity"
+        },
+        {
+          "offer": 1,
+          "code": "base-loss-or-no-gain"
+        },
+        {
+          "offer": 1,
+          "code": "stress-loss-or-no-gain"
+        }
+      ]
+    },
+    {
+      "profile": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "costs": [
+        29100,
+        58000,
+        86900,
+        115800
+      ],
+      "stress": [
+        29650,
+        59100,
+        88550,
+        118000
+      ],
+      "saving": 14200,
+      "stressSaving": 8700,
+      "baseOK": true,
+      "stressOK": true,
+      "reasons": []
+    }
+  ],
+  "menuAudit": [
+    {
+      "m": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "profiles": 1,
+      "guaranteed": true
+    },
+    {
+      "m": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "profiles": 2,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "profiles": 2,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        1,
+        1,
+        1
+      ],
+      "profiles": 3,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "profiles": 2,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        3,
+        1,
+        1
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        3,
+        1,
+        1
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        5,
+        1,
+        1
+      ],
+      "profiles": 2,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        5,
+        1,
+        1
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        5,
+        1,
+        1
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        5,
+        1,
+        1
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        7,
+        1,
+        1
+      ],
+      "profiles": 3,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        7,
+        1,
+        1
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        7,
+        1,
+        1
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        7,
+        1,
+        1
+      ],
+      "profiles": 9,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        1,
+        3,
+        1
+      ],
+      "profiles": 2,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        1,
+        3,
+        1
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        1,
+        3,
+        1
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        1,
+        3,
+        1
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        3,
+        3,
+        1
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        3,
+        3,
+        1
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        3,
+        3,
+        1
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        5,
+        3,
+        1
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        5,
+        3,
+        1
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        5,
+        3,
+        1
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        5,
+        3,
+        1
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        7,
+        3,
+        1
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        7,
+        3,
+        1
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        7,
+        3,
+        1
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        7,
+        3,
+        1
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        1,
+        5,
+        1
+      ],
+      "profiles": 2,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        1,
+        5,
+        1
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        1,
+        5,
+        1
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        1,
+        5,
+        1
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        3,
+        5,
+        1
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        3,
+        5,
+        1
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        3,
+        5,
+        1
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        3,
+        5,
+        1
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        5,
+        5,
+        1
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        5,
+        5,
+        1
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        5,
+        5,
+        1
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        5,
+        5,
+        1
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        7,
+        5,
+        1
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        7,
+        5,
+        1
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        7,
+        5,
+        1
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        7,
+        5,
+        1
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        1,
+        7,
+        1
+      ],
+      "profiles": 3,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        1,
+        7,
+        1
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        1,
+        7,
+        1
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        1,
+        7,
+        1
+      ],
+      "profiles": 9,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        3,
+        7,
+        1
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        3,
+        7,
+        1
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        3,
+        7,
+        1
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        3,
+        7,
+        1
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        5,
+        7,
+        1
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        5,
+        7,
+        1
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        5,
+        7,
+        1
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        5,
+        7,
+        1
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        7,
+        7,
+        1
+      ],
+      "profiles": 9,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        7,
+        7,
+        1
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        7,
+        7,
+        1
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        7,
+        7,
+        1
+      ],
+      "profiles": 27,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "profiles": 2,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        1,
+        1,
+        3
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        1,
+        1,
+        3
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        3,
+        1,
+        3
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        3,
+        1,
+        3
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        3,
+        1,
+        3
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        3,
+        1,
+        3
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        5,
+        1,
+        3
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        5,
+        1,
+        3
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        5,
+        1,
+        3
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        5,
+        1,
+        3
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        7,
+        1,
+        3
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        7,
+        1,
+        3
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        7,
+        1,
+        3
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        7,
+        1,
+        3
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        1,
+        3,
+        3
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        1,
+        3,
+        3
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        1,
+        3,
+        3
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "profiles": 16,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        3,
+        3,
+        3
+      ],
+      "profiles": 16,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        3,
+        3,
+        3
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        5,
+        3,
+        3
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        5,
+        3,
+        3
+      ],
+      "profiles": 16,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        5,
+        3,
+        3
+      ],
+      "profiles": 16,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        5,
+        3,
+        3
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        7,
+        3,
+        3
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        7,
+        3,
+        3
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        7,
+        3,
+        3
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        7,
+        3,
+        3
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        1,
+        5,
+        3
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        1,
+        5,
+        3
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        1,
+        5,
+        3
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        1,
+        5,
+        3
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        3,
+        5,
+        3
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        3,
+        5,
+        3
+      ],
+      "profiles": 16,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        3,
+        5,
+        3
+      ],
+      "profiles": 16,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        3,
+        5,
+        3
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        5,
+        5,
+        3
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        5,
+        5,
+        3
+      ],
+      "profiles": 16,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        5,
+        5,
+        3
+      ],
+      "profiles": 16,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        5,
+        5,
+        3
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        7,
+        5,
+        3
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        7,
+        5,
+        3
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        7,
+        5,
+        3
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        7,
+        5,
+        3
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        1,
+        7,
+        3
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        1,
+        7,
+        3
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        1,
+        7,
+        3
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        1,
+        7,
+        3
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        3,
+        7,
+        3
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        3,
+        7,
+        3
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        3,
+        7,
+        3
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        3,
+        7,
+        3
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        5,
+        7,
+        3
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        5,
+        7,
+        3
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        5,
+        7,
+        3
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        5,
+        7,
+        3
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        7,
+        7,
+        3
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        7,
+        7,
+        3
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        7,
+        7,
+        3
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        7,
+        7,
+        3
+      ],
+      "profiles": 54,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        1,
+        1,
+        5
+      ],
+      "profiles": 2,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        1,
+        1,
+        5
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        1,
+        1,
+        5
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        1,
+        1,
+        5
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        3,
+        1,
+        5
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        3,
+        1,
+        5
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        3,
+        1,
+        5
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        3,
+        1,
+        5
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        5,
+        1,
+        5
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        5,
+        1,
+        5
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        5,
+        1,
+        5
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        5,
+        1,
+        5
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        7,
+        1,
+        5
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        7,
+        1,
+        5
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        7,
+        1,
+        5
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        7,
+        1,
+        5
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        1,
+        3,
+        5
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        1,
+        3,
+        5
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        1,
+        3,
+        5
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        1,
+        3,
+        5
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        3,
+        3,
+        5
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        3,
+        3,
+        5
+      ],
+      "profiles": 16,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        3,
+        3,
+        5
+      ],
+      "profiles": 16,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        3,
+        3,
+        5
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        5,
+        3,
+        5
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        5,
+        3,
+        5
+      ],
+      "profiles": 16,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        5,
+        3,
+        5
+      ],
+      "profiles": 16,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        5,
+        3,
+        5
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        7,
+        3,
+        5
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        7,
+        3,
+        5
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        7,
+        3,
+        5
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        7,
+        3,
+        5
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        1,
+        5,
+        5
+      ],
+      "profiles": 4,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        1,
+        5,
+        5
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        1,
+        5,
+        5
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        1,
+        5,
+        5
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        3,
+        5,
+        5
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        3,
+        5,
+        5
+      ],
+      "profiles": 16,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        3,
+        5,
+        5
+      ],
+      "profiles": 16,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        3,
+        5,
+        5
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        5,
+        5,
+        5
+      ],
+      "profiles": 8,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        5,
+        5,
+        5
+      ],
+      "profiles": 16,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "profiles": 16,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        5,
+        5,
+        5
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        7,
+        5,
+        5
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        7,
+        5,
+        5
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        7,
+        5,
+        5
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        7,
+        5,
+        5
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        1,
+        7,
+        5
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        1,
+        7,
+        5
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        1,
+        7,
+        5
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        1,
+        7,
+        5
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        3,
+        7,
+        5
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        3,
+        7,
+        5
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        3,
+        7,
+        5
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        3,
+        7,
+        5
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        5,
+        7,
+        5
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        5,
+        7,
+        5
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        5,
+        7,
+        5
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        5,
+        7,
+        5
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        7,
+        7,
+        5
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        7,
+        7,
+        5
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        7,
+        7,
+        5
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        7,
+        7,
+        5
+      ],
+      "profiles": 54,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        1,
+        1,
+        7
+      ],
+      "profiles": 3,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        1,
+        1,
+        7
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        1,
+        1,
+        7
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        1,
+        1,
+        7
+      ],
+      "profiles": 9,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        3,
+        1,
+        7
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        3,
+        1,
+        7
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        3,
+        1,
+        7
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        3,
+        1,
+        7
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        5,
+        1,
+        7
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        5,
+        1,
+        7
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        5,
+        1,
+        7
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        5,
+        1,
+        7
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        7,
+        1,
+        7
+      ],
+      "profiles": 9,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        7,
+        1,
+        7
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        7,
+        1,
+        7
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        7,
+        1,
+        7
+      ],
+      "profiles": 27,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        1,
+        3,
+        7
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        1,
+        3,
+        7
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        1,
+        3,
+        7
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        1,
+        3,
+        7
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        3,
+        3,
+        7
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        3,
+        3,
+        7
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        3,
+        3,
+        7
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        3,
+        3,
+        7
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        5,
+        3,
+        7
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        5,
+        3,
+        7
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        5,
+        3,
+        7
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        5,
+        3,
+        7
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        7,
+        3,
+        7
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        7,
+        3,
+        7
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        7,
+        3,
+        7
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        7,
+        3,
+        7
+      ],
+      "profiles": 54,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        1,
+        5,
+        7
+      ],
+      "profiles": 6,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        1,
+        5,
+        7
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        1,
+        5,
+        7
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        1,
+        5,
+        7
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        3,
+        5,
+        7
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        3,
+        5,
+        7
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        3,
+        5,
+        7
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        5,
+        5,
+        7
+      ],
+      "profiles": 12,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        5,
+        5,
+        7
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        5,
+        5,
+        7
+      ],
+      "profiles": 24,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        5,
+        5,
+        7
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        7,
+        5,
+        7
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        7,
+        5,
+        7
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        7,
+        5,
+        7
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        7,
+        5,
+        7
+      ],
+      "profiles": 54,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        1,
+        7,
+        7
+      ],
+      "profiles": 9,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        1,
+        7,
+        7
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        1,
+        7,
+        7
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        1,
+        7,
+        7
+      ],
+      "profiles": 27,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        3,
+        7,
+        7
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        3,
+        7,
+        7
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        3,
+        7,
+        7
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        3,
+        7,
+        7
+      ],
+      "profiles": 54,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        5,
+        7,
+        7
+      ],
+      "profiles": 18,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        5,
+        7,
+        7
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        5,
+        7,
+        7
+      ],
+      "profiles": 36,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        5,
+        7,
+        7
+      ],
+      "profiles": 54,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        1,
+        7,
+        7,
+        7
+      ],
+      "profiles": 27,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        3,
+        7,
+        7,
+        7
+      ],
+      "profiles": 54,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        5,
+        7,
+        7,
+        7
+      ],
+      "profiles": 54,
+      "guaranteed": false
+    },
+    {
+      "m": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "profiles": 81,
+      "guaranteed": false
+    }
+  ]
+}
