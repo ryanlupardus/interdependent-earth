@@ -32,6 +32,10 @@ The complementary research program now has a public historical snapshot covering
 
 All 43 phase reports are represented. The underlying research includes bounded public-source discovery and synthetic calculations; no actual economic benefit or community partnership has been established. IEI and IP identifiers remain distinct.
 
+## Civilizational nondependence
+
+[CND-001: Progress without induced necessity](research/civilizational-nondependence/README.md) — a proposed framework for evaluating capability expansion, retained alternatives and adequate access when further technological expansion pauses. Includes scoped prior art, an executable synthetic scenario audit and separate proposed procurement and experiential research protocols. No empirical benefit or research priority is established.
+
 ## First executable model: Earth Ledger
 
 Python 3.10+; standard library only. From the repository root:
