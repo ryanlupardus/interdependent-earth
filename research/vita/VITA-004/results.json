@@ -1,0 +1,531 @@
+{
+  "status": "SYNTHETIC_MEASUREMENT_CHECK_ONLY",
+  "windowMinutes": 120,
+  "fixtures": [
+    {
+      "id": "fragmentation",
+      "rows": [
+        {
+          "group": "participants",
+          "before": {
+            "total": 60,
+            "block": 15
+          },
+          "after": {
+            "total": 60,
+            "block": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "burden_transfer",
+      "rows": [
+        {
+          "group": "participants",
+          "before": {
+            "total": 30,
+            "block": 20
+          },
+          "after": {
+            "total": 60,
+            "block": 45
+          }
+        },
+        {
+          "group": "participants",
+          "before": {
+            "total": 30,
+            "block": 20
+          },
+          "after": {
+            "total": 60,
+            "block": 45
+          }
+        },
+        {
+          "group": "participants",
+          "before": {
+            "total": 30,
+            "block": 20
+          },
+          "after": {
+            "total": 60,
+            "block": 45
+          }
+        },
+        {
+          "group": "participants",
+          "before": {
+            "total": 30,
+            "block": 20
+          },
+          "after": {
+            "total": 60,
+            "block": 45
+          }
+        },
+        {
+          "group": "providers",
+          "before": {
+            "total": 60,
+            "block": 45
+          },
+          "after": {
+            "total": 30,
+            "block": 20
+          }
+        },
+        {
+          "group": "providers",
+          "before": {
+            "total": 60,
+            "block": 45
+          },
+          "after": {
+            "total": 50,
+            "block": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "missingness",
+      "rows": [
+        {
+          "group": "participants",
+          "before": {
+            "total": 30,
+            "block": 20
+          },
+          "after": {
+            "total": 60,
+            "block": 45
+          }
+        },
+        {
+          "group": "participants",
+          "before": {
+            "total": 30,
+            "block": 20
+          },
+          "after": {
+            "total": 60,
+            "block": 45
+          }
+        },
+        {
+          "group": "participants",
+          "before": {
+            "total": 30,
+            "block": 20
+          },
+          "after": {
+            "total": 60,
+            "block": 45
+          }
+        },
+        {
+          "group": "participants",
+          "before": {
+            "total": 30,
+            "block": 20
+          },
+          "after": {
+            "total": 60,
+            "block": 45
+          }
+        },
+        {
+          "group": "providers",
+          "before": {
+            "total": 60,
+            "block": 45
+          },
+          "after": {
+            "total": 30,
+            "block": 20
+          }
+        },
+        {
+          "group": "providers",
+          "before": {
+            "total": 60,
+            "block": 45
+          },
+          "after": {
+            "total": 50,
+            "block": 35
+          }
+        },
+        {
+          "group": "participants",
+          "before": {
+            "total": 80,
+            "block": 40
+          },
+          "after": null
+        },
+        {
+          "group": "providers",
+          "before": null,
+          "after": {
+            "total": 20,
+            "block": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "positive_but_unverified",
+      "rows": [
+        {
+          "group": "participants",
+          "before": {
+            "total": 30,
+            "block": 15
+          },
+          "after": {
+            "total": 60,
+            "block": 45
+          }
+        },
+        {
+          "group": "participants",
+          "before": {
+            "total": 30,
+            "block": 15
+          },
+          "after": {
+            "total": 60,
+            "block": 45
+          }
+        },
+        {
+          "group": "providers",
+          "before": {
+            "total": 40,
+            "block": 20
+          },
+          "after": {
+            "total": 50,
+            "block": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "known_zero_is_not_missing",
+      "rows": [
+        {
+          "group": "participants",
+          "before": {
+            "total": 0,
+            "block": 0
+          },
+          "after": {
+            "total": 0,
+            "block": 0
+          }
+        },
+        {
+          "group": "participants",
+          "before": {
+            "total": 0,
+            "block": 0
+          },
+          "after": null
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "fragmentation",
+      "all": {
+        "time": {
+          "n": 1,
+          "complete": 1,
+          "observedNegative": 0,
+          "observedMean": 0,
+          "lower": 0,
+          "upper": 0,
+          "classification": "SIGN_NOT_ESTABLISHED"
+        },
+        "block": {
+          "n": 1,
+          "complete": 1,
+          "observedNegative": 0,
+          "observedMean": 45,
+          "lower": 45,
+          "upper": 45,
+          "classification": "POSITIVE_BOUND"
+        }
+      },
+      "groups": {
+        "participants": {
+          "time": {
+            "n": 1,
+            "complete": 1,
+            "observedNegative": 0,
+            "observedMean": 0,
+            "lower": 0,
+            "upper": 0,
+            "classification": "SIGN_NOT_ESTABLISHED"
+          },
+          "block": {
+            "n": 1,
+            "complete": 1,
+            "observedNegative": 0,
+            "observedMean": 45,
+            "lower": 45,
+            "upper": 45,
+            "classification": "POSITIVE_BOUND"
+          }
+        }
+      }
+    },
+    {
+      "id": "burden_transfer",
+      "all": {
+        "time": {
+          "n": 6,
+          "complete": 6,
+          "observedNegative": 2,
+          "observedMean": 13.333333333333334,
+          "lower": 13.333333333333334,
+          "upper": 13.333333333333334,
+          "classification": "POSITIVE_BOUND"
+        },
+        "block": {
+          "n": 6,
+          "complete": 6,
+          "observedNegative": 2,
+          "observedMean": 10.833333333333334,
+          "lower": 10.833333333333334,
+          "upper": 10.833333333333334,
+          "classification": "POSITIVE_BOUND"
+        }
+      },
+      "groups": {
+        "participants": {
+          "time": {
+            "n": 4,
+            "complete": 4,
+            "observedNegative": 0,
+            "observedMean": 30,
+            "lower": 30,
+            "upper": 30,
+            "classification": "POSITIVE_BOUND"
+          },
+          "block": {
+            "n": 4,
+            "complete": 4,
+            "observedNegative": 0,
+            "observedMean": 25,
+            "lower": 25,
+            "upper": 25,
+            "classification": "POSITIVE_BOUND"
+          }
+        },
+        "providers": {
+          "time": {
+            "n": 2,
+            "complete": 2,
+            "observedNegative": 2,
+            "observedMean": -20,
+            "lower": -20,
+            "upper": -20,
+            "classification": "NEGATIVE_BOUND"
+          },
+          "block": {
+            "n": 2,
+            "complete": 2,
+            "observedNegative": 2,
+            "observedMean": -17.5,
+            "lower": -17.5,
+            "upper": -17.5,
+            "classification": "NEGATIVE_BOUND"
+          }
+        }
+      }
+    },
+    {
+      "id": "missingness",
+      "all": {
+        "time": {
+          "n": 8,
+          "complete": 6,
+          "observedNegative": 2,
+          "observedMean": 13.333333333333334,
+          "lower": -12.5,
+          "upper": 17.5,
+          "classification": "SIGN_NOT_ESTABLISHED"
+        },
+        "block": {
+          "n": 8,
+          "complete": 6,
+          "observedNegative": 2,
+          "observedMean": 10.833333333333334,
+          "lower": -10,
+          "upper": 20,
+          "classification": "SIGN_NOT_ESTABLISHED"
+        }
+      },
+      "groups": {
+        "participants": {
+          "time": {
+            "n": 5,
+            "complete": 4,
+            "observedNegative": 0,
+            "observedMean": 30,
+            "lower": 8,
+            "upper": 32,
+            "classification": "POSITIVE_BOUND"
+          },
+          "block": {
+            "n": 5,
+            "complete": 4,
+            "observedNegative": 0,
+            "observedMean": 25,
+            "lower": 12,
+            "upper": 36,
+            "classification": "POSITIVE_BOUND"
+          }
+        },
+        "providers": {
+          "time": {
+            "n": 3,
+            "complete": 2,
+            "observedNegative": 2,
+            "observedMean": -20,
+            "lower": -46.666666666666664,
+            "upper": -6.666666666666667,
+            "classification": "NEGATIVE_BOUND"
+          },
+          "block": {
+            "n": 3,
+            "complete": 2,
+            "observedNegative": 2,
+            "observedMean": -17.5,
+            "lower": -46.666666666666664,
+            "upper": -6.666666666666667,
+            "classification": "NEGATIVE_BOUND"
+          }
+        }
+      }
+    },
+    {
+      "id": "positive_but_unverified",
+      "all": {
+        "time": {
+          "n": 3,
+          "complete": 3,
+          "observedNegative": 0,
+          "observedMean": 23.333333333333332,
+          "lower": 23.333333333333332,
+          "upper": 23.333333333333332,
+          "classification": "POSITIVE_BOUND"
+        },
+        "block": {
+          "n": 3,
+          "complete": 3,
+          "observedNegative": 0,
+          "observedMean": 23.333333333333332,
+          "lower": 23.333333333333332,
+          "upper": 23.333333333333332,
+          "classification": "POSITIVE_BOUND"
+        }
+      },
+      "groups": {
+        "participants": {
+          "time": {
+            "n": 2,
+            "complete": 2,
+            "observedNegative": 0,
+            "observedMean": 30,
+            "lower": 30,
+            "upper": 30,
+            "classification": "POSITIVE_BOUND"
+          },
+          "block": {
+            "n": 2,
+            "complete": 2,
+            "observedNegative": 0,
+            "observedMean": 30,
+            "lower": 30,
+            "upper": 30,
+            "classification": "POSITIVE_BOUND"
+          }
+        },
+        "providers": {
+          "time": {
+            "n": 1,
+            "complete": 1,
+            "observedNegative": 0,
+            "observedMean": 10,
+            "lower": 10,
+            "upper": 10,
+            "classification": "POSITIVE_BOUND"
+          },
+          "block": {
+            "n": 1,
+            "complete": 1,
+            "observedNegative": 0,
+            "observedMean": 10,
+            "lower": 10,
+            "upper": 10,
+            "classification": "POSITIVE_BOUND"
+          }
+        }
+      }
+    },
+    {
+      "id": "known_zero_is_not_missing",
+      "all": {
+        "time": {
+          "n": 2,
+          "complete": 1,
+          "observedNegative": 0,
+          "observedMean": 0,
+          "lower": 0,
+          "upper": 60,
+          "classification": "SIGN_NOT_ESTABLISHED"
+        },
+        "block": {
+          "n": 2,
+          "complete": 1,
+          "observedNegative": 0,
+          "observedMean": 0,
+          "lower": 0,
+          "upper": 60,
+          "classification": "SIGN_NOT_ESTABLISHED"
+        }
+      },
+      "groups": {
+        "participants": {
+          "time": {
+            "n": 2,
+            "complete": 1,
+            "observedNegative": 0,
+            "observedMean": 0,
+            "lower": 0,
+            "upper": 60,
+            "classification": "SIGN_NOT_ESTABLISHED"
+          },
+          "block": {
+            "n": 2,
+            "complete": 1,
+            "observedNegative": 0,
+            "observedMean": 0,
+            "lower": 0,
+            "upper": 60,
+            "classification": "SIGN_NOT_ESTABLISHED"
+          }
+        }
+      }
+    }
+  ],
+  "boundChecks": 64,
+  "invalidRejected": 6
+}
