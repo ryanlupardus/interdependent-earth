@@ -1,0 +1,1367 @@
+{
+  "assertions": 13329,
+  "referenceChecks": 4104,
+  "downwardChecks": 4096,
+  "monotoneChecks": 5120,
+  "grid": 4096,
+  "result": {
+    "closed": {
+      "baselineAdequateWithoutContribution": true,
+      "unconditionalAccess": true,
+      "advertisedPeople": 0,
+      "feasible": [
+        0
+      ],
+      "protectedOptions": [
+        0
+      ],
+      "individuallyProtected": 0,
+      "maximumProtected": 0,
+      "witnesses": {
+        "0": {
+          "assignment": [],
+          "automaticTasks": 3,
+          "cost": 3,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            }
+          ],
+          "safe": true
+        }
+      }
+    },
+    "ceremonial": {
+      "baselineAdequateWithoutContribution": true,
+      "unconditionalAccess": true,
+      "advertisedPeople": 3,
+      "feasible": [
+        0
+      ],
+      "protectedOptions": [
+        0
+      ],
+      "individuallyProtected": 0,
+      "maximumProtected": 0,
+      "witnesses": {
+        "0": {
+          "assignment": [],
+          "automaticTasks": 3,
+          "cost": 3,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            }
+          ],
+          "safe": true
+        }
+      }
+    },
+    "compulsory": {
+      "baselineAdequateWithoutContribution": false,
+      "unconditionalAccess": false,
+      "advertisedPeople": 3,
+      "feasible": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "protectedOptions": [],
+      "individuallyProtected": 0,
+      "maximumProtected": null,
+      "witnesses": {
+        "1": {
+          "assignment": [
+            [
+              0,
+              0
+            ]
+          ],
+          "automaticTasks": 2,
+          "cost": 4,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 1,
+              "replacement": 1,
+              "adequate": false
+            }
+          ],
+          "safe": false
+        },
+        "2": {
+          "assignment": [
+            [
+              1,
+              1
+            ]
+          ],
+          "automaticTasks": 2,
+          "cost": 4,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 2,
+              "replacement": 1,
+              "adequate": false
+            }
+          ],
+          "safe": false
+        },
+        "3": {
+          "assignment": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "automaticTasks": 1,
+          "cost": 6,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 1,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 2,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 3,
+              "replacement": 2,
+              "adequate": false
+            }
+          ],
+          "safe": false
+        },
+        "4": {
+          "assignment": [
+            [
+              2,
+              2
+            ]
+          ],
+          "automaticTasks": 2,
+          "cost": 4,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 4,
+              "replacement": 1,
+              "adequate": false
+            }
+          ],
+          "safe": false
+        },
+        "5": {
+          "assignment": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "automaticTasks": 1,
+          "cost": 6,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 1,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 4,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 5,
+              "replacement": 2,
+              "adequate": false
+            }
+          ],
+          "safe": false
+        },
+        "6": {
+          "assignment": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "automaticTasks": 1,
+          "cost": 6,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 2,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 4,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 6,
+              "replacement": 2,
+              "adequate": false
+            }
+          ],
+          "safe": false
+        },
+        "7": {
+          "assignment": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "automaticTasks": 0,
+          "cost": 8,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 1,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 2,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 3,
+              "replacement": 2,
+              "adequate": true
+            },
+            {
+              "withdrawn": 4,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 5,
+              "replacement": 2,
+              "adequate": true
+            },
+            {
+              "withdrawn": 6,
+              "replacement": 2,
+              "adequate": true
+            },
+            {
+              "withdrawn": 7,
+              "replacement": 3,
+              "adequate": false
+            }
+          ],
+          "safe": false
+        }
+      }
+    },
+    "bottleneck": {
+      "baselineAdequateWithoutContribution": true,
+      "unconditionalAccess": true,
+      "advertisedPeople": 3,
+      "feasible": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "protectedOptions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "individuallyProtected": 3,
+      "maximumProtected": 1,
+      "witnesses": {
+        "0": {
+          "assignment": [],
+          "automaticTasks": 3,
+          "cost": 3,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            }
+          ],
+          "safe": true
+        },
+        "1": {
+          "assignment": [
+            [
+              0,
+              0
+            ]
+          ],
+          "automaticTasks": 2,
+          "cost": 5,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 1,
+              "replacement": 1,
+              "adequate": true
+            }
+          ],
+          "safe": true
+        },
+        "2": {
+          "assignment": [
+            [
+              1,
+              0
+            ]
+          ],
+          "automaticTasks": 2,
+          "cost": 5,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 2,
+              "replacement": 1,
+              "adequate": true
+            }
+          ],
+          "safe": true
+        },
+        "4": {
+          "assignment": [
+            [
+              2,
+              0
+            ]
+          ],
+          "automaticTasks": 2,
+          "cost": 5,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 4,
+              "replacement": 1,
+              "adequate": true
+            }
+          ],
+          "safe": true
+        }
+      }
+    },
+    "fragile": {
+      "baselineAdequateWithoutContribution": true,
+      "unconditionalAccess": true,
+      "advertisedPeople": 3,
+      "feasible": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "protectedOptions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "individuallyProtected": 3,
+      "maximumProtected": 1,
+      "witnesses": {
+        "0": {
+          "assignment": [],
+          "automaticTasks": 3,
+          "cost": 3,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            }
+          ],
+          "safe": true
+        },
+        "1": {
+          "assignment": [
+            [
+              0,
+              0
+            ]
+          ],
+          "automaticTasks": 2,
+          "cost": 5,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 1,
+              "replacement": 1,
+              "adequate": true
+            }
+          ],
+          "safe": true
+        },
+        "2": {
+          "assignment": [
+            [
+              1,
+              1
+            ]
+          ],
+          "automaticTasks": 2,
+          "cost": 5,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 2,
+              "replacement": 1,
+              "adequate": true
+            }
+          ],
+          "safe": true
+        },
+        "3": {
+          "assignment": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "automaticTasks": 1,
+          "cost": 7,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 1,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 2,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 3,
+              "replacement": 2,
+              "adequate": false
+            }
+          ],
+          "safe": false
+        },
+        "4": {
+          "assignment": [
+            [
+              2,
+              2
+            ]
+          ],
+          "automaticTasks": 2,
+          "cost": 5,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 4,
+              "replacement": 1,
+              "adequate": true
+            }
+          ],
+          "safe": true
+        },
+        "5": {
+          "assignment": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "automaticTasks": 1,
+          "cost": 7,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 1,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 4,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 5,
+              "replacement": 2,
+              "adequate": false
+            }
+          ],
+          "safe": false
+        },
+        "6": {
+          "assignment": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "automaticTasks": 1,
+          "cost": 7,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 2,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 4,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 6,
+              "replacement": 2,
+              "adequate": false
+            }
+          ],
+          "safe": false
+        },
+        "7": {
+          "assignment": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "automaticTasks": 0,
+          "cost": 9,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 1,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 2,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 3,
+              "replacement": 2,
+              "adequate": false
+            },
+            {
+              "withdrawn": 4,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 5,
+              "replacement": 2,
+              "adequate": false
+            },
+            {
+              "withdrawn": 6,
+              "replacement": 2,
+              "adequate": false
+            },
+            {
+              "withdrawn": 7,
+              "replacement": 3,
+              "adequate": false
+            }
+          ],
+          "safe": false
+        }
+      }
+    },
+    "budgetLimited": {
+      "baselineAdequateWithoutContribution": true,
+      "unconditionalAccess": true,
+      "advertisedPeople": 3,
+      "feasible": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "protectedOptions": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "individuallyProtected": 3,
+      "maximumProtected": 1,
+      "witnesses": {
+        "0": {
+          "assignment": [],
+          "automaticTasks": 3,
+          "cost": 3,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            }
+          ],
+          "safe": true
+        },
+        "1": {
+          "assignment": [
+            [
+              0,
+              0
+            ]
+          ],
+          "automaticTasks": 2,
+          "cost": 5,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 1,
+              "replacement": 1,
+              "adequate": true
+            }
+          ],
+          "safe": true
+        },
+        "2": {
+          "assignment": [
+            [
+              1,
+              1
+            ]
+          ],
+          "automaticTasks": 2,
+          "cost": 5,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 2,
+              "replacement": 1,
+              "adequate": true
+            }
+          ],
+          "safe": true
+        },
+        "4": {
+          "assignment": [
+            [
+              2,
+              2
+            ]
+          ],
+          "automaticTasks": 2,
+          "cost": 5,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 4,
+              "replacement": 1,
+              "adequate": true
+            }
+          ],
+          "safe": true
+        }
+      }
+    },
+    "open": {
+      "baselineAdequateWithoutContribution": true,
+      "unconditionalAccess": true,
+      "advertisedPeople": 3,
+      "feasible": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "protectedOptions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "individuallyProtected": 3,
+      "maximumProtected": 3,
+      "witnesses": {
+        "0": {
+          "assignment": [],
+          "automaticTasks": 3,
+          "cost": 3,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            }
+          ],
+          "safe": true
+        },
+        "1": {
+          "assignment": [
+            [
+              0,
+              0
+            ]
+          ],
+          "automaticTasks": 2,
+          "cost": 5,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 1,
+              "replacement": 1,
+              "adequate": true
+            }
+          ],
+          "safe": true
+        },
+        "2": {
+          "assignment": [
+            [
+              1,
+              1
+            ]
+          ],
+          "automaticTasks": 2,
+          "cost": 5,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 2,
+              "replacement": 1,
+              "adequate": true
+            }
+          ],
+          "safe": true
+        },
+        "3": {
+          "assignment": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "automaticTasks": 1,
+          "cost": 7,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 1,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 2,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 3,
+              "replacement": 2,
+              "adequate": true
+            }
+          ],
+          "safe": true
+        },
+        "4": {
+          "assignment": [
+            [
+              2,
+              2
+            ]
+          ],
+          "automaticTasks": 2,
+          "cost": 5,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 4,
+              "replacement": 1,
+              "adequate": true
+            }
+          ],
+          "safe": true
+        },
+        "5": {
+          "assignment": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "automaticTasks": 1,
+          "cost": 7,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 1,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 4,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 5,
+              "replacement": 2,
+              "adequate": true
+            }
+          ],
+          "safe": true
+        },
+        "6": {
+          "assignment": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "automaticTasks": 1,
+          "cost": 7,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 2,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 4,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 6,
+              "replacement": 2,
+              "adequate": true
+            }
+          ],
+          "safe": true
+        },
+        "7": {
+          "assignment": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "automaticTasks": 0,
+          "cost": 9,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 1,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 2,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 3,
+              "replacement": 2,
+              "adequate": true
+            },
+            {
+              "withdrawn": 4,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 5,
+              "replacement": 2,
+              "adequate": true
+            },
+            {
+              "withdrawn": 6,
+              "replacement": 2,
+              "adequate": true
+            },
+            {
+              "withdrawn": 7,
+              "replacement": 3,
+              "adequate": true
+            }
+          ],
+          "safe": true
+        }
+      }
+    },
+    "gated": {
+      "baselineAdequateWithoutContribution": true,
+      "unconditionalAccess": false,
+      "advertisedPeople": 3,
+      "feasible": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "protectedOptions": [],
+      "individuallyProtected": 0,
+      "maximumProtected": null,
+      "witnesses": {
+        "0": {
+          "assignment": [],
+          "automaticTasks": 3,
+          "cost": 3,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            }
+          ],
+          "safe": false
+        },
+        "1": {
+          "assignment": [
+            [
+              0,
+              0
+            ]
+          ],
+          "automaticTasks": 2,
+          "cost": 5,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 1,
+              "replacement": 1,
+              "adequate": true
+            }
+          ],
+          "safe": false
+        },
+        "2": {
+          "assignment": [
+            [
+              1,
+              1
+            ]
+          ],
+          "automaticTasks": 2,
+          "cost": 5,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 2,
+              "replacement": 1,
+              "adequate": true
+            }
+          ],
+          "safe": false
+        },
+        "3": {
+          "assignment": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "automaticTasks": 1,
+          "cost": 7,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 1,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 2,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 3,
+              "replacement": 2,
+              "adequate": true
+            }
+          ],
+          "safe": false
+        },
+        "4": {
+          "assignment": [
+            [
+              2,
+              2
+            ]
+          ],
+          "automaticTasks": 2,
+          "cost": 5,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 4,
+              "replacement": 1,
+              "adequate": true
+            }
+          ],
+          "safe": false
+        },
+        "5": {
+          "assignment": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "automaticTasks": 1,
+          "cost": 7,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 1,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 4,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 5,
+              "replacement": 2,
+              "adequate": true
+            }
+          ],
+          "safe": false
+        },
+        "6": {
+          "assignment": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "automaticTasks": 1,
+          "cost": 7,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 2,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 4,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 6,
+              "replacement": 2,
+              "adequate": true
+            }
+          ],
+          "safe": false
+        },
+        "7": {
+          "assignment": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "automaticTasks": 0,
+          "cost": 9,
+          "withdrawals": [
+            {
+              "withdrawn": 0,
+              "replacement": 0,
+              "adequate": true
+            },
+            {
+              "withdrawn": 1,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 2,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 3,
+              "replacement": 2,
+              "adequate": true
+            },
+            {
+              "withdrawn": 4,
+              "replacement": 1,
+              "adequate": true
+            },
+            {
+              "withdrawn": 5,
+              "replacement": 2,
+              "adequate": true
+            },
+            {
+              "withdrawn": 6,
+              "replacement": 2,
+              "adequate": true
+            },
+            {
+              "withdrawn": 7,
+              "replacement": 3,
+              "adequate": true
+            }
+          ],
+          "safe": false
+        }
+      }
+    }
+  }
+}
