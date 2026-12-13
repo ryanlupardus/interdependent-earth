@@ -1,0 +1,979 @@
+{
+  "assertions": 12978,
+  "referenceChecks": 1304,
+  "monotoneChecks": 10368,
+  "downwardChecks": 1296,
+  "states": 1296,
+  "results": {
+    "baseline": {
+      "hours": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "masks": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "accessCompatible": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "singletons": [
+        "AB",
+        "CD"
+      ],
+      "max": 2,
+      "refusalWithoutPenalty": true,
+      "witnesses": {
+        "0": [],
+        "1": [
+          {
+            "id": "AB",
+            "start": 0
+          }
+        ],
+        "2": [
+          {
+            "id": "CD",
+            "start": 4
+          }
+        ],
+        "3": [
+          {
+            "id": "AB",
+            "start": 0
+          },
+          {
+            "id": "CD",
+            "start": 4
+          }
+        ]
+      }
+    },
+    "fragmented": {
+      "hours": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "masks": [
+        0
+      ],
+      "accessCompatible": [
+        0
+      ],
+      "singletons": [],
+      "max": 0,
+      "refusalWithoutPenalty": true,
+      "witnesses": {
+        "0": []
+      }
+    },
+    "aligned": {
+      "hours": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "masks": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "accessCompatible": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "singletons": [
+        "AB",
+        "CD"
+      ],
+      "max": 2,
+      "refusalWithoutPenalty": true,
+      "witnesses": {
+        "0": [],
+        "1": [
+          {
+            "id": "AB",
+            "start": 0
+          }
+        ],
+        "2": [
+          {
+            "id": "CD",
+            "start": 4
+          }
+        ],
+        "3": [
+          {
+            "id": "AB",
+            "start": 0
+          },
+          {
+            "id": "CD",
+            "start": 4
+          }
+        ]
+      }
+    },
+    "rotated": {
+      "hours": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "masks": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "accessCompatible": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "singletons": [
+        "AC",
+        "BD"
+      ],
+      "max": 2,
+      "refusalWithoutPenalty": true,
+      "witnesses": {
+        "0": [],
+        "4": [
+          {
+            "id": "AC",
+            "start": 0
+          }
+        ],
+        "8": [
+          {
+            "id": "BD",
+            "start": 4
+          }
+        ],
+        "12": [
+          {
+            "id": "AC",
+            "start": 0
+          },
+          {
+            "id": "BD",
+            "start": 4
+          }
+        ]
+      }
+    },
+    "inclusive": {
+      "hours": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "masks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "accessCompatible": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "singletons": [
+        "AB",
+        "CD",
+        "AC",
+        "BD"
+      ],
+      "max": 4,
+      "refusalWithoutPenalty": true,
+      "witnesses": {
+        "0": [],
+        "1": [
+          {
+            "id": "AB",
+            "start": 0
+          }
+        ],
+        "2": [
+          {
+            "id": "CD",
+            "start": 0
+          }
+        ],
+        "3": [
+          {
+            "id": "AB",
+            "start": 0
+          },
+          {
+            "id": "CD",
+            "start": 0
+          }
+        ],
+        "4": [
+          {
+            "id": "AC",
+            "start": 0
+          }
+        ],
+        "5": [
+          {
+            "id": "AB",
+            "start": 0
+          },
+          {
+            "id": "AC",
+            "start": 2
+          }
+        ],
+        "6": [
+          {
+            "id": "CD",
+            "start": 0
+          },
+          {
+            "id": "AC",
+            "start": 2
+          }
+        ],
+        "7": [
+          {
+            "id": "AB",
+            "start": 0
+          },
+          {
+            "id": "CD",
+            "start": 0
+          },
+          {
+            "id": "AC",
+            "start": 2
+          }
+        ],
+        "8": [
+          {
+            "id": "BD",
+            "start": 0
+          }
+        ],
+        "9": [
+          {
+            "id": "AB",
+            "start": 0
+          },
+          {
+            "id": "BD",
+            "start": 2
+          }
+        ],
+        "10": [
+          {
+            "id": "CD",
+            "start": 0
+          },
+          {
+            "id": "BD",
+            "start": 2
+          }
+        ],
+        "11": [
+          {
+            "id": "AB",
+            "start": 0
+          },
+          {
+            "id": "CD",
+            "start": 0
+          },
+          {
+            "id": "BD",
+            "start": 2
+          }
+        ],
+        "12": [
+          {
+            "id": "AC",
+            "start": 0
+          },
+          {
+            "id": "BD",
+            "start": 0
+          }
+        ],
+        "13": [
+          {
+            "id": "AB",
+            "start": 0
+          },
+          {
+            "id": "AC",
+            "start": 2
+          },
+          {
+            "id": "BD",
+            "start": 2
+          }
+        ],
+        "14": [
+          {
+            "id": "CD",
+            "start": 0
+          },
+          {
+            "id": "AC",
+            "start": 2
+          },
+          {
+            "id": "BD",
+            "start": 2
+          }
+        ],
+        "15": [
+          {
+            "id": "AB",
+            "start": 0
+          },
+          {
+            "id": "CD",
+            "start": 0
+          },
+          {
+            "id": "AC",
+            "start": 2
+          },
+          {
+            "id": "BD",
+            "start": 2
+          }
+        ]
+      }
+    },
+    "roomLimited": {
+      "hours": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "masks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        12
+      ],
+      "accessCompatible": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        12
+      ],
+      "singletons": [
+        "AB",
+        "CD",
+        "AC",
+        "BD"
+      ],
+      "max": 2,
+      "refusalWithoutPenalty": true,
+      "witnesses": {
+        "0": [],
+        "1": [
+          {
+            "id": "AB",
+            "start": 0
+          }
+        ],
+        "2": [
+          {
+            "id": "CD",
+            "start": 0
+          }
+        ],
+        "3": [
+          {
+            "id": "AB",
+            "start": 0
+          },
+          {
+            "id": "CD",
+            "start": 2
+          }
+        ],
+        "4": [
+          {
+            "id": "AC",
+            "start": 0
+          }
+        ],
+        "5": [
+          {
+            "id": "AB",
+            "start": 0
+          },
+          {
+            "id": "AC",
+            "start": 2
+          }
+        ],
+        "6": [
+          {
+            "id": "CD",
+            "start": 0
+          },
+          {
+            "id": "AC",
+            "start": 2
+          }
+        ],
+        "8": [
+          {
+            "id": "BD",
+            "start": 0
+          }
+        ],
+        "9": [
+          {
+            "id": "AB",
+            "start": 0
+          },
+          {
+            "id": "BD",
+            "start": 2
+          }
+        ],
+        "10": [
+          {
+            "id": "CD",
+            "start": 0
+          },
+          {
+            "id": "BD",
+            "start": 2
+          }
+        ],
+        "12": [
+          {
+            "id": "AC",
+            "start": 0
+          },
+          {
+            "id": "BD",
+            "start": 2
+          }
+        ]
+      }
+    },
+    "concurrentOnly": {
+      "hours": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "masks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        8,
+        12
+      ],
+      "accessCompatible": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        8,
+        12
+      ],
+      "singletons": [
+        "AB",
+        "CD",
+        "AC",
+        "BD"
+      ],
+      "max": 2,
+      "refusalWithoutPenalty": true,
+      "witnesses": {
+        "0": [],
+        "1": [
+          {
+            "id": "AB",
+            "start": 0
+          }
+        ],
+        "2": [
+          {
+            "id": "CD",
+            "start": 0
+          }
+        ],
+        "3": [
+          {
+            "id": "AB",
+            "start": 0
+          },
+          {
+            "id": "CD",
+            "start": 0
+          }
+        ],
+        "4": [
+          {
+            "id": "AC",
+            "start": 0
+          }
+        ],
+        "8": [
+          {
+            "id": "BD",
+            "start": 0
+          }
+        ],
+        "12": [
+          {
+            "id": "AC",
+            "start": 0
+          },
+          {
+            "id": "BD",
+            "start": 0
+          }
+        ]
+      }
+    },
+    "gated": {
+      "hours": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "masks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "accessCompatible": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "singletons": [
+        "AB",
+        "CD",
+        "AC",
+        "BD"
+      ],
+      "max": 4,
+      "refusalWithoutPenalty": false,
+      "witnesses": {
+        "0": [],
+        "1": [
+          {
+            "id": "AB",
+            "start": 0
+          }
+        ],
+        "2": [
+          {
+            "id": "CD",
+            "start": 0
+          }
+        ],
+        "3": [
+          {
+            "id": "AB",
+            "start": 0
+          },
+          {
+            "id": "CD",
+            "start": 0
+          }
+        ],
+        "4": [
+          {
+            "id": "AC",
+            "start": 0
+          }
+        ],
+        "5": [
+          {
+            "id": "AB",
+            "start": 0
+          },
+          {
+            "id": "AC",
+            "start": 2
+          }
+        ],
+        "6": [
+          {
+            "id": "CD",
+            "start": 0
+          },
+          {
+            "id": "AC",
+            "start": 2
+          }
+        ],
+        "7": [
+          {
+            "id": "AB",
+            "start": 0
+          },
+          {
+            "id": "CD",
+            "start": 0
+          },
+          {
+            "id": "AC",
+            "start": 2
+          }
+        ],
+        "8": [
+          {
+            "id": "BD",
+            "start": 0
+          }
+        ],
+        "9": [
+          {
+            "id": "AB",
+            "start": 0
+          },
+          {
+            "id": "BD",
+            "start": 2
+          }
+        ],
+        "10": [
+          {
+            "id": "CD",
+            "start": 0
+          },
+          {
+            "id": "BD",
+            "start": 2
+          }
+        ],
+        "11": [
+          {
+            "id": "AB",
+            "start": 0
+          },
+          {
+            "id": "CD",
+            "start": 0
+          },
+          {
+            "id": "BD",
+            "start": 2
+          }
+        ],
+        "12": [
+          {
+            "id": "AC",
+            "start": 0
+          },
+          {
+            "id": "BD",
+            "start": 0
+          }
+        ],
+        "13": [
+          {
+            "id": "AB",
+            "start": 0
+          },
+          {
+            "id": "AC",
+            "start": 2
+          },
+          {
+            "id": "BD",
+            "start": 2
+          }
+        ],
+        "14": [
+          {
+            "id": "CD",
+            "start": 0
+          },
+          {
+            "id": "AC",
+            "start": 2
+          },
+          {
+            "id": "BD",
+            "start": 2
+          }
+        ],
+        "15": [
+          {
+            "id": "AB",
+            "start": 0
+          },
+          {
+            "id": "CD",
+            "start": 0
+          },
+          {
+            "id": "AC",
+            "start": 2
+          },
+          {
+            "id": "BD",
+            "start": 2
+          }
+        ]
+      }
+    }
+  },
+  "comparison": {
+    "baseline": {
+      "freeSlots": 8,
+      "lost": [],
+      "gained": [],
+      "preservesBaseline": true,
+      "preservesBaselineWithRefusal": true,
+      "physicalBundleCount": 4,
+      "accessCompatibleBundleCount": 4,
+      "singletons": [
+        "AB",
+        "CD"
+      ],
+      "max": 2
+    },
+    "fragmented": {
+      "freeSlots": 16,
+      "lost": [
+        1,
+        2,
+        3
+      ],
+      "gained": [],
+      "preservesBaseline": false,
+      "preservesBaselineWithRefusal": false,
+      "physicalBundleCount": 1,
+      "accessCompatibleBundleCount": 1,
+      "singletons": [],
+      "max": 0
+    },
+    "aligned": {
+      "freeSlots": 16,
+      "lost": [],
+      "gained": [],
+      "preservesBaseline": true,
+      "preservesBaselineWithRefusal": true,
+      "physicalBundleCount": 4,
+      "accessCompatibleBundleCount": 4,
+      "singletons": [
+        "AB",
+        "CD"
+      ],
+      "max": 2
+    },
+    "rotated": {
+      "freeSlots": 16,
+      "lost": [
+        1,
+        2,
+        3
+      ],
+      "gained": [
+        4,
+        8,
+        12
+      ],
+      "preservesBaseline": false,
+      "preservesBaselineWithRefusal": false,
+      "physicalBundleCount": 4,
+      "accessCompatibleBundleCount": 4,
+      "singletons": [
+        "AC",
+        "BD"
+      ],
+      "max": 2
+    },
+    "inclusive": {
+      "freeSlots": 16,
+      "lost": [],
+      "gained": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "preservesBaseline": true,
+      "preservesBaselineWithRefusal": true,
+      "physicalBundleCount": 16,
+      "accessCompatibleBundleCount": 16,
+      "singletons": [
+        "AB",
+        "CD",
+        "AC",
+        "BD"
+      ],
+      "max": 4
+    },
+    "roomLimited": {
+      "freeSlots": 16,
+      "lost": [],
+      "gained": [
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        12
+      ],
+      "preservesBaseline": true,
+      "preservesBaselineWithRefusal": true,
+      "physicalBundleCount": 11,
+      "accessCompatibleBundleCount": 11,
+      "singletons": [
+        "AB",
+        "CD",
+        "AC",
+        "BD"
+      ],
+      "max": 2
+    },
+    "concurrentOnly": {
+      "freeSlots": 8,
+      "lost": [],
+      "gained": [
+        4,
+        8,
+        12
+      ],
+      "preservesBaseline": true,
+      "preservesBaselineWithRefusal": true,
+      "physicalBundleCount": 7,
+      "accessCompatibleBundleCount": 7,
+      "singletons": [
+        "AB",
+        "CD",
+        "AC",
+        "BD"
+      ],
+      "max": 2
+    },
+    "gated": {
+      "freeSlots": 16,
+      "lost": [],
+      "gained": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "preservesBaseline": true,
+      "preservesBaselineWithRefusal": false,
+      "physicalBundleCount": 16,
+      "accessCompatibleBundleCount": 8,
+      "singletons": [
+        "AB",
+        "CD",
+        "AC",
+        "BD"
+      ],
+      "max": 4
+    }
+  }
+}
