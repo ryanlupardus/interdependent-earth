@@ -1,0 +1,3681 @@
+{
+  "status": "SYNTHETIC_EXPLORATORY",
+  "horizon": 6,
+  "projects": [
+    {
+      "id": "bulk",
+      "cost": 600,
+      "s": [
+        300,
+        250,
+        -50
+      ],
+      "h": [
+        20,
+        10,
+        -60
+      ]
+    },
+    {
+      "id": "delivery",
+      "cost": 400,
+      "s": [
+        0,
+        0,
+        100
+      ],
+      "h": [
+        0,
+        0,
+        80
+      ]
+    },
+    {
+      "id": "repair",
+      "cost": 500,
+      "s": [
+        150,
+        150,
+        100
+      ],
+      "h": [
+        25,
+        25,
+        20
+      ]
+    },
+    {
+      "id": "transport",
+      "cost": 700,
+      "s": [
+        50,
+        100,
+        300
+      ],
+      "h": [
+        0,
+        20,
+        70
+      ]
+    },
+    {
+      "id": "energy",
+      "cost": 1000,
+      "s": [
+        250,
+        250,
+        250
+      ],
+      "h": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "childcare",
+      "cost": 600,
+      "s": [
+        0,
+        100,
+        100
+      ],
+      "h": [
+        0,
+        50,
+        100
+      ]
+    }
+  ],
+  "objective": "lexicographic: retained cash, net discretionary hours, terminal liquid fund, minimum cumulative household cash; fixed order tie",
+  "cases": [
+    {
+      "seed": 800,
+      "shock": 100,
+      "pooled": {
+        "score": [
+          3700,
+          280,
+          800,
+          483
+        ],
+        "sequence": [
+          "bulk",
+          "wait",
+          "repair",
+          "wait",
+          "transport",
+          "wait"
+        ],
+        "household_cash": [
+          1669,
+          1548,
+          483
+        ],
+        "household_hours": [
+          220,
+          200,
+          -140
+        ],
+        "ending_fund_cash": 800,
+        "unrecovered_capital": 0,
+        "rows": [
+          {
+            "year": 1,
+            "start": "bulk",
+            "cost": 600,
+            "savings": [
+              300,
+              250,
+              -50
+            ],
+            "hours": [
+              20,
+              10,
+              -60
+            ],
+            "paid": [
+              120,
+              100,
+              0
+            ],
+            "net": [
+              180,
+              150,
+              -50
+            ],
+            "cash": 420,
+            "outstanding": 380
+          },
+          {
+            "year": 2,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              300,
+              250,
+              -50
+            ],
+            "hours": [
+              20,
+              10,
+              -60
+            ],
+            "paid": [
+              120,
+              100,
+              0
+            ],
+            "net": [
+              180,
+              150,
+              -50
+            ],
+            "cash": 640,
+            "outstanding": 160
+          },
+          {
+            "year": 3,
+            "start": "repair",
+            "cost": 500,
+            "savings": [
+              450,
+              400,
+              50
+            ],
+            "hours": [
+              45,
+              35,
+              -40
+            ],
+            "paid": [
+              180,
+              160,
+              20
+            ],
+            "net": [
+              270,
+              240,
+              30
+            ],
+            "cash": 500,
+            "outstanding": 300
+          },
+          {
+            "year": 4,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              450,
+              400,
+              50
+            ],
+            "hours": [
+              45,
+              35,
+              -40
+            ],
+            "paid": [
+              151,
+              133,
+              16
+            ],
+            "net": [
+              299,
+              267,
+              34
+            ],
+            "cash": 800,
+            "outstanding": 0
+          },
+          {
+            "year": 5,
+            "start": "transport",
+            "cost": 700,
+            "savings": [
+              500,
+              500,
+              350
+            ],
+            "hours": [
+              45,
+              55,
+              30
+            ],
+            "paid": [
+              200,
+              200,
+              140
+            ],
+            "net": [
+              300,
+              300,
+              210
+            ],
+            "cash": 640,
+            "outstanding": 160
+          },
+          {
+            "year": 6,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              500,
+              500,
+              350
+            ],
+            "hours": [
+              45,
+              55,
+              30
+            ],
+            "paid": [
+              60,
+              59,
+              41
+            ],
+            "net": [
+              440,
+              441,
+              309
+            ],
+            "cash": 800,
+            "outstanding": 0
+          }
+        ],
+        "leaves": 328,
+        "rejected": 0,
+        "negative_cash_household_years": 2,
+        "negative_time_household_years": 4,
+        "gross_savings": 5500,
+        "repaid": 1800
+      },
+      "protected": {
+        "score": [
+          2900,
+          450,
+          800,
+          860
+        ],
+        "sequence": [
+          "transport",
+          "wait",
+          "wait",
+          "bulk",
+          "wait",
+          "wait"
+        ],
+        "household_cash": [
+          860,
+          950,
+          1090
+        ],
+        "household_hours": [
+          60,
+          150,
+          240
+        ],
+        "ending_fund_cash": 800,
+        "unrecovered_capital": 0,
+        "rows": [
+          {
+            "year": 1,
+            "start": "transport",
+            "cost": 700,
+            "savings": [
+              50,
+              100,
+              300
+            ],
+            "hours": [
+              0,
+              20,
+              70
+            ],
+            "paid": [
+              20,
+              40,
+              120
+            ],
+            "net": [
+              30,
+              60,
+              180
+            ],
+            "cash": 280,
+            "outstanding": 520
+          },
+          {
+            "year": 2,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              50,
+              100,
+              300
+            ],
+            "hours": [
+              0,
+              20,
+              70
+            ],
+            "paid": [
+              20,
+              40,
+              120
+            ],
+            "net": [
+              30,
+              60,
+              180
+            ],
+            "cash": 460,
+            "outstanding": 340
+          },
+          {
+            "year": 3,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              50,
+              100,
+              300
+            ],
+            "hours": [
+              0,
+              20,
+              70
+            ],
+            "paid": [
+              20,
+              40,
+              120
+            ],
+            "net": [
+              30,
+              60,
+              180
+            ],
+            "cash": 640,
+            "outstanding": 160
+          },
+          {
+            "year": 4,
+            "start": "bulk",
+            "cost": 600,
+            "savings": [
+              350,
+              350,
+              250
+            ],
+            "hours": [
+              20,
+              30,
+              10
+            ],
+            "paid": [
+              140,
+              140,
+              100
+            ],
+            "net": [
+              210,
+              210,
+              150
+            ],
+            "cash": 420,
+            "outstanding": 380
+          },
+          {
+            "year": 5,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              350,
+              350,
+              250
+            ],
+            "hours": [
+              20,
+              30,
+              10
+            ],
+            "paid": [
+              140,
+              140,
+              100
+            ],
+            "net": [
+              210,
+              210,
+              150
+            ],
+            "cash": 800,
+            "outstanding": 0
+          },
+          {
+            "year": 6,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              350,
+              350,
+              250
+            ],
+            "hours": [
+              20,
+              30,
+              10
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              350,
+              350,
+              250
+            ],
+            "cash": 800,
+            "outstanding": 0
+          }
+        ],
+        "leaves": 166,
+        "rejected": 16,
+        "negative_cash_household_years": 0,
+        "negative_time_household_years": 0,
+        "gross_savings": 4200,
+        "repaid": 1300
+      },
+      "grant": {
+        "score": [
+          2700,
+          540,
+          100,
+          300
+        ],
+        "sequence": [
+          "transport",
+          "wait",
+          "wait",
+          "wait",
+          "wait",
+          "wait"
+        ],
+        "household_cash": [
+          300,
+          600,
+          1800
+        ],
+        "household_hours": [
+          0,
+          120,
+          420
+        ],
+        "ending_fund_cash": 100,
+        "unrecovered_capital": 700,
+        "rows": [
+          {
+            "year": 1,
+            "start": "transport",
+            "cost": 700,
+            "savings": [
+              50,
+              100,
+              300
+            ],
+            "hours": [
+              0,
+              20,
+              70
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              50,
+              100,
+              300
+            ],
+            "cash": 100,
+            "outstanding": 700
+          },
+          {
+            "year": 2,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              50,
+              100,
+              300
+            ],
+            "hours": [
+              0,
+              20,
+              70
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              50,
+              100,
+              300
+            ],
+            "cash": 100,
+            "outstanding": 700
+          },
+          {
+            "year": 3,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              50,
+              100,
+              300
+            ],
+            "hours": [
+              0,
+              20,
+              70
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              50,
+              100,
+              300
+            ],
+            "cash": 100,
+            "outstanding": 700
+          },
+          {
+            "year": 4,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              50,
+              100,
+              300
+            ],
+            "hours": [
+              0,
+              20,
+              70
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              50,
+              100,
+              300
+            ],
+            "cash": 100,
+            "outstanding": 700
+          },
+          {
+            "year": 5,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              50,
+              100,
+              300
+            ],
+            "hours": [
+              0,
+              20,
+              70
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              50,
+              100,
+              300
+            ],
+            "cash": 100,
+            "outstanding": 700
+          },
+          {
+            "year": 6,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              50,
+              100,
+              300
+            ],
+            "hours": [
+              0,
+              20,
+              70
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              50,
+              100,
+              300
+            ],
+            "cash": 100,
+            "outstanding": 700
+          }
+        ],
+        "leaves": 25,
+        "rejected": 6,
+        "negative_cash_household_years": 0,
+        "negative_time_household_years": 0,
+        "gross_savings": 2700,
+        "repaid": 0
+      }
+    },
+    {
+      "seed": 800,
+      "shock": 60,
+      "pooled": {
+        "score": [
+          1416,
+          110,
+          344,
+          -96
+        ],
+        "sequence": [
+          "bulk",
+          "wait",
+          "wait",
+          "repair",
+          "wait",
+          "delivery"
+        ],
+        "household_cash": [
+          810,
+          702,
+          -96
+        ],
+        "household_hours": [
+          195,
+          135,
+          -220
+        ],
+        "ending_fund_cash": 344,
+        "unrecovered_capital": 456,
+        "rows": [
+          {
+            "year": 1,
+            "start": "bulk",
+            "cost": 600,
+            "savings": [
+              180,
+              150,
+              -50
+            ],
+            "hours": [
+              20,
+              10,
+              -60
+            ],
+            "paid": [
+              72,
+              60,
+              0
+            ],
+            "net": [
+              108,
+              90,
+              -50
+            ],
+            "cash": 332,
+            "outstanding": 468
+          },
+          {
+            "year": 2,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              180,
+              150,
+              -50
+            ],
+            "hours": [
+              20,
+              10,
+              -60
+            ],
+            "paid": [
+              72,
+              60,
+              0
+            ],
+            "net": [
+              108,
+              90,
+              -50
+            ],
+            "cash": 464,
+            "outstanding": 336
+          },
+          {
+            "year": 3,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              180,
+              150,
+              -50
+            ],
+            "hours": [
+              20,
+              10,
+              -60
+            ],
+            "paid": [
+              72,
+              60,
+              0
+            ],
+            "net": [
+              108,
+              90,
+              -50
+            ],
+            "cash": 596,
+            "outstanding": 204
+          },
+          {
+            "year": 4,
+            "start": "repair",
+            "cost": 500,
+            "savings": [
+              270,
+              240,
+              10
+            ],
+            "hours": [
+              45,
+              35,
+              -40
+            ],
+            "paid": [
+              108,
+              96,
+              4
+            ],
+            "net": [
+              162,
+              144,
+              6
+            ],
+            "cash": 304,
+            "outstanding": 496
+          },
+          {
+            "year": 5,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              270,
+              240,
+              10
+            ],
+            "hours": [
+              45,
+              35,
+              -40
+            ],
+            "paid": [
+              108,
+              96,
+              4
+            ],
+            "net": [
+              162,
+              144,
+              6
+            ],
+            "cash": 512,
+            "outstanding": 288
+          },
+          {
+            "year": 6,
+            "start": "delivery",
+            "cost": 400,
+            "savings": [
+              270,
+              240,
+              70
+            ],
+            "hours": [
+              45,
+              35,
+              40
+            ],
+            "paid": [
+              108,
+              96,
+              28
+            ],
+            "net": [
+              162,
+              144,
+              42
+            ],
+            "cash": 344,
+            "outstanding": 456
+          }
+        ],
+        "leaves": 85,
+        "rejected": 0,
+        "negative_cash_household_years": 3,
+        "negative_time_household_years": 5,
+        "gross_savings": 2460,
+        "repaid": 1044
+      },
+      "protected": {
+        "score": [
+          1260,
+          680,
+          440,
+          216
+        ],
+        "sequence": [
+          "transport",
+          "wait",
+          "wait",
+          "wait",
+          "repair",
+          "wait"
+        ],
+        "household_cash": [
+          216,
+          324,
+          720
+        ],
+        "household_hours": [
+          50,
+          170,
+          460
+        ],
+        "ending_fund_cash": 440,
+        "unrecovered_capital": 360,
+        "rows": [
+          {
+            "year": 1,
+            "start": "transport",
+            "cost": 700,
+            "savings": [
+              30,
+              60,
+              180
+            ],
+            "hours": [
+              0,
+              20,
+              70
+            ],
+            "paid": [
+              12,
+              24,
+              72
+            ],
+            "net": [
+              18,
+              36,
+              108
+            ],
+            "cash": 208,
+            "outstanding": 592
+          },
+          {
+            "year": 2,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              30,
+              60,
+              180
+            ],
+            "hours": [
+              0,
+              20,
+              70
+            ],
+            "paid": [
+              12,
+              24,
+              72
+            ],
+            "net": [
+              18,
+              36,
+              108
+            ],
+            "cash": 316,
+            "outstanding": 484
+          },
+          {
+            "year": 3,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              30,
+              60,
+              180
+            ],
+            "hours": [
+              0,
+              20,
+              70
+            ],
+            "paid": [
+              12,
+              24,
+              72
+            ],
+            "net": [
+              18,
+              36,
+              108
+            ],
+            "cash": 424,
+            "outstanding": 376
+          },
+          {
+            "year": 4,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              30,
+              60,
+              180
+            ],
+            "hours": [
+              0,
+              20,
+              70
+            ],
+            "paid": [
+              12,
+              24,
+              72
+            ],
+            "net": [
+              18,
+              36,
+              108
+            ],
+            "cash": 532,
+            "outstanding": 268
+          },
+          {
+            "year": 5,
+            "start": "repair",
+            "cost": 500,
+            "savings": [
+              120,
+              150,
+              240
+            ],
+            "hours": [
+              25,
+              45,
+              90
+            ],
+            "paid": [
+              48,
+              60,
+              96
+            ],
+            "net": [
+              72,
+              90,
+              144
+            ],
+            "cash": 236,
+            "outstanding": 564
+          },
+          {
+            "year": 6,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              120,
+              150,
+              240
+            ],
+            "hours": [
+              25,
+              45,
+              90
+            ],
+            "paid": [
+              48,
+              60,
+              96
+            ],
+            "net": [
+              72,
+              90,
+              144
+            ],
+            "cash": 440,
+            "outstanding": 360
+          }
+        ],
+        "leaves": 52,
+        "rejected": 9,
+        "negative_cash_household_years": 0,
+        "negative_time_household_years": 0,
+        "gross_savings": 2100,
+        "repaid": 840
+      },
+      "grant": {
+        "score": [
+          1620,
+          540,
+          100,
+          180
+        ],
+        "sequence": [
+          "transport",
+          "wait",
+          "wait",
+          "wait",
+          "wait",
+          "wait"
+        ],
+        "household_cash": [
+          180,
+          360,
+          1080
+        ],
+        "household_hours": [
+          0,
+          120,
+          420
+        ],
+        "ending_fund_cash": 100,
+        "unrecovered_capital": 700,
+        "rows": [
+          {
+            "year": 1,
+            "start": "transport",
+            "cost": 700,
+            "savings": [
+              30,
+              60,
+              180
+            ],
+            "hours": [
+              0,
+              20,
+              70
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              30,
+              60,
+              180
+            ],
+            "cash": 100,
+            "outstanding": 700
+          },
+          {
+            "year": 2,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              30,
+              60,
+              180
+            ],
+            "hours": [
+              0,
+              20,
+              70
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              30,
+              60,
+              180
+            ],
+            "cash": 100,
+            "outstanding": 700
+          },
+          {
+            "year": 3,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              30,
+              60,
+              180
+            ],
+            "hours": [
+              0,
+              20,
+              70
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              30,
+              60,
+              180
+            ],
+            "cash": 100,
+            "outstanding": 700
+          },
+          {
+            "year": 4,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              30,
+              60,
+              180
+            ],
+            "hours": [
+              0,
+              20,
+              70
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              30,
+              60,
+              180
+            ],
+            "cash": 100,
+            "outstanding": 700
+          },
+          {
+            "year": 5,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              30,
+              60,
+              180
+            ],
+            "hours": [
+              0,
+              20,
+              70
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              30,
+              60,
+              180
+            ],
+            "cash": 100,
+            "outstanding": 700
+          },
+          {
+            "year": 6,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              30,
+              60,
+              180
+            ],
+            "hours": [
+              0,
+              20,
+              70
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              30,
+              60,
+              180
+            ],
+            "cash": 100,
+            "outstanding": 700
+          }
+        ],
+        "leaves": 25,
+        "rejected": 6,
+        "negative_cash_household_years": 0,
+        "negative_time_household_years": 0,
+        "gross_savings": 1620,
+        "repaid": 0
+      }
+    },
+    {
+      "seed": 1000,
+      "shock": 100,
+      "pooled": {
+        "score": [
+          5600,
+          90,
+          1000,
+          1139
+        ],
+        "sequence": [
+          "energy",
+          "wait",
+          "bulk",
+          "repair",
+          "wait",
+          "wait"
+        ],
+        "household_cash": [
+          2305,
+          2156,
+          1139
+        ],
+        "household_hours": [
+          155,
+          115,
+          -180
+        ],
+        "ending_fund_cash": 1000,
+        "unrecovered_capital": 0,
+        "rows": [
+          {
+            "year": 1,
+            "start": "energy",
+            "cost": 1000,
+            "savings": [
+              250,
+              250,
+              250
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              100,
+              100,
+              100
+            ],
+            "net": [
+              150,
+              150,
+              150
+            ],
+            "cash": 300,
+            "outstanding": 700
+          },
+          {
+            "year": 2,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              250,
+              250,
+              250
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              100,
+              100,
+              100
+            ],
+            "net": [
+              150,
+              150,
+              150
+            ],
+            "cash": 600,
+            "outstanding": 400
+          },
+          {
+            "year": 3,
+            "start": "bulk",
+            "cost": 600,
+            "savings": [
+              550,
+              500,
+              200
+            ],
+            "hours": [
+              20,
+              10,
+              -60
+            ],
+            "paid": [
+              220,
+              200,
+              80
+            ],
+            "net": [
+              330,
+              300,
+              120
+            ],
+            "cash": 500,
+            "outstanding": 500
+          },
+          {
+            "year": 4,
+            "start": "repair",
+            "cost": 500,
+            "savings": [
+              700,
+              650,
+              300
+            ],
+            "hours": [
+              45,
+              35,
+              -40
+            ],
+            "paid": [
+              280,
+              260,
+              120
+            ],
+            "net": [
+              420,
+              390,
+              180
+            ],
+            "cash": 660,
+            "outstanding": 340
+          },
+          {
+            "year": 5,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              700,
+              650,
+              300
+            ],
+            "hours": [
+              45,
+              35,
+              -40
+            ],
+            "paid": [
+              145,
+              134,
+              61
+            ],
+            "net": [
+              555,
+              516,
+              239
+            ],
+            "cash": 1000,
+            "outstanding": 0
+          },
+          {
+            "year": 6,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              700,
+              650,
+              300
+            ],
+            "hours": [
+              45,
+              35,
+              -40
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              700,
+              650,
+              300
+            ],
+            "cash": 1000,
+            "outstanding": 0
+          }
+        ],
+        "leaves": 1377,
+        "rejected": 0,
+        "negative_cash_household_years": 0,
+        "negative_time_household_years": 4,
+        "gross_savings": 7700,
+        "repaid": 2100
+      },
+      "protected": {
+        "score": [
+          4900,
+          460,
+          1000,
+          1366
+        ],
+        "sequence": [
+          "energy",
+          "wait",
+          "repair",
+          "delivery",
+          "bulk",
+          "wait"
+        ],
+        "household_cash": [
+          1803,
+          1731,
+          1366
+        ],
+        "household_hours": [
+          140,
+          120,
+          200
+        ],
+        "ending_fund_cash": 1000,
+        "unrecovered_capital": 0,
+        "rows": [
+          {
+            "year": 1,
+            "start": "energy",
+            "cost": 1000,
+            "savings": [
+              250,
+              250,
+              250
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              100,
+              100,
+              100
+            ],
+            "net": [
+              150,
+              150,
+              150
+            ],
+            "cash": 300,
+            "outstanding": 700
+          },
+          {
+            "year": 2,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              250,
+              250,
+              250
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              100,
+              100,
+              100
+            ],
+            "net": [
+              150,
+              150,
+              150
+            ],
+            "cash": 600,
+            "outstanding": 400
+          },
+          {
+            "year": 3,
+            "start": "repair",
+            "cost": 500,
+            "savings": [
+              400,
+              400,
+              350
+            ],
+            "hours": [
+              25,
+              25,
+              20
+            ],
+            "paid": [
+              160,
+              160,
+              140
+            ],
+            "net": [
+              240,
+              240,
+              210
+            ],
+            "cash": 560,
+            "outstanding": 440
+          },
+          {
+            "year": 4,
+            "start": "delivery",
+            "cost": 400,
+            "savings": [
+              400,
+              400,
+              450
+            ],
+            "hours": [
+              25,
+              25,
+              100
+            ],
+            "paid": [
+              160,
+              160,
+              180
+            ],
+            "net": [
+              240,
+              240,
+              270
+            ],
+            "cash": 660,
+            "outstanding": 340
+          },
+          {
+            "year": 5,
+            "start": "bulk",
+            "cost": 600,
+            "savings": [
+              700,
+              650,
+              400
+            ],
+            "hours": [
+              45,
+              35,
+              40
+            ],
+            "paid": [
+              280,
+              260,
+              160
+            ],
+            "net": [
+              420,
+              390,
+              240
+            ],
+            "cash": 760,
+            "outstanding": 240
+          },
+          {
+            "year": 6,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              700,
+              650,
+              400
+            ],
+            "hours": [
+              45,
+              35,
+              40
+            ],
+            "paid": [
+              97,
+              89,
+              54
+            ],
+            "net": [
+              603,
+              561,
+              346
+            ],
+            "cash": 1000,
+            "outstanding": 0
+          }
+        ],
+        "leaves": 746,
+        "rejected": 38,
+        "negative_cash_household_years": 0,
+        "negative_time_household_years": 0,
+        "gross_savings": 7400,
+        "repaid": 2500
+      },
+      "grant": {
+        "score": [
+          4500,
+          0,
+          0,
+          1500
+        ],
+        "sequence": [
+          "energy",
+          "wait",
+          "wait",
+          "wait",
+          "wait",
+          "wait"
+        ],
+        "household_cash": [
+          1500,
+          1500,
+          1500
+        ],
+        "household_hours": [
+          0,
+          0,
+          0
+        ],
+        "ending_fund_cash": 0,
+        "unrecovered_capital": 1000,
+        "rows": [
+          {
+            "year": 1,
+            "start": "energy",
+            "cost": 1000,
+            "savings": [
+              250,
+              250,
+              250
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              250,
+              250,
+              250
+            ],
+            "cash": 0,
+            "outstanding": 1000
+          },
+          {
+            "year": 2,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              250,
+              250,
+              250
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              250,
+              250,
+              250
+            ],
+            "cash": 0,
+            "outstanding": 1000
+          },
+          {
+            "year": 3,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              250,
+              250,
+              250
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              250,
+              250,
+              250
+            ],
+            "cash": 0,
+            "outstanding": 1000
+          },
+          {
+            "year": 4,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              250,
+              250,
+              250
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              250,
+              250,
+              250
+            ],
+            "cash": 0,
+            "outstanding": 1000
+          },
+          {
+            "year": 5,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              250,
+              250,
+              250
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              250,
+              250,
+              250
+            ],
+            "cash": 0,
+            "outstanding": 1000
+          },
+          {
+            "year": 6,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              250,
+              250,
+              250
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              250,
+              250,
+              250
+            ],
+            "cash": 0,
+            "outstanding": 1000
+          }
+        ],
+        "leaves": 106,
+        "rejected": 6,
+        "negative_cash_household_years": 0,
+        "negative_time_household_years": 0,
+        "gross_savings": 4500,
+        "repaid": 0
+      }
+    },
+    {
+      "seed": 1000,
+      "shock": 60,
+      "pooled": {
+        "score": [
+          2088,
+          290,
+          492,
+          684
+        ],
+        "sequence": [
+          "energy",
+          "wait",
+          "wait",
+          "repair",
+          "wait",
+          "delivery"
+        ],
+        "household_cash": [
+          702,
+          702,
+          684
+        ],
+        "household_hours": [
+          75,
+          75,
+          140
+        ],
+        "ending_fund_cash": 492,
+        "unrecovered_capital": 508,
+        "rows": [
+          {
+            "year": 1,
+            "start": "energy",
+            "cost": 1000,
+            "savings": [
+              150,
+              150,
+              150
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              60,
+              60,
+              60
+            ],
+            "net": [
+              90,
+              90,
+              90
+            ],
+            "cash": 180,
+            "outstanding": 820
+          },
+          {
+            "year": 2,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              150,
+              150,
+              150
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              60,
+              60,
+              60
+            ],
+            "net": [
+              90,
+              90,
+              90
+            ],
+            "cash": 360,
+            "outstanding": 640
+          },
+          {
+            "year": 3,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              150,
+              150,
+              150
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              60,
+              60,
+              60
+            ],
+            "net": [
+              90,
+              90,
+              90
+            ],
+            "cash": 540,
+            "outstanding": 460
+          },
+          {
+            "year": 4,
+            "start": "repair",
+            "cost": 500,
+            "savings": [
+              240,
+              240,
+              210
+            ],
+            "hours": [
+              25,
+              25,
+              20
+            ],
+            "paid": [
+              96,
+              96,
+              84
+            ],
+            "net": [
+              144,
+              144,
+              126
+            ],
+            "cash": 316,
+            "outstanding": 684
+          },
+          {
+            "year": 5,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              240,
+              240,
+              210
+            ],
+            "hours": [
+              25,
+              25,
+              20
+            ],
+            "paid": [
+              96,
+              96,
+              84
+            ],
+            "net": [
+              144,
+              144,
+              126
+            ],
+            "cash": 592,
+            "outstanding": 408
+          },
+          {
+            "year": 6,
+            "start": "delivery",
+            "cost": 400,
+            "savings": [
+              240,
+              240,
+              270
+            ],
+            "hours": [
+              25,
+              25,
+              100
+            ],
+            "paid": [
+              96,
+              96,
+              108
+            ],
+            "net": [
+              144,
+              144,
+              162
+            ],
+            "cash": 492,
+            "outstanding": 508
+          }
+        ],
+        "leaves": 333,
+        "rejected": 0,
+        "negative_cash_household_years": 0,
+        "negative_time_household_years": 0,
+        "gross_savings": 3480,
+        "repaid": 1392
+      },
+      "protected": {
+        "score": [
+          2088,
+          290,
+          492,
+          684
+        ],
+        "sequence": [
+          "energy",
+          "wait",
+          "wait",
+          "repair",
+          "wait",
+          "delivery"
+        ],
+        "household_cash": [
+          702,
+          702,
+          684
+        ],
+        "household_hours": [
+          75,
+          75,
+          140
+        ],
+        "ending_fund_cash": 492,
+        "unrecovered_capital": 508,
+        "rows": [
+          {
+            "year": 1,
+            "start": "energy",
+            "cost": 1000,
+            "savings": [
+              150,
+              150,
+              150
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              60,
+              60,
+              60
+            ],
+            "net": [
+              90,
+              90,
+              90
+            ],
+            "cash": 180,
+            "outstanding": 820
+          },
+          {
+            "year": 2,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              150,
+              150,
+              150
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              60,
+              60,
+              60
+            ],
+            "net": [
+              90,
+              90,
+              90
+            ],
+            "cash": 360,
+            "outstanding": 640
+          },
+          {
+            "year": 3,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              150,
+              150,
+              150
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              60,
+              60,
+              60
+            ],
+            "net": [
+              90,
+              90,
+              90
+            ],
+            "cash": 540,
+            "outstanding": 460
+          },
+          {
+            "year": 4,
+            "start": "repair",
+            "cost": 500,
+            "savings": [
+              240,
+              240,
+              210
+            ],
+            "hours": [
+              25,
+              25,
+              20
+            ],
+            "paid": [
+              96,
+              96,
+              84
+            ],
+            "net": [
+              144,
+              144,
+              126
+            ],
+            "cash": 316,
+            "outstanding": 684
+          },
+          {
+            "year": 5,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              240,
+              240,
+              210
+            ],
+            "hours": [
+              25,
+              25,
+              20
+            ],
+            "paid": [
+              96,
+              96,
+              84
+            ],
+            "net": [
+              144,
+              144,
+              126
+            ],
+            "cash": 592,
+            "outstanding": 408
+          },
+          {
+            "year": 6,
+            "start": "delivery",
+            "cost": 400,
+            "savings": [
+              240,
+              240,
+              270
+            ],
+            "hours": [
+              25,
+              25,
+              100
+            ],
+            "paid": [
+              96,
+              96,
+              108
+            ],
+            "net": [
+              144,
+              144,
+              162
+            ],
+            "cash": 492,
+            "outstanding": 508
+          }
+        ],
+        "leaves": 214,
+        "rejected": 19,
+        "negative_cash_household_years": 0,
+        "negative_time_household_years": 0,
+        "gross_savings": 3480,
+        "repaid": 1392
+      },
+      "grant": {
+        "score": [
+          2700,
+          0,
+          0,
+          900
+        ],
+        "sequence": [
+          "energy",
+          "wait",
+          "wait",
+          "wait",
+          "wait",
+          "wait"
+        ],
+        "household_cash": [
+          900,
+          900,
+          900
+        ],
+        "household_hours": [
+          0,
+          0,
+          0
+        ],
+        "ending_fund_cash": 0,
+        "unrecovered_capital": 1000,
+        "rows": [
+          {
+            "year": 1,
+            "start": "energy",
+            "cost": 1000,
+            "savings": [
+              150,
+              150,
+              150
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              150,
+              150,
+              150
+            ],
+            "cash": 0,
+            "outstanding": 1000
+          },
+          {
+            "year": 2,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              150,
+              150,
+              150
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              150,
+              150,
+              150
+            ],
+            "cash": 0,
+            "outstanding": 1000
+          },
+          {
+            "year": 3,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              150,
+              150,
+              150
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              150,
+              150,
+              150
+            ],
+            "cash": 0,
+            "outstanding": 1000
+          },
+          {
+            "year": 4,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              150,
+              150,
+              150
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              150,
+              150,
+              150
+            ],
+            "cash": 0,
+            "outstanding": 1000
+          },
+          {
+            "year": 5,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              150,
+              150,
+              150
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              150,
+              150,
+              150
+            ],
+            "cash": 0,
+            "outstanding": 1000
+          },
+          {
+            "year": 6,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              150,
+              150,
+              150
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              150,
+              150,
+              150
+            ],
+            "cash": 0,
+            "outstanding": 1000
+          }
+        ],
+        "leaves": 106,
+        "rejected": 6,
+        "negative_cash_household_years": 0,
+        "negative_time_household_years": 0,
+        "gross_savings": 2700,
+        "repaid": 0
+      }
+    },
+    {
+      "seed": 1200,
+      "shock": 100,
+      "pooled": {
+        "score": [
+          6100,
+          440,
+          1200,
+          1688
+        ],
+        "sequence": [
+          "energy",
+          "repair",
+          "wait",
+          "bulk",
+          "transport",
+          "wait"
+        ],
+        "household_cash": [
+          2221,
+          2191,
+          1688
+        ],
+        "household_hours": [
+          185,
+          195,
+          60
+        ],
+        "ending_fund_cash": 1200,
+        "unrecovered_capital": 0,
+        "rows": [
+          {
+            "year": 1,
+            "start": "energy",
+            "cost": 1000,
+            "savings": [
+              250,
+              250,
+              250
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              100,
+              100,
+              100
+            ],
+            "net": [
+              150,
+              150,
+              150
+            ],
+            "cash": 500,
+            "outstanding": 700
+          },
+          {
+            "year": 2,
+            "start": "repair",
+            "cost": 500,
+            "savings": [
+              400,
+              400,
+              350
+            ],
+            "hours": [
+              25,
+              25,
+              20
+            ],
+            "paid": [
+              160,
+              160,
+              140
+            ],
+            "net": [
+              240,
+              240,
+              210
+            ],
+            "cash": 460,
+            "outstanding": 740
+          },
+          {
+            "year": 3,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              400,
+              400,
+              350
+            ],
+            "hours": [
+              25,
+              25,
+              20
+            ],
+            "paid": [
+              160,
+              160,
+              140
+            ],
+            "net": [
+              240,
+              240,
+              210
+            ],
+            "cash": 920,
+            "outstanding": 280
+          },
+          {
+            "year": 4,
+            "start": "bulk",
+            "cost": 600,
+            "savings": [
+              700,
+              650,
+              300
+            ],
+            "hours": [
+              45,
+              35,
+              -40
+            ],
+            "paid": [
+              280,
+              260,
+              120
+            ],
+            "net": [
+              420,
+              390,
+              180
+            ],
+            "cash": 980,
+            "outstanding": 220
+          },
+          {
+            "year": 5,
+            "start": "transport",
+            "cost": 700,
+            "savings": [
+              750,
+              750,
+              600
+            ],
+            "hours": [
+              45,
+              55,
+              30
+            ],
+            "paid": [
+              300,
+              300,
+              240
+            ],
+            "net": [
+              450,
+              450,
+              360
+            ],
+            "cash": 1120,
+            "outstanding": 80
+          },
+          {
+            "year": 6,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              750,
+              750,
+              600
+            ],
+            "hours": [
+              45,
+              55,
+              30
+            ],
+            "paid": [
+              29,
+              29,
+              22
+            ],
+            "net": [
+              721,
+              721,
+              578
+            ],
+            "cash": 1200,
+            "outstanding": 0
+          }
+        ],
+        "leaves": 3287,
+        "rejected": 0,
+        "negative_cash_household_years": 0,
+        "negative_time_household_years": 1,
+        "gross_savings": 8900,
+        "repaid": 2800
+      },
+      "protected": {
+        "score": [
+          6050,
+          560,
+          1200,
+          1892
+        ],
+        "sequence": [
+          "energy",
+          "repair",
+          "wait",
+          "transport",
+          "bulk",
+          "wait"
+        ],
+        "household_cash": [
+          2064,
+          2094,
+          1892
+        ],
+        "household_hours": [
+          165,
+          205,
+          190
+        ],
+        "ending_fund_cash": 1200,
+        "unrecovered_capital": 0,
+        "rows": [
+          {
+            "year": 1,
+            "start": "energy",
+            "cost": 1000,
+            "savings": [
+              250,
+              250,
+              250
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              100,
+              100,
+              100
+            ],
+            "net": [
+              150,
+              150,
+              150
+            ],
+            "cash": 500,
+            "outstanding": 700
+          },
+          {
+            "year": 2,
+            "start": "repair",
+            "cost": 500,
+            "savings": [
+              400,
+              400,
+              350
+            ],
+            "hours": [
+              25,
+              25,
+              20
+            ],
+            "paid": [
+              160,
+              160,
+              140
+            ],
+            "net": [
+              240,
+              240,
+              210
+            ],
+            "cash": 460,
+            "outstanding": 740
+          },
+          {
+            "year": 3,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              400,
+              400,
+              350
+            ],
+            "hours": [
+              25,
+              25,
+              20
+            ],
+            "paid": [
+              160,
+              160,
+              140
+            ],
+            "net": [
+              240,
+              240,
+              210
+            ],
+            "cash": 920,
+            "outstanding": 280
+          },
+          {
+            "year": 4,
+            "start": "transport",
+            "cost": 700,
+            "savings": [
+              450,
+              500,
+              650
+            ],
+            "hours": [
+              25,
+              45,
+              90
+            ],
+            "paid": [
+              180,
+              200,
+              260
+            ],
+            "net": [
+              270,
+              300,
+              390
+            ],
+            "cash": 860,
+            "outstanding": 340
+          },
+          {
+            "year": 5,
+            "start": "bulk",
+            "cost": 600,
+            "savings": [
+              750,
+              750,
+              600
+            ],
+            "hours": [
+              45,
+              55,
+              30
+            ],
+            "paid": [
+              300,
+              300,
+              240
+            ],
+            "net": [
+              450,
+              450,
+              360
+            ],
+            "cash": 1100,
+            "outstanding": 100
+          },
+          {
+            "year": 6,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              750,
+              750,
+              600
+            ],
+            "hours": [
+              45,
+              55,
+              30
+            ],
+            "paid": [
+              36,
+              36,
+              28
+            ],
+            "net": [
+              714,
+              714,
+              572
+            ],
+            "cash": 1200,
+            "outstanding": 0
+          }
+        ],
+        "leaves": 2046,
+        "rejected": 54,
+        "negative_cash_household_years": 0,
+        "negative_time_household_years": 0,
+        "gross_savings": 8850,
+        "repaid": 2800
+      },
+      "grant": {
+        "score": [
+          4700,
+          890,
+          0,
+          1050
+        ],
+        "sequence": [
+          "transport",
+          "repair",
+          "wait",
+          "wait",
+          "wait",
+          "wait"
+        ],
+        "household_cash": [
+          1050,
+          1350,
+          2300
+        ],
+        "household_hours": [
+          125,
+          245,
+          520
+        ],
+        "ending_fund_cash": 0,
+        "unrecovered_capital": 1200,
+        "rows": [
+          {
+            "year": 1,
+            "start": "transport",
+            "cost": 700,
+            "savings": [
+              50,
+              100,
+              300
+            ],
+            "hours": [
+              0,
+              20,
+              70
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              50,
+              100,
+              300
+            ],
+            "cash": 500,
+            "outstanding": 700
+          },
+          {
+            "year": 2,
+            "start": "repair",
+            "cost": 500,
+            "savings": [
+              200,
+              250,
+              400
+            ],
+            "hours": [
+              25,
+              45,
+              90
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              200,
+              250,
+              400
+            ],
+            "cash": 0,
+            "outstanding": 1200
+          },
+          {
+            "year": 3,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              200,
+              250,
+              400
+            ],
+            "hours": [
+              25,
+              45,
+              90
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              200,
+              250,
+              400
+            ],
+            "cash": 0,
+            "outstanding": 1200
+          },
+          {
+            "year": 4,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              200,
+              250,
+              400
+            ],
+            "hours": [
+              25,
+              45,
+              90
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              200,
+              250,
+              400
+            ],
+            "cash": 0,
+            "outstanding": 1200
+          },
+          {
+            "year": 5,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              200,
+              250,
+              400
+            ],
+            "hours": [
+              25,
+              45,
+              90
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              200,
+              250,
+              400
+            ],
+            "cash": 0,
+            "outstanding": 1200
+          },
+          {
+            "year": 6,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              200,
+              250,
+              400
+            ],
+            "hours": [
+              25,
+              45,
+              90
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              200,
+              250,
+              400
+            ],
+            "cash": 0,
+            "outstanding": 1200
+          }
+        ],
+        "leaves": 211,
+        "rejected": 21,
+        "negative_cash_household_years": 0,
+        "negative_time_household_years": 0,
+        "gross_savings": 4700,
+        "repaid": 0
+      }
+    },
+    {
+      "seed": 1200,
+      "shock": 60,
+      "pooled": {
+        "score": [
+          2568,
+          300,
+          412,
+          660
+        ],
+        "sequence": [
+          "energy",
+          "wait",
+          "repair",
+          "wait",
+          "bulk",
+          "delivery"
+        ],
+        "household_cash": [
+          972,
+          936,
+          660
+        ],
+        "household_hours": [
+          140,
+          120,
+          40
+        ],
+        "ending_fund_cash": 412,
+        "unrecovered_capital": 788,
+        "rows": [
+          {
+            "year": 1,
+            "start": "energy",
+            "cost": 1000,
+            "savings": [
+              150,
+              150,
+              150
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              60,
+              60,
+              60
+            ],
+            "net": [
+              90,
+              90,
+              90
+            ],
+            "cash": 380,
+            "outstanding": 820
+          },
+          {
+            "year": 2,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              150,
+              150,
+              150
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              60,
+              60,
+              60
+            ],
+            "net": [
+              90,
+              90,
+              90
+            ],
+            "cash": 560,
+            "outstanding": 640
+          },
+          {
+            "year": 3,
+            "start": "repair",
+            "cost": 500,
+            "savings": [
+              240,
+              240,
+              210
+            ],
+            "hours": [
+              25,
+              25,
+              20
+            ],
+            "paid": [
+              96,
+              96,
+              84
+            ],
+            "net": [
+              144,
+              144,
+              126
+            ],
+            "cash": 336,
+            "outstanding": 864
+          },
+          {
+            "year": 4,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              240,
+              240,
+              210
+            ],
+            "hours": [
+              25,
+              25,
+              20
+            ],
+            "paid": [
+              96,
+              96,
+              84
+            ],
+            "net": [
+              144,
+              144,
+              126
+            ],
+            "cash": 612,
+            "outstanding": 588
+          },
+          {
+            "year": 5,
+            "start": "bulk",
+            "cost": 600,
+            "savings": [
+              420,
+              390,
+              160
+            ],
+            "hours": [
+              45,
+              35,
+              -40
+            ],
+            "paid": [
+              168,
+              156,
+              64
+            ],
+            "net": [
+              252,
+              234,
+              96
+            ],
+            "cash": 400,
+            "outstanding": 800
+          },
+          {
+            "year": 6,
+            "start": "delivery",
+            "cost": 400,
+            "savings": [
+              420,
+              390,
+              220
+            ],
+            "hours": [
+              45,
+              35,
+              40
+            ],
+            "paid": [
+              168,
+              156,
+              88
+            ],
+            "net": [
+              252,
+              234,
+              132
+            ],
+            "cash": 412,
+            "outstanding": 788
+          }
+        ],
+        "leaves": 884,
+        "rejected": 0,
+        "negative_cash_household_years": 0,
+        "negative_time_household_years": 1,
+        "gross_savings": 4280,
+        "repaid": 1712
+      },
+      "protected": {
+        "score": [
+          2358,
+          370,
+          572,
+          774
+        ],
+        "sequence": [
+          "energy",
+          "wait",
+          "repair",
+          "wait",
+          "wait",
+          "transport"
+        ],
+        "household_cash": [
+          774,
+          792,
+          792
+        ],
+        "household_hours": [
+          100,
+          120,
+          150
+        ],
+        "ending_fund_cash": 572,
+        "unrecovered_capital": 628,
+        "rows": [
+          {
+            "year": 1,
+            "start": "energy",
+            "cost": 1000,
+            "savings": [
+              150,
+              150,
+              150
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              60,
+              60,
+              60
+            ],
+            "net": [
+              90,
+              90,
+              90
+            ],
+            "cash": 380,
+            "outstanding": 820
+          },
+          {
+            "year": 2,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              150,
+              150,
+              150
+            ],
+            "hours": [
+              0,
+              0,
+              0
+            ],
+            "paid": [
+              60,
+              60,
+              60
+            ],
+            "net": [
+              90,
+              90,
+              90
+            ],
+            "cash": 560,
+            "outstanding": 640
+          },
+          {
+            "year": 3,
+            "start": "repair",
+            "cost": 500,
+            "savings": [
+              240,
+              240,
+              210
+            ],
+            "hours": [
+              25,
+              25,
+              20
+            ],
+            "paid": [
+              96,
+              96,
+              84
+            ],
+            "net": [
+              144,
+              144,
+              126
+            ],
+            "cash": 336,
+            "outstanding": 864
+          },
+          {
+            "year": 4,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              240,
+              240,
+              210
+            ],
+            "hours": [
+              25,
+              25,
+              20
+            ],
+            "paid": [
+              96,
+              96,
+              84
+            ],
+            "net": [
+              144,
+              144,
+              126
+            ],
+            "cash": 612,
+            "outstanding": 588
+          },
+          {
+            "year": 5,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              240,
+              240,
+              210
+            ],
+            "hours": [
+              25,
+              25,
+              20
+            ],
+            "paid": [
+              96,
+              96,
+              84
+            ],
+            "net": [
+              144,
+              144,
+              126
+            ],
+            "cash": 888,
+            "outstanding": 312
+          },
+          {
+            "year": 6,
+            "start": "transport",
+            "cost": 700,
+            "savings": [
+              270,
+              300,
+              390
+            ],
+            "hours": [
+              25,
+              45,
+              90
+            ],
+            "paid": [
+              108,
+              120,
+              156
+            ],
+            "net": [
+              162,
+              180,
+              234
+            ],
+            "cash": 572,
+            "outstanding": 628
+          }
+        ],
+        "leaves": 571,
+        "rejected": 32,
+        "negative_cash_household_years": 0,
+        "negative_time_household_years": 0,
+        "gross_savings": 3930,
+        "repaid": 1572
+      },
+      "grant": {
+        "score": [
+          2820,
+          890,
+          0,
+          630
+        ],
+        "sequence": [
+          "transport",
+          "repair",
+          "wait",
+          "wait",
+          "wait",
+          "wait"
+        ],
+        "household_cash": [
+          630,
+          810,
+          1380
+        ],
+        "household_hours": [
+          125,
+          245,
+          520
+        ],
+        "ending_fund_cash": 0,
+        "unrecovered_capital": 1200,
+        "rows": [
+          {
+            "year": 1,
+            "start": "transport",
+            "cost": 700,
+            "savings": [
+              30,
+              60,
+              180
+            ],
+            "hours": [
+              0,
+              20,
+              70
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              30,
+              60,
+              180
+            ],
+            "cash": 500,
+            "outstanding": 700
+          },
+          {
+            "year": 2,
+            "start": "repair",
+            "cost": 500,
+            "savings": [
+              120,
+              150,
+              240
+            ],
+            "hours": [
+              25,
+              45,
+              90
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              120,
+              150,
+              240
+            ],
+            "cash": 0,
+            "outstanding": 1200
+          },
+          {
+            "year": 3,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              120,
+              150,
+              240
+            ],
+            "hours": [
+              25,
+              45,
+              90
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              120,
+              150,
+              240
+            ],
+            "cash": 0,
+            "outstanding": 1200
+          },
+          {
+            "year": 4,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              120,
+              150,
+              240
+            ],
+            "hours": [
+              25,
+              45,
+              90
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              120,
+              150,
+              240
+            ],
+            "cash": 0,
+            "outstanding": 1200
+          },
+          {
+            "year": 5,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              120,
+              150,
+              240
+            ],
+            "hours": [
+              25,
+              45,
+              90
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              120,
+              150,
+              240
+            ],
+            "cash": 0,
+            "outstanding": 1200
+          },
+          {
+            "year": 6,
+            "start": "wait",
+            "cost": 0,
+            "savings": [
+              120,
+              150,
+              240
+            ],
+            "hours": [
+              25,
+              45,
+              90
+            ],
+            "paid": [
+              0,
+              0,
+              0
+            ],
+            "net": [
+              120,
+              150,
+              240
+            ],
+            "cash": 0,
+            "outstanding": 1200
+          }
+        ],
+        "leaves": 211,
+        "rejected": 21,
+        "negative_cash_household_years": 0,
+        "negative_time_household_years": 0,
+        "gross_savings": 2820,
+        "repaid": 0
+      }
+    }
+  ]
+}
