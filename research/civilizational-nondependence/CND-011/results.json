@@ -1,0 +1,366 @@
+{
+  "checks": 17,
+  "traceCount": 11,
+  "modes": [
+    "history",
+    "holder",
+    "independent"
+  ],
+  "output": {
+    "no-request": {
+      "history": {
+        "view": {
+          "admitted": false,
+          "logged": null,
+          "now": 2,
+          "deadline": null
+        },
+        "status": "no-evidence-of-admission-not-proof-of-no-attempt"
+      },
+      "holder": {
+        "view": {
+          "admitted": false,
+          "logged": null,
+          "now": 2,
+          "deadline": null
+        },
+        "status": "no-evidence-of-admission-not-proof-of-no-attempt"
+      },
+      "independent": {
+        "view": {
+          "admitted": false,
+          "logged": null,
+          "now": 2,
+          "deadline": null
+        },
+        "status": "no-evidence-of-admission-not-proof-of-no-attempt"
+      }
+    },
+    "blocked-before-admission": {
+      "history": {
+        "view": {
+          "admitted": false,
+          "logged": null,
+          "now": 2,
+          "deadline": null
+        },
+        "status": "no-evidence-of-admission-not-proof-of-no-attempt"
+      },
+      "holder": {
+        "view": {
+          "admitted": false,
+          "logged": null,
+          "now": 2,
+          "deadline": null
+        },
+        "status": "no-evidence-of-admission-not-proof-of-no-attempt"
+      },
+      "independent": {
+        "view": {
+          "admitted": false,
+          "logged": null,
+          "now": 2,
+          "deadline": null
+        },
+        "status": "no-evidence-of-admission-not-proof-of-no-attempt"
+      }
+    },
+    "admitted-pending": {
+      "history": {
+        "view": {
+          "admitted": false,
+          "logged": null,
+          "now": 0,
+          "deadline": null
+        },
+        "status": "no-evidence-of-admission-not-proof-of-no-attempt"
+      },
+      "holder": {
+        "view": {
+          "admitted": true,
+          "logged": null,
+          "now": 0,
+          "deadline": 1
+        },
+        "status": "admitted-pending"
+      },
+      "independent": {
+        "view": {
+          "admitted": true,
+          "logged": null,
+          "now": 0,
+          "deadline": 1
+        },
+        "status": "admitted-pending"
+      }
+    },
+    "admitted-overdue": {
+      "history": {
+        "view": {
+          "admitted": false,
+          "logged": null,
+          "now": 2,
+          "deadline": null
+        },
+        "status": "no-evidence-of-admission-not-proof-of-no-attempt"
+      },
+      "holder": {
+        "view": {
+          "admitted": true,
+          "logged": null,
+          "now": 2,
+          "deadline": 1
+        },
+        "status": "admitted-overdue-no-verified-resolution"
+      },
+      "independent": {
+        "view": {
+          "admitted": true,
+          "logged": null,
+          "now": 2,
+          "deadline": 1
+        },
+        "status": "admitted-overdue-no-verified-resolution"
+      }
+    },
+    "overdue-holder-lost": {
+      "history": {
+        "view": {
+          "admitted": false,
+          "logged": null,
+          "now": 2,
+          "deadline": null
+        },
+        "status": "no-evidence-of-admission-not-proof-of-no-attempt"
+      },
+      "holder": {
+        "view": {
+          "admitted": false,
+          "logged": null,
+          "now": 2,
+          "deadline": null
+        },
+        "status": "no-evidence-of-admission-not-proof-of-no-attempt"
+      },
+      "independent": {
+        "view": {
+          "admitted": true,
+          "logged": null,
+          "now": 2,
+          "deadline": 1
+        },
+        "status": "admitted-overdue-no-verified-resolution"
+      }
+    },
+    "overdue-witness-unreachable": {
+      "history": {
+        "view": {
+          "admitted": false,
+          "logged": null,
+          "now": 2,
+          "deadline": null
+        },
+        "status": "no-evidence-of-admission-not-proof-of-no-attempt"
+      },
+      "holder": {
+        "view": {
+          "admitted": false,
+          "logged": null,
+          "now": 2,
+          "deadline": null
+        },
+        "status": "no-evidence-of-admission-not-proof-of-no-attempt"
+      },
+      "independent": {
+        "view": {
+          "admitted": false,
+          "logged": null,
+          "now": 2,
+          "deadline": null
+        },
+        "status": "no-evidence-of-admission-not-proof-of-no-attempt"
+      }
+    },
+    "timely-denial": {
+      "history": {
+        "view": {
+          "admitted": false,
+          "logged": {
+            "at": 1,
+            "kind": "deny"
+          },
+          "now": 2,
+          "deadline": null
+        },
+        "status": "recorded-decision-admission-deadline-unverified"
+      },
+      "holder": {
+        "view": {
+          "admitted": true,
+          "logged": {
+            "at": 1,
+            "kind": "deny"
+          },
+          "now": 2,
+          "deadline": 1
+        },
+        "status": "recorded-timely-decision-merits-and-execution-unverified"
+      },
+      "independent": {
+        "view": {
+          "admitted": true,
+          "logged": {
+            "at": 1,
+            "kind": "deny"
+          },
+          "now": 2,
+          "deadline": 1
+        },
+        "status": "recorded-timely-decision-merits-and-execution-unverified"
+      }
+    },
+    "timely-grant-delivered": {
+      "history": {
+        "view": {
+          "admitted": false,
+          "logged": {
+            "at": 1,
+            "kind": "grant"
+          },
+          "now": 2,
+          "deadline": null
+        },
+        "status": "recorded-decision-admission-deadline-unverified"
+      },
+      "holder": {
+        "view": {
+          "admitted": true,
+          "logged": {
+            "at": 1,
+            "kind": "grant"
+          },
+          "now": 2,
+          "deadline": 1
+        },
+        "status": "recorded-timely-decision-merits-and-execution-unverified"
+      },
+      "independent": {
+        "view": {
+          "admitted": true,
+          "logged": {
+            "at": 1,
+            "kind": "grant"
+          },
+          "now": 2,
+          "deadline": 1
+        },
+        "status": "recorded-timely-decision-merits-and-execution-unverified"
+      }
+    },
+    "timely-grant-unexecuted": {
+      "history": {
+        "view": {
+          "admitted": false,
+          "logged": {
+            "at": 1,
+            "kind": "grant"
+          },
+          "now": 2,
+          "deadline": null
+        },
+        "status": "recorded-decision-admission-deadline-unverified"
+      },
+      "holder": {
+        "view": {
+          "admitted": true,
+          "logged": {
+            "at": 1,
+            "kind": "grant"
+          },
+          "now": 2,
+          "deadline": 1
+        },
+        "status": "recorded-timely-decision-merits-and-execution-unverified"
+      },
+      "independent": {
+        "view": {
+          "admitted": true,
+          "logged": {
+            "at": 1,
+            "kind": "grant"
+          },
+          "now": 2,
+          "deadline": 1
+        },
+        "status": "recorded-timely-decision-merits-and-execution-unverified"
+      }
+    },
+    "late-grant": {
+      "history": {
+        "view": {
+          "admitted": false,
+          "logged": {
+            "at": 2,
+            "kind": "grant"
+          },
+          "now": 2,
+          "deadline": null
+        },
+        "status": "recorded-decision-admission-deadline-unverified"
+      },
+      "holder": {
+        "view": {
+          "admitted": true,
+          "logged": {
+            "at": 2,
+            "kind": "grant"
+          },
+          "now": 2,
+          "deadline": 1
+        },
+        "status": "recorded-late-decision-merits-and-execution-unverified"
+      },
+      "independent": {
+        "view": {
+          "admitted": true,
+          "logged": {
+            "at": 2,
+            "kind": "grant"
+          },
+          "now": 2,
+          "deadline": 1
+        },
+        "status": "recorded-late-decision-merits-and-execution-unverified"
+      }
+    },
+    "operator-receipt-only": {
+      "history": {
+        "view": {
+          "admitted": false,
+          "logged": null,
+          "now": 2,
+          "deadline": null
+        },
+        "status": "no-evidence-of-admission-not-proof-of-no-attempt"
+      },
+      "holder": {
+        "view": {
+          "admitted": true,
+          "logged": null,
+          "now": 2,
+          "deadline": 1
+        },
+        "status": "admitted-overdue-no-verified-resolution"
+      },
+      "independent": {
+        "view": {
+          "admitted": true,
+          "logged": null,
+          "now": 2,
+          "deadline": 1
+        },
+        "status": "admitted-overdue-no-verified-resolution"
+      }
+    }
+  }
+}

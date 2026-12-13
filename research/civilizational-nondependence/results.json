@@ -1,0 +1,263 @@
+{
+  "tests": 11,
+  "results": {
+    "locked": {
+      "gain": true,
+      "qualification": "fail",
+      "rows": {
+        "normal": {
+          "status": "pass",
+          "average": 98.4,
+          "baselineAverage": 93.6,
+          "change": [
+            5,
+            4
+          ],
+          "shortfall": [
+            0,
+            0
+          ],
+          "erosion": [
+            0,
+            0
+          ],
+          "cost": 70,
+          "budgetOK": true,
+          "rights": true
+        },
+        "refuse": {
+          "status": "fail",
+          "average": 93.6,
+          "baselineAverage": 93.6,
+          "change": [
+            3,
+            -12
+          ],
+          "shortfall": [
+            0,
+            10
+          ],
+          "erosion": [
+            0,
+            12
+          ],
+          "cost": 80,
+          "budgetOK": true,
+          "rights": true
+        },
+        "freeze": {
+          "status": "fail",
+          "average": 93.2,
+          "baselineAverage": 93.6,
+          "change": [
+            1,
+            -6
+          ],
+          "shortfall": [
+            0,
+            4
+          ],
+          "erosion": [
+            0,
+            6
+          ],
+          "cost": 82,
+          "budgetOK": true,
+          "rights": true
+        },
+        "outage": {
+          "status": "fail",
+          "average": 81,
+          "baselineAverage": 93.6,
+          "change": [
+            -9,
+            -27
+          ],
+          "shortfall": [
+            5,
+            25
+          ],
+          "erosion": [
+            9,
+            27
+          ],
+          "cost": 85,
+          "budgetOK": true,
+          "rights": true
+        }
+      }
+    },
+    "optional": {
+      "gain": true,
+      "qualification": "pass",
+      "rows": {
+        "normal": {
+          "status": "pass",
+          "average": 98.4,
+          "baselineAverage": 93.6,
+          "change": [
+            5,
+            4
+          ],
+          "shortfall": [
+            0,
+            0
+          ],
+          "erosion": [
+            0,
+            0
+          ],
+          "cost": 84,
+          "budgetOK": true,
+          "rights": true
+        },
+        "refuse": {
+          "status": "pass",
+          "average": 94.4,
+          "baselineAverage": 93.6,
+          "change": [
+            1,
+            0
+          ],
+          "shortfall": [
+            0,
+            0
+          ],
+          "erosion": [
+            0,
+            0
+          ],
+          "cost": 88,
+          "budgetOK": true,
+          "rights": true
+        },
+        "freeze": {
+          "status": "pass",
+          "average": 96.4,
+          "baselineAverage": 93.6,
+          "change": [
+            3,
+            2
+          ],
+          "shortfall": [
+            0,
+            0
+          ],
+          "erosion": [
+            0,
+            0
+          ],
+          "cost": 92,
+          "budgetOK": true,
+          "rights": true
+        },
+        "outage": {
+          "status": "pass",
+          "average": 93.6,
+          "baselineAverage": 93.6,
+          "change": [
+            0,
+            0
+          ],
+          "shortfall": [
+            0,
+            0
+          ],
+          "erosion": [
+            0,
+            0
+          ],
+          "cost": 95,
+          "budgetOK": true,
+          "rights": true
+        }
+      }
+    },
+    "treadmill": {
+      "gain": true,
+      "qualification": "fail",
+      "rows": {
+        "normal": {
+          "status": "pass",
+          "average": 98.4,
+          "baselineAverage": 93.6,
+          "change": [
+            5,
+            4
+          ],
+          "shortfall": [
+            0,
+            0
+          ],
+          "erosion": [
+            0,
+            0
+          ],
+          "cost": 84,
+          "budgetOK": true,
+          "rights": true
+        },
+        "refuse": {
+          "status": "pass",
+          "average": 94.4,
+          "baselineAverage": 93.6,
+          "change": [
+            1,
+            0
+          ],
+          "shortfall": [
+            0,
+            0
+          ],
+          "erosion": [
+            0,
+            0
+          ],
+          "cost": 88,
+          "budgetOK": true,
+          "rights": true
+        },
+        "freeze": {
+          "status": "fail",
+          "average": 93,
+          "baselineAverage": 93.6,
+          "change": [
+            0,
+            -3
+          ],
+          "shortfall": [
+            0,
+            1
+          ],
+          "erosion": [
+            0,
+            3
+          ],
+          "cost": 92,
+          "budgetOK": true,
+          "rights": true
+        },
+        "outage": {
+          "status": "pass",
+          "average": 93.6,
+          "baselineAverage": 93.6,
+          "change": [
+            0,
+            0
+          ],
+          "shortfall": [
+            0,
+            0
+          ],
+          "erosion": [
+            0,
+            0
+          ],
+          "cost": 95,
+          "budgetOK": true,
+          "rights": true
+        }
+      }
+    }
+  }
+}

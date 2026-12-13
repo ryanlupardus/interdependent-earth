@@ -1,0 +1,787 @@
+{
+  "checks": 64,
+  "worlds": 16,
+  "truthStates": 4,
+  "result": {
+    "legacy": {
+      "trees": 253,
+      "worldChecks": 4048,
+      "front": [
+        {
+          "tree": {
+            "q": 0,
+            "children": {
+              "0": {
+                "a": "B-flex"
+              },
+              "1": {
+                "q": 1,
+                "children": {
+                  "0": {
+                    "a": "A-flex"
+                  },
+                  "1": {
+                    "a": "hire-second-flex"
+                  },
+                  "?": {
+                    "a": "hire-second-flex"
+                  }
+                }
+              },
+              "?": {
+                "a": "hire-second-flex"
+              }
+            }
+          },
+          "cost4": 6,
+          "query4": 6,
+          "maxCost": 3,
+          "maxRequests": 2,
+          "allRefuseCost": 3,
+          "normalTranscriptBits": 1.5,
+          "normalActionBits": 1.5,
+          "perPersonQuery4": [
+            4,
+            2
+          ]
+        },
+        {
+          "tree": {
+            "q": 0,
+            "children": {
+              "0": {
+                "a": "B-flex"
+              },
+              "1": {
+                "a": "hire-second-flex"
+              },
+              "?": {
+                "a": "hire-second-flex"
+              }
+            }
+          },
+          "cost4": 8,
+          "query4": 4,
+          "maxCost": 3,
+          "maxRequests": 1,
+          "allRefuseCost": 3,
+          "normalTranscriptBits": 1,
+          "normalActionBits": 1,
+          "perPersonQuery4": [
+            4,
+            0
+          ]
+        },
+        {
+          "tree": {
+            "a": "hire-second-flex"
+          },
+          "cost4": 12,
+          "query4": 0,
+          "maxCost": 3,
+          "maxRequests": 0,
+          "allRefuseCost": 3,
+          "normalTranscriptBits": 0,
+          "normalActionBits": 0,
+          "perPersonQuery4": [
+            0,
+            0
+          ]
+        }
+      ],
+      "caps": [
+        {
+          "maxCost": 1,
+          "cost4": 4,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 1,
+          "cost4": 5,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 1,
+          "cost4": 6,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 1,
+          "cost4": 7,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 1,
+          "cost4": 8,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 1,
+          "cost4": 9,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 1,
+          "cost4": 10,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 1,
+          "cost4": 11,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 1,
+          "cost4": 12,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 2,
+          "cost4": 4,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 2,
+          "cost4": 5,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 2,
+          "cost4": 6,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 2,
+          "cost4": 7,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 2,
+          "cost4": 8,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 2,
+          "cost4": 9,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 2,
+          "cost4": 10,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 2,
+          "cost4": 11,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 2,
+          "cost4": 12,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 3,
+          "cost4": 4,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 3,
+          "cost4": 5,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 3,
+          "cost4": 6,
+          "minimumQuery4": 6,
+          "witness": {
+            "tree": {
+              "q": 0,
+              "children": {
+                "0": {
+                  "a": "B-flex"
+                },
+                "1": {
+                  "q": 1,
+                  "children": {
+                    "0": {
+                      "a": "A-flex"
+                    },
+                    "1": {
+                      "a": "hire-second-flex"
+                    },
+                    "?": {
+                      "a": "hire-second-flex"
+                    }
+                  }
+                },
+                "?": {
+                  "a": "hire-second-flex"
+                }
+              }
+            },
+            "cost4": 6,
+            "query4": 6,
+            "maxCost": 3,
+            "maxRequests": 2,
+            "allRefuseCost": 3,
+            "normalTranscriptBits": 1.5,
+            "normalActionBits": 1.5,
+            "perPersonQuery4": [
+              4,
+              2
+            ]
+          }
+        },
+        {
+          "maxCost": 3,
+          "cost4": 7,
+          "minimumQuery4": 6,
+          "witness": {
+            "tree": {
+              "q": 0,
+              "children": {
+                "0": {
+                  "a": "B-flex"
+                },
+                "1": {
+                  "q": 1,
+                  "children": {
+                    "0": {
+                      "a": "A-flex"
+                    },
+                    "1": {
+                      "a": "hire-second-flex"
+                    },
+                    "?": {
+                      "a": "hire-second-flex"
+                    }
+                  }
+                },
+                "?": {
+                  "a": "hire-second-flex"
+                }
+              }
+            },
+            "cost4": 6,
+            "query4": 6,
+            "maxCost": 3,
+            "maxRequests": 2,
+            "allRefuseCost": 3,
+            "normalTranscriptBits": 1.5,
+            "normalActionBits": 1.5,
+            "perPersonQuery4": [
+              4,
+              2
+            ]
+          }
+        },
+        {
+          "maxCost": 3,
+          "cost4": 8,
+          "minimumQuery4": 4,
+          "witness": {
+            "tree": {
+              "q": 0,
+              "children": {
+                "0": {
+                  "a": "B-flex"
+                },
+                "1": {
+                  "a": "hire-second-flex"
+                },
+                "?": {
+                  "a": "hire-second-flex"
+                }
+              }
+            },
+            "cost4": 8,
+            "query4": 4,
+            "maxCost": 3,
+            "maxRequests": 1,
+            "allRefuseCost": 3,
+            "normalTranscriptBits": 1,
+            "normalActionBits": 1,
+            "perPersonQuery4": [
+              4,
+              0
+            ]
+          }
+        },
+        {
+          "maxCost": 3,
+          "cost4": 9,
+          "minimumQuery4": 4,
+          "witness": {
+            "tree": {
+              "q": 0,
+              "children": {
+                "0": {
+                  "a": "B-flex"
+                },
+                "1": {
+                  "a": "hire-second-flex"
+                },
+                "?": {
+                  "a": "hire-second-flex"
+                }
+              }
+            },
+            "cost4": 8,
+            "query4": 4,
+            "maxCost": 3,
+            "maxRequests": 1,
+            "allRefuseCost": 3,
+            "normalTranscriptBits": 1,
+            "normalActionBits": 1,
+            "perPersonQuery4": [
+              4,
+              0
+            ]
+          }
+        },
+        {
+          "maxCost": 3,
+          "cost4": 10,
+          "minimumQuery4": 4,
+          "witness": {
+            "tree": {
+              "q": 0,
+              "children": {
+                "0": {
+                  "a": "B-flex"
+                },
+                "1": {
+                  "a": "hire-second-flex"
+                },
+                "?": {
+                  "a": "hire-second-flex"
+                }
+              }
+            },
+            "cost4": 8,
+            "query4": 4,
+            "maxCost": 3,
+            "maxRequests": 1,
+            "allRefuseCost": 3,
+            "normalTranscriptBits": 1,
+            "normalActionBits": 1,
+            "perPersonQuery4": [
+              4,
+              0
+            ]
+          }
+        },
+        {
+          "maxCost": 3,
+          "cost4": 11,
+          "minimumQuery4": 4,
+          "witness": {
+            "tree": {
+              "q": 0,
+              "children": {
+                "0": {
+                  "a": "B-flex"
+                },
+                "1": {
+                  "a": "hire-second-flex"
+                },
+                "?": {
+                  "a": "hire-second-flex"
+                }
+              }
+            },
+            "cost4": 8,
+            "query4": 4,
+            "maxCost": 3,
+            "maxRequests": 1,
+            "allRefuseCost": 3,
+            "normalTranscriptBits": 1,
+            "normalActionBits": 1,
+            "perPersonQuery4": [
+              4,
+              0
+            ]
+          }
+        },
+        {
+          "maxCost": 3,
+          "cost4": 12,
+          "minimumQuery4": 0,
+          "witness": {
+            "tree": {
+              "a": "hire-second-flex"
+            },
+            "cost4": 12,
+            "query4": 0,
+            "maxCost": 3,
+            "maxRequests": 0,
+            "allRefuseCost": 3,
+            "normalTranscriptBits": 0,
+            "normalActionBits": 0,
+            "perPersonQuery4": [
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    "universal": {
+      "trees": 17,
+      "worldChecks": 272,
+      "front": [
+        {
+          "tree": {
+            "a": "two-flex"
+          },
+          "cost4": 8,
+          "query4": 0,
+          "maxCost": 2,
+          "maxRequests": 0,
+          "allRefuseCost": 2,
+          "normalTranscriptBits": 0,
+          "normalActionBits": 0,
+          "perPersonQuery4": [
+            0,
+            0
+          ]
+        }
+      ],
+      "caps": [
+        {
+          "maxCost": 1,
+          "cost4": 4,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 1,
+          "cost4": 5,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 1,
+          "cost4": 6,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 1,
+          "cost4": 7,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 1,
+          "cost4": 8,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 1,
+          "cost4": 9,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 1,
+          "cost4": 10,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 1,
+          "cost4": 11,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 1,
+          "cost4": 12,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 2,
+          "cost4": 4,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 2,
+          "cost4": 5,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 2,
+          "cost4": 6,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 2,
+          "cost4": 7,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 2,
+          "cost4": 8,
+          "minimumQuery4": 0,
+          "witness": {
+            "tree": {
+              "a": "two-flex"
+            },
+            "cost4": 8,
+            "query4": 0,
+            "maxCost": 2,
+            "maxRequests": 0,
+            "allRefuseCost": 2,
+            "normalTranscriptBits": 0,
+            "normalActionBits": 0,
+            "perPersonQuery4": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "maxCost": 2,
+          "cost4": 9,
+          "minimumQuery4": 0,
+          "witness": {
+            "tree": {
+              "a": "two-flex"
+            },
+            "cost4": 8,
+            "query4": 0,
+            "maxCost": 2,
+            "maxRequests": 0,
+            "allRefuseCost": 2,
+            "normalTranscriptBits": 0,
+            "normalActionBits": 0,
+            "perPersonQuery4": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "maxCost": 2,
+          "cost4": 10,
+          "minimumQuery4": 0,
+          "witness": {
+            "tree": {
+              "a": "two-flex"
+            },
+            "cost4": 8,
+            "query4": 0,
+            "maxCost": 2,
+            "maxRequests": 0,
+            "allRefuseCost": 2,
+            "normalTranscriptBits": 0,
+            "normalActionBits": 0,
+            "perPersonQuery4": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "maxCost": 2,
+          "cost4": 11,
+          "minimumQuery4": 0,
+          "witness": {
+            "tree": {
+              "a": "two-flex"
+            },
+            "cost4": 8,
+            "query4": 0,
+            "maxCost": 2,
+            "maxRequests": 0,
+            "allRefuseCost": 2,
+            "normalTranscriptBits": 0,
+            "normalActionBits": 0,
+            "perPersonQuery4": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "maxCost": 2,
+          "cost4": 12,
+          "minimumQuery4": 0,
+          "witness": {
+            "tree": {
+              "a": "two-flex"
+            },
+            "cost4": 8,
+            "query4": 0,
+            "maxCost": 2,
+            "maxRequests": 0,
+            "allRefuseCost": 2,
+            "normalTranscriptBits": 0,
+            "normalActionBits": 0,
+            "perPersonQuery4": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "maxCost": 3,
+          "cost4": 4,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 3,
+          "cost4": 5,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 3,
+          "cost4": 6,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 3,
+          "cost4": 7,
+          "minimumQuery4": null,
+          "witness": null
+        },
+        {
+          "maxCost": 3,
+          "cost4": 8,
+          "minimumQuery4": 0,
+          "witness": {
+            "tree": {
+              "a": "two-flex"
+            },
+            "cost4": 8,
+            "query4": 0,
+            "maxCost": 2,
+            "maxRequests": 0,
+            "allRefuseCost": 2,
+            "normalTranscriptBits": 0,
+            "normalActionBits": 0,
+            "perPersonQuery4": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "maxCost": 3,
+          "cost4": 9,
+          "minimumQuery4": 0,
+          "witness": {
+            "tree": {
+              "a": "two-flex"
+            },
+            "cost4": 8,
+            "query4": 0,
+            "maxCost": 2,
+            "maxRequests": 0,
+            "allRefuseCost": 2,
+            "normalTranscriptBits": 0,
+            "normalActionBits": 0,
+            "perPersonQuery4": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "maxCost": 3,
+          "cost4": 10,
+          "minimumQuery4": 0,
+          "witness": {
+            "tree": {
+              "a": "two-flex"
+            },
+            "cost4": 8,
+            "query4": 0,
+            "maxCost": 2,
+            "maxRequests": 0,
+            "allRefuseCost": 2,
+            "normalTranscriptBits": 0,
+            "normalActionBits": 0,
+            "perPersonQuery4": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "maxCost": 3,
+          "cost4": 11,
+          "minimumQuery4": 0,
+          "witness": {
+            "tree": {
+              "a": "two-flex"
+            },
+            "cost4": 8,
+            "query4": 0,
+            "maxCost": 2,
+            "maxRequests": 0,
+            "allRefuseCost": 2,
+            "normalTranscriptBits": 0,
+            "normalActionBits": 0,
+            "perPersonQuery4": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "maxCost": 3,
+          "cost4": 12,
+          "minimumQuery4": 0,
+          "witness": {
+            "tree": {
+              "a": "two-flex"
+            },
+            "cost4": 8,
+            "query4": 0,
+            "maxCost": 2,
+            "maxRequests": 0,
+            "allRefuseCost": 2,
+            "normalTranscriptBits": 0,
+            "normalActionBits": 0,
+            "perPersonQuery4": [
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

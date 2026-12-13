@@ -1,0 +1,2231 @@
+{
+  "assertions": 71,
+  "rows": [
+    {
+      "set": "separate",
+      "reserve": 0,
+      "budget": 0,
+      "robust": null,
+      "perfectMin": null,
+      "freeze": false,
+      "cost": null,
+      "witness": null,
+      "examined": 108,
+      "feasible": 0
+    },
+    {
+      "set": "separate",
+      "reserve": 0,
+      "budget": 1,
+      "robust": null,
+      "perfectMin": null,
+      "freeze": false,
+      "cost": null,
+      "witness": null,
+      "examined": 108,
+      "feasible": 0
+    },
+    {
+      "set": "separate",
+      "reserve": 0,
+      "budget": 2,
+      "robust": null,
+      "perfectMin": null,
+      "freeze": false,
+      "cost": null,
+      "witness": null,
+      "examined": 108,
+      "feasible": 0
+    },
+    {
+      "set": "separate",
+      "reserve": 0,
+      "budget": 3,
+      "robust": null,
+      "perfectMin": 1,
+      "freeze": false,
+      "cost": null,
+      "witness": null,
+      "examined": 108,
+      "feasible": 0
+    },
+    {
+      "set": "separate",
+      "reserve": 0,
+      "budget": 4,
+      "robust": null,
+      "perfectMin": 1,
+      "freeze": false,
+      "cost": null,
+      "witness": null,
+      "examined": 108,
+      "feasible": 0
+    },
+    {
+      "set": "separate",
+      "reserve": 0,
+      "budget": 5,
+      "robust": null,
+      "perfectMin": 1,
+      "freeze": false,
+      "cost": null,
+      "witness": null,
+      "examined": 108,
+      "feasible": 0
+    },
+    {
+      "set": "separate",
+      "reserve": 0,
+      "budget": 6,
+      "robust": 2,
+      "perfectMin": 0,
+      "freeze": false,
+      "cost": 6,
+      "witness": {
+        "innovations": 2,
+        "cost": 6,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          1,
+          1
+        ],
+        "restore": 0,
+        "capacity": [
+          7,
+          7
+        ],
+        "flex": 0,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "examined": 108,
+      "feasible": 1
+    },
+    {
+      "set": "separate",
+      "reserve": 0,
+      "budget": 7,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 7,
+      "witness": {
+        "innovations": 0,
+        "cost": 7,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 2,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 108,
+      "feasible": 2
+    },
+    {
+      "set": "separate",
+      "reserve": 0,
+      "budget": 8,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 7,
+      "witness": {
+        "innovations": 0,
+        "cost": 7,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 2,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 108,
+      "feasible": 2
+    },
+    {
+      "set": "separate",
+      "reserve": 0,
+      "budget": 9,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 7,
+      "witness": {
+        "innovations": 0,
+        "cost": 7,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 2,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 108,
+      "feasible": 6
+    },
+    {
+      "set": "separate",
+      "reserve": 0,
+      "budget": 10,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 7,
+      "witness": {
+        "innovations": 0,
+        "cost": 7,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 2,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 108,
+      "feasible": 14
+    },
+    {
+      "set": "separate",
+      "reserve": 0,
+      "budget": 11,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 7,
+      "witness": {
+        "innovations": 0,
+        "cost": 7,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 2,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 108,
+      "feasible": 14
+    },
+    {
+      "set": "separate",
+      "reserve": 0,
+      "budget": 12,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 7,
+      "witness": {
+        "innovations": 0,
+        "cost": 7,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 2,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 108,
+      "feasible": 20
+    },
+    {
+      "set": "separate",
+      "reserve": 0,
+      "budget": 13,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 7,
+      "witness": {
+        "innovations": 0,
+        "cost": 7,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 2,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 108,
+      "feasible": 36
+    },
+    {
+      "set": "separate",
+      "reserve": 0,
+      "budget": 14,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 7,
+      "witness": {
+        "innovations": 0,
+        "cost": 7,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 2,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 108,
+      "feasible": 36
+    },
+    {
+      "set": "separate",
+      "reserve": 2,
+      "budget": 0,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 0,
+      "witness": {
+        "innovations": 0,
+        "cost": 0,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 1
+    },
+    {
+      "set": "separate",
+      "reserve": 2,
+      "budget": 1,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 0,
+      "witness": {
+        "innovations": 0,
+        "cost": 0,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 1
+    },
+    {
+      "set": "separate",
+      "reserve": 2,
+      "budget": 2,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 0,
+      "witness": {
+        "innovations": 0,
+        "cost": 0,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 1
+    },
+    {
+      "set": "separate",
+      "reserve": 2,
+      "budget": 3,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 0,
+      "witness": {
+        "innovations": 0,
+        "cost": 0,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 5
+    },
+    {
+      "set": "separate",
+      "reserve": 2,
+      "budget": 4,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 0,
+      "witness": {
+        "innovations": 0,
+        "cost": 0,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 5
+    },
+    {
+      "set": "separate",
+      "reserve": 2,
+      "budget": 5,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 0,
+      "witness": {
+        "innovations": 0,
+        "cost": 0,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 5
+    },
+    {
+      "set": "separate",
+      "reserve": 2,
+      "budget": 6,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 0,
+      "witness": {
+        "innovations": 0,
+        "cost": 0,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 13
+    },
+    {
+      "set": "separate",
+      "reserve": 2,
+      "budget": 7,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 0,
+      "witness": {
+        "innovations": 0,
+        "cost": 0,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 13
+    },
+    {
+      "set": "separate",
+      "reserve": 2,
+      "budget": 8,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 0,
+      "witness": {
+        "innovations": 0,
+        "cost": 0,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 13
+    },
+    {
+      "set": "separate",
+      "reserve": 2,
+      "budget": 9,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 0,
+      "witness": {
+        "innovations": 0,
+        "cost": 0,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 23
+    },
+    {
+      "set": "separate",
+      "reserve": 2,
+      "budget": 10,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 0,
+      "witness": {
+        "innovations": 0,
+        "cost": 0,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 23
+    },
+    {
+      "set": "separate",
+      "reserve": 2,
+      "budget": 11,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 0,
+      "witness": {
+        "innovations": 0,
+        "cost": 0,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 23
+    },
+    {
+      "set": "separate",
+      "reserve": 2,
+      "budget": 12,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 0,
+      "witness": {
+        "innovations": 0,
+        "cost": 0,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 31
+    },
+    {
+      "set": "separate",
+      "reserve": 2,
+      "budget": 13,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 0,
+      "witness": {
+        "innovations": 0,
+        "cost": 0,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 31
+    },
+    {
+      "set": "separate",
+      "reserve": 2,
+      "budget": 14,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 0,
+      "witness": {
+        "innovations": 0,
+        "cost": 0,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          5
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 31
+    },
+    {
+      "set": "joint",
+      "reserve": 0,
+      "budget": 0,
+      "robust": null,
+      "perfectMin": null,
+      "freeze": false,
+      "cost": null,
+      "witness": null,
+      "examined": 108,
+      "feasible": 0
+    },
+    {
+      "set": "joint",
+      "reserve": 0,
+      "budget": 1,
+      "robust": null,
+      "perfectMin": null,
+      "freeze": false,
+      "cost": null,
+      "witness": null,
+      "examined": 108,
+      "feasible": 0
+    },
+    {
+      "set": "joint",
+      "reserve": 0,
+      "budget": 2,
+      "robust": null,
+      "perfectMin": null,
+      "freeze": false,
+      "cost": null,
+      "witness": null,
+      "examined": 108,
+      "feasible": 0
+    },
+    {
+      "set": "joint",
+      "reserve": 0,
+      "budget": 3,
+      "robust": null,
+      "perfectMin": null,
+      "freeze": false,
+      "cost": null,
+      "witness": null,
+      "examined": 108,
+      "feasible": 0
+    },
+    {
+      "set": "joint",
+      "reserve": 0,
+      "budget": 4,
+      "robust": null,
+      "perfectMin": null,
+      "freeze": false,
+      "cost": null,
+      "witness": null,
+      "examined": 108,
+      "feasible": 0
+    },
+    {
+      "set": "joint",
+      "reserve": 0,
+      "budget": 5,
+      "robust": null,
+      "perfectMin": null,
+      "freeze": false,
+      "cost": null,
+      "witness": null,
+      "examined": 108,
+      "feasible": 0
+    },
+    {
+      "set": "joint",
+      "reserve": 0,
+      "budget": 6,
+      "robust": 2,
+      "perfectMin": 2,
+      "freeze": false,
+      "cost": 6,
+      "witness": {
+        "innovations": 2,
+        "cost": 6,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          1,
+          1
+        ],
+        "restore": 0,
+        "capacity": [
+          7,
+          7
+        ],
+        "flex": 0,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "examined": 108,
+      "feasible": 1
+    },
+    {
+      "set": "joint",
+      "reserve": 0,
+      "budget": 7,
+      "robust": 2,
+      "perfectMin": 2,
+      "freeze": false,
+      "cost": 6,
+      "witness": {
+        "innovations": 2,
+        "cost": 6,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          1,
+          1
+        ],
+        "restore": 0,
+        "capacity": [
+          7,
+          7
+        ],
+        "flex": 0,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "examined": 108,
+      "feasible": 1
+    },
+    {
+      "set": "joint",
+      "reserve": 0,
+      "budget": 8,
+      "robust": 2,
+      "perfectMin": 2,
+      "freeze": false,
+      "cost": 6,
+      "witness": {
+        "innovations": 2,
+        "cost": 6,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          1,
+          1
+        ],
+        "restore": 0,
+        "capacity": [
+          7,
+          7
+        ],
+        "flex": 0,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "examined": 108,
+      "feasible": 1
+    },
+    {
+      "set": "joint",
+      "reserve": 0,
+      "budget": 9,
+      "robust": 1,
+      "perfectMin": 1,
+      "freeze": false,
+      "cost": 9,
+      "witness": {
+        "innovations": 1,
+        "cost": 9,
+        "scale": [
+          0,
+          2
+        ],
+        "modules": [
+          1,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          7,
+          7
+        ],
+        "flex": 0,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "examined": 108,
+      "feasible": 5
+    },
+    {
+      "set": "joint",
+      "reserve": 0,
+      "budget": 10,
+      "robust": 1,
+      "perfectMin": 1,
+      "freeze": false,
+      "cost": 9,
+      "witness": {
+        "innovations": 1,
+        "cost": 9,
+        "scale": [
+          0,
+          2
+        ],
+        "modules": [
+          1,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          7,
+          7
+        ],
+        "flex": 0,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "examined": 108,
+      "feasible": 10
+    },
+    {
+      "set": "joint",
+      "reserve": 0,
+      "budget": 11,
+      "robust": 1,
+      "perfectMin": 1,
+      "freeze": false,
+      "cost": 9,
+      "witness": {
+        "innovations": 1,
+        "cost": 9,
+        "scale": [
+          0,
+          2
+        ],
+        "modules": [
+          1,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          7,
+          7
+        ],
+        "flex": 0,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "examined": 108,
+      "feasible": 10
+    },
+    {
+      "set": "joint",
+      "reserve": 0,
+      "budget": 12,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 12,
+      "witness": {
+        "innovations": 0,
+        "cost": 12,
+        "scale": [
+          2,
+          2
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          7,
+          7
+        ],
+        "flex": 0,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "examined": 108,
+      "feasible": 16
+    },
+    {
+      "set": "joint",
+      "reserve": 0,
+      "budget": 13,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 12,
+      "witness": {
+        "innovations": 0,
+        "cost": 12,
+        "scale": [
+          2,
+          2
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          7,
+          7
+        ],
+        "flex": 0,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "examined": 108,
+      "feasible": 32
+    },
+    {
+      "set": "joint",
+      "reserve": 0,
+      "budget": 14,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 12,
+      "witness": {
+        "innovations": 0,
+        "cost": 12,
+        "scale": [
+          2,
+          2
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          7,
+          7
+        ],
+        "flex": 0,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "examined": 108,
+      "feasible": 32
+    },
+    {
+      "set": "joint",
+      "reserve": 2,
+      "budget": 0,
+      "robust": null,
+      "perfectMin": null,
+      "freeze": false,
+      "cost": null,
+      "witness": null,
+      "examined": 36,
+      "feasible": 0
+    },
+    {
+      "set": "joint",
+      "reserve": 2,
+      "budget": 1,
+      "robust": null,
+      "perfectMin": null,
+      "freeze": false,
+      "cost": null,
+      "witness": null,
+      "examined": 36,
+      "feasible": 0
+    },
+    {
+      "set": "joint",
+      "reserve": 2,
+      "budget": 2,
+      "robust": null,
+      "perfectMin": null,
+      "freeze": false,
+      "cost": null,
+      "witness": null,
+      "examined": 36,
+      "feasible": 0
+    },
+    {
+      "set": "joint",
+      "reserve": 2,
+      "budget": 3,
+      "robust": 1,
+      "perfectMin": 1,
+      "freeze": false,
+      "cost": 3,
+      "witness": {
+        "innovations": 1,
+        "cost": 3,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          1
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          7
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 2
+    },
+    {
+      "set": "joint",
+      "reserve": 2,
+      "budget": 4,
+      "robust": 1,
+      "perfectMin": 1,
+      "freeze": false,
+      "cost": 3,
+      "witness": {
+        "innovations": 1,
+        "cost": 3,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          1
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          7
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 2
+    },
+    {
+      "set": "joint",
+      "reserve": 2,
+      "budget": 5,
+      "robust": 1,
+      "perfectMin": 1,
+      "freeze": false,
+      "cost": 3,
+      "witness": {
+        "innovations": 1,
+        "cost": 3,
+        "scale": [
+          0,
+          0
+        ],
+        "modules": [
+          0,
+          1
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          7
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 2
+    },
+    {
+      "set": "joint",
+      "reserve": 2,
+      "budget": 6,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 6,
+      "witness": {
+        "innovations": 0,
+        "cost": 6,
+        "scale": [
+          0,
+          2
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          7
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 10
+    },
+    {
+      "set": "joint",
+      "reserve": 2,
+      "budget": 7,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 6,
+      "witness": {
+        "innovations": 0,
+        "cost": 6,
+        "scale": [
+          0,
+          2
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          7
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 10
+    },
+    {
+      "set": "joint",
+      "reserve": 2,
+      "budget": 8,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 6,
+      "witness": {
+        "innovations": 0,
+        "cost": 6,
+        "scale": [
+          0,
+          2
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          7
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 10
+    },
+    {
+      "set": "joint",
+      "reserve": 2,
+      "budget": 9,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 6,
+      "witness": {
+        "innovations": 0,
+        "cost": 6,
+        "scale": [
+          0,
+          2
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          7
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 20
+    },
+    {
+      "set": "joint",
+      "reserve": 2,
+      "budget": 10,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 6,
+      "witness": {
+        "innovations": 0,
+        "cost": 6,
+        "scale": [
+          0,
+          2
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          7
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 20
+    },
+    {
+      "set": "joint",
+      "reserve": 2,
+      "budget": 11,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 6,
+      "witness": {
+        "innovations": 0,
+        "cost": 6,
+        "scale": [
+          0,
+          2
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          7
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 20
+    },
+    {
+      "set": "joint",
+      "reserve": 2,
+      "budget": 12,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 6,
+      "witness": {
+        "innovations": 0,
+        "cost": 6,
+        "scale": [
+          0,
+          2
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          7
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 28
+    },
+    {
+      "set": "joint",
+      "reserve": 2,
+      "budget": 13,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 6,
+      "witness": {
+        "innovations": 0,
+        "cost": 6,
+        "scale": [
+          0,
+          2
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          7
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 28
+    },
+    {
+      "set": "joint",
+      "reserve": 2,
+      "budget": 14,
+      "robust": 0,
+      "perfectMin": 0,
+      "freeze": true,
+      "cost": 6,
+      "witness": {
+        "innovations": 0,
+        "cost": 6,
+        "scale": [
+          0,
+          2
+        ],
+        "modules": [
+          0,
+          0
+        ],
+        "restore": 0,
+        "capacity": [
+          5,
+          7
+        ],
+        "flex": 2,
+        "residuals": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "examined": 36,
+      "feasible": 28
+    }
+  ],
+  "sensitivities": [
+    {
+      "restoreTwoCost": 5,
+      "atBudget6": 0,
+      "atBudget7": 0
+    },
+    {
+      "restoreTwoCost": 6,
+      "atBudget6": 0,
+      "atBudget7": 0
+    },
+    {
+      "restoreTwoCost": 7,
+      "atBudget6": 2,
+      "atBudget7": 0
+    },
+    {
+      "restoreTwoCost": 8,
+      "atBudget6": 2,
+      "atBudget7": 2
+    },
+    {
+      "restoreTwoCost": 9,
+      "atBudget6": 2,
+      "atBudget7": 2
+    }
+  ]
+}
