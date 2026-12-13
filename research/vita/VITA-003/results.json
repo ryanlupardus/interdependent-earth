@@ -1,0 +1,4761 @@
+{
+  "status": "SYNTHETIC_EXPLORATORY",
+  "n": 3,
+  "d": 4,
+  "maxPeer": 6,
+  "tariff": {
+    "central": 2,
+    "local": 3,
+    "peer": 4
+  },
+  "scenarios": [
+    {
+      "id": "normal",
+      "exit": [],
+      "localFail": [],
+      "peerFail": []
+    },
+    {
+      "id": "isolated_0",
+      "exit": [
+        0
+      ],
+      "localFail": [],
+      "peerFail": []
+    },
+    {
+      "id": "isolated_1",
+      "exit": [
+        1
+      ],
+      "localFail": [],
+      "peerFail": []
+    },
+    {
+      "id": "isolated_2",
+      "exit": [
+        2
+      ],
+      "localFail": [],
+      "peerFail": []
+    },
+    {
+      "id": "full_exit",
+      "exit": [
+        0,
+        1,
+        2
+      ],
+      "localFail": [],
+      "peerFail": []
+    },
+    {
+      "id": "local_loss_0",
+      "exit": [
+        0,
+        1,
+        2
+      ],
+      "localFail": [
+        0
+      ],
+      "peerFail": []
+    },
+    {
+      "id": "local_loss_1",
+      "exit": [
+        0,
+        1,
+        2
+      ],
+      "localFail": [
+        1
+      ],
+      "peerFail": []
+    },
+    {
+      "id": "local_loss_2",
+      "exit": [
+        0,
+        1,
+        2
+      ],
+      "localFail": [
+        2
+      ],
+      "peerFail": []
+    },
+    {
+      "id": "peer_loss_0",
+      "exit": [
+        0,
+        1,
+        2
+      ],
+      "localFail": [],
+      "peerFail": [
+        0
+      ]
+    },
+    {
+      "id": "peer_loss_1",
+      "exit": [
+        0,
+        1,
+        2
+      ],
+      "localFail": [],
+      "peerFail": [
+        1
+      ]
+    },
+    {
+      "id": "common_peer_loss",
+      "exit": [
+        0,
+        1,
+        2
+      ],
+      "localFail": [],
+      "peerFail": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "combined_loss_0",
+      "exit": [
+        0,
+        1,
+        2
+      ],
+      "localFail": [
+        0
+      ],
+      "peerFail": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "combined_loss_1",
+      "exit": [
+        0,
+        1,
+        2
+      ],
+      "localFail": [
+        1
+      ],
+      "peerFail": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "combined_loss_2",
+      "exit": [
+        0,
+        1,
+        2
+      ],
+      "localFail": [
+        2
+      ],
+      "peerFail": [
+        0,
+        1
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "routine",
+      "ids": [
+        "normal"
+      ]
+    },
+    {
+      "id": "isolated",
+      "ids": [
+        "normal",
+        "isolated_0",
+        "isolated_1",
+        "isolated_2"
+      ]
+    },
+    {
+      "id": "full",
+      "ids": [
+        "normal",
+        "full_exit"
+      ]
+    },
+    {
+      "id": "single_fault",
+      "ids": [
+        "normal",
+        "full_exit",
+        "local_loss_0",
+        "local_loss_1",
+        "local_loss_2",
+        "peer_loss_0",
+        "peer_loss_1"
+      ]
+    },
+    {
+      "id": "common_peer",
+      "ids": [
+        "normal",
+        "full_exit",
+        "local_loss_0",
+        "local_loss_1",
+        "local_loss_2",
+        "peer_loss_0",
+        "peer_loss_1",
+        "common_peer_loss"
+      ]
+    },
+    {
+      "id": "combined",
+      "ids": [
+        "normal",
+        "isolated_0",
+        "isolated_1",
+        "isolated_2",
+        "full_exit",
+        "local_loss_0",
+        "local_loss_1",
+        "local_loss_2",
+        "peer_loss_0",
+        "peer_loss_1",
+        "common_peer_loss",
+        "combined_loss_0",
+        "combined_loss_1",
+        "combined_loss_2"
+      ]
+    }
+  ],
+  "designs": 6125,
+  "dispatch_evaluations": 85750,
+  "formula_checks": 36750,
+  "objective": "min routine total cost; then gate worst cost; then routine paid work quarters; then gate worst paid work quarters; then lex capacities",
+  "cases": [
+    {
+      "gate": "routine",
+      "budget": null,
+      "eligible": 6125,
+      "selected": {
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "peer": [
+          0,
+          0
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 24,
+          "workQ": 48,
+          "standby": 0,
+          "standbyQ": 0
+        },
+        "gate": {
+          "id": "routine",
+          "ok": true,
+          "maxCost": 24,
+          "maxWorkQ": 48
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 24,
+            "workQ": 48,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 0,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 16,
+            "workQ": 32,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 0,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 16,
+            "workQ": 32,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 0,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 16,
+            "workQ": 32,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          }
+        ]
+      }
+    },
+    {
+      "gate": "routine",
+      "budget": 60,
+      "eligible": 6125,
+      "selected": {
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "peer": [
+          0,
+          0
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 24,
+          "workQ": 48,
+          "standby": 0,
+          "standbyQ": 0
+        },
+        "gate": {
+          "id": "routine",
+          "ok": true,
+          "maxCost": 24,
+          "maxWorkQ": 48
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 24,
+            "workQ": 48,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 0,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 16,
+            "workQ": 32,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 0,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 16,
+            "workQ": 32,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 0,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 16,
+            "workQ": 32,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          }
+        ]
+      }
+    },
+    {
+      "gate": "routine",
+      "budget": 70,
+      "eligible": 6125,
+      "selected": {
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "peer": [
+          0,
+          0
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 24,
+          "workQ": 48,
+          "standby": 0,
+          "standbyQ": 0
+        },
+        "gate": {
+          "id": "routine",
+          "ok": true,
+          "maxCost": 24,
+          "maxWorkQ": 48
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 24,
+            "workQ": 48,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 0,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 16,
+            "workQ": 32,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 0,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 16,
+            "workQ": 32,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 0,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 16,
+            "workQ": 32,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          }
+        ]
+      }
+    },
+    {
+      "gate": "routine",
+      "budget": 80,
+      "eligible": 6125,
+      "selected": {
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "peer": [
+          0,
+          0
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 24,
+          "workQ": 48,
+          "standby": 0,
+          "standbyQ": 0
+        },
+        "gate": {
+          "id": "routine",
+          "ok": true,
+          "maxCost": 24,
+          "maxWorkQ": 48
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 24,
+            "workQ": 48,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 0,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 16,
+            "workQ": 32,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 0,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 16,
+            "workQ": 32,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 0,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 16,
+            "workQ": 32,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          }
+        ]
+      }
+    },
+    {
+      "gate": "routine",
+      "budget": 90,
+      "eligible": 6125,
+      "selected": {
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "peer": [
+          0,
+          0
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 24,
+          "workQ": 48,
+          "standby": 0,
+          "standbyQ": 0
+        },
+        "gate": {
+          "id": "routine",
+          "ok": true,
+          "maxCost": 24,
+          "maxWorkQ": 48
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 24,
+            "workQ": 48,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 0,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 16,
+            "workQ": 32,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 0,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 16,
+            "workQ": 32,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 0,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 16,
+            "workQ": 32,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 0,
+            "workQ": 0,
+            "standby": 0,
+            "standbyQ": 0
+          }
+        ]
+      }
+    },
+    {
+      "gate": "isolated",
+      "budget": null,
+      "eligible": 5229,
+      "selected": {
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "peer": [
+          0,
+          4
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 28,
+          "workQ": 52,
+          "standby": 4,
+          "standbyQ": 4
+        },
+        "gate": {
+          "id": "isolated",
+          "ok": true,
+          "maxCost": 36,
+          "maxWorkQ": 60
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 28,
+            "workQ": 52,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 36,
+            "workQ": 60,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 36,
+            "workQ": 60,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 36,
+            "workQ": 60,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          }
+        ]
+      }
+    },
+    {
+      "gate": "isolated",
+      "budget": 60,
+      "eligible": 5186,
+      "selected": {
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "peer": [
+          0,
+          4
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 28,
+          "workQ": 52,
+          "standby": 4,
+          "standbyQ": 4
+        },
+        "gate": {
+          "id": "isolated",
+          "ok": true,
+          "maxCost": 36,
+          "maxWorkQ": 60
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 28,
+            "workQ": 52,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 36,
+            "workQ": 60,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 36,
+            "workQ": 60,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 36,
+            "workQ": 60,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          }
+        ]
+      }
+    },
+    {
+      "gate": "isolated",
+      "budget": 70,
+      "eligible": 5229,
+      "selected": {
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "peer": [
+          0,
+          4
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 28,
+          "workQ": 52,
+          "standby": 4,
+          "standbyQ": 4
+        },
+        "gate": {
+          "id": "isolated",
+          "ok": true,
+          "maxCost": 36,
+          "maxWorkQ": 60
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 28,
+            "workQ": 52,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 36,
+            "workQ": 60,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 36,
+            "workQ": 60,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 36,
+            "workQ": 60,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          }
+        ]
+      }
+    },
+    {
+      "gate": "isolated",
+      "budget": 80,
+      "eligible": 5229,
+      "selected": {
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "peer": [
+          0,
+          4
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 28,
+          "workQ": 52,
+          "standby": 4,
+          "standbyQ": 4
+        },
+        "gate": {
+          "id": "isolated",
+          "ok": true,
+          "maxCost": 36,
+          "maxWorkQ": 60
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 28,
+            "workQ": 52,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 36,
+            "workQ": 60,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 36,
+            "workQ": 60,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 36,
+            "workQ": 60,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          }
+        ]
+      }
+    },
+    {
+      "gate": "isolated",
+      "budget": 90,
+      "eligible": 5229,
+      "selected": {
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "peer": [
+          0,
+          4
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 28,
+          "workQ": 52,
+          "standby": 4,
+          "standbyQ": 4
+        },
+        "gate": {
+          "id": "isolated",
+          "ok": true,
+          "maxCost": 36,
+          "maxWorkQ": 60
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 28,
+            "workQ": 52,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 36,
+            "workQ": 60,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 36,
+            "workQ": 60,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 36,
+            "workQ": 60,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 4,
+            "unmet": 8,
+            "cost": 20,
+            "workQ": 28,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 4,
+            "workQ": 4,
+            "standby": 4,
+            "standbyQ": 4
+          }
+        ]
+      }
+    },
+    {
+      "gate": "full",
+      "budget": null,
+      "eligible": 3377,
+      "selected": {
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "peer": [
+          6,
+          6
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 36,
+          "workQ": 60,
+          "standby": 12,
+          "standbyQ": 12
+        },
+        "gate": {
+          "id": "full",
+          "ok": true,
+          "maxCost": 60,
+          "maxWorkQ": 84
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 36,
+            "workQ": 60,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 44,
+            "workQ": 68,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 44,
+            "workQ": 68,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 44,
+            "workQ": 68,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 0,
+            "peer": 12,
+            "unmet": 0,
+            "cost": 60,
+            "workQ": 84,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 12,
+            "unmet": 0,
+            "cost": 60,
+            "workQ": 84,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 12,
+            "unmet": 0,
+            "cost": 60,
+            "workQ": 84,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 12,
+            "unmet": 0,
+            "cost": 60,
+            "workQ": 84,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 6,
+            "unmet": 6,
+            "cost": 36,
+            "workQ": 48,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 6,
+            "unmet": 6,
+            "cost": 36,
+            "workQ": 48,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 12,
+            "workQ": 12,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 12,
+            "workQ": 12,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 12,
+            "workQ": 12,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 12,
+            "workQ": 12,
+            "standby": 12,
+            "standbyQ": 12
+          }
+        ]
+      }
+    },
+    {
+      "gate": "full",
+      "budget": 60,
+      "eligible": 629,
+      "selected": {
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "peer": [
+          6,
+          6
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 36,
+          "workQ": 60,
+          "standby": 12,
+          "standbyQ": 12
+        },
+        "gate": {
+          "id": "full",
+          "ok": true,
+          "maxCost": 60,
+          "maxWorkQ": 84
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 36,
+            "workQ": 60,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 44,
+            "workQ": 68,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 44,
+            "workQ": 68,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 44,
+            "workQ": 68,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 0,
+            "peer": 12,
+            "unmet": 0,
+            "cost": 60,
+            "workQ": 84,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 12,
+            "unmet": 0,
+            "cost": 60,
+            "workQ": 84,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 12,
+            "unmet": 0,
+            "cost": 60,
+            "workQ": 84,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 12,
+            "unmet": 0,
+            "cost": 60,
+            "workQ": 84,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 6,
+            "unmet": 6,
+            "cost": 36,
+            "workQ": 48,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 6,
+            "unmet": 6,
+            "cost": 36,
+            "workQ": 48,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 12,
+            "workQ": 12,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 12,
+            "workQ": 12,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 12,
+            "workQ": 12,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 12,
+            "workQ": 12,
+            "standby": 12,
+            "standbyQ": 12
+          }
+        ]
+      }
+    },
+    {
+      "gate": "full",
+      "budget": 70,
+      "eligible": 3371,
+      "selected": {
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "peer": [
+          6,
+          6
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 36,
+          "workQ": 60,
+          "standby": 12,
+          "standbyQ": 12
+        },
+        "gate": {
+          "id": "full",
+          "ok": true,
+          "maxCost": 60,
+          "maxWorkQ": 84
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 36,
+            "workQ": 60,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 44,
+            "workQ": 68,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 44,
+            "workQ": 68,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 44,
+            "workQ": 68,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 0,
+            "peer": 12,
+            "unmet": 0,
+            "cost": 60,
+            "workQ": 84,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 12,
+            "unmet": 0,
+            "cost": 60,
+            "workQ": 84,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 12,
+            "unmet": 0,
+            "cost": 60,
+            "workQ": 84,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 12,
+            "unmet": 0,
+            "cost": 60,
+            "workQ": 84,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 6,
+            "unmet": 6,
+            "cost": 36,
+            "workQ": 48,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 6,
+            "unmet": 6,
+            "cost": 36,
+            "workQ": 48,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 12,
+            "workQ": 12,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 12,
+            "workQ": 12,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 12,
+            "workQ": 12,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 12,
+            "workQ": 12,
+            "standby": 12,
+            "standbyQ": 12
+          }
+        ]
+      }
+    },
+    {
+      "gate": "full",
+      "budget": 80,
+      "eligible": 3377,
+      "selected": {
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "peer": [
+          6,
+          6
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 36,
+          "workQ": 60,
+          "standby": 12,
+          "standbyQ": 12
+        },
+        "gate": {
+          "id": "full",
+          "ok": true,
+          "maxCost": 60,
+          "maxWorkQ": 84
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 36,
+            "workQ": 60,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 44,
+            "workQ": 68,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 44,
+            "workQ": 68,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 44,
+            "workQ": 68,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 0,
+            "peer": 12,
+            "unmet": 0,
+            "cost": 60,
+            "workQ": 84,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 12,
+            "unmet": 0,
+            "cost": 60,
+            "workQ": 84,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 12,
+            "unmet": 0,
+            "cost": 60,
+            "workQ": 84,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 12,
+            "unmet": 0,
+            "cost": 60,
+            "workQ": 84,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 6,
+            "unmet": 6,
+            "cost": 36,
+            "workQ": 48,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 6,
+            "unmet": 6,
+            "cost": 36,
+            "workQ": 48,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 12,
+            "workQ": 12,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 12,
+            "workQ": 12,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 12,
+            "workQ": 12,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 12,
+            "workQ": 12,
+            "standby": 12,
+            "standbyQ": 12
+          }
+        ]
+      }
+    },
+    {
+      "gate": "full",
+      "budget": 90,
+      "eligible": 3377,
+      "selected": {
+        "local": [
+          0,
+          0,
+          0
+        ],
+        "peer": [
+          6,
+          6
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 36,
+          "workQ": 60,
+          "standby": 12,
+          "standbyQ": 12
+        },
+        "gate": {
+          "id": "full",
+          "ok": true,
+          "maxCost": 60,
+          "maxWorkQ": 84
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 36,
+            "workQ": 60,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 44,
+            "workQ": 68,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 44,
+            "workQ": 68,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 0,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 44,
+            "workQ": 68,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 0,
+            "peer": 12,
+            "unmet": 0,
+            "cost": 60,
+            "workQ": 84,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 12,
+            "unmet": 0,
+            "cost": 60,
+            "workQ": 84,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 12,
+            "unmet": 0,
+            "cost": 60,
+            "workQ": 84,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 12,
+            "unmet": 0,
+            "cost": 60,
+            "workQ": 84,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 6,
+            "unmet": 6,
+            "cost": 36,
+            "workQ": 48,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 6,
+            "unmet": 6,
+            "cost": 36,
+            "workQ": 48,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 12,
+            "workQ": 12,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 12,
+            "workQ": 12,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 12,
+            "workQ": 12,
+            "standby": 12,
+            "standbyQ": 12
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 0,
+            "peer": 0,
+            "unmet": 12,
+            "cost": 12,
+            "workQ": 12,
+            "standby": 12,
+            "standbyQ": 12
+          }
+        ]
+      }
+    },
+    {
+      "gate": "single_fault",
+      "budget": null,
+      "eligible": 638,
+      "selected": {
+        "local": [
+          3,
+          3,
+          3
+        ],
+        "peer": [
+          3,
+          3
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 48,
+          "workQ": 63,
+          "standby": 24,
+          "standbyQ": 15
+        },
+        "gate": {
+          "id": "single_fault",
+          "ok": true,
+          "maxCost": 66,
+          "maxWorkQ": 81
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 48,
+            "workQ": 63,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 3,
+            "peer": 1,
+            "unmet": 0,
+            "cost": 53,
+            "workQ": 68,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 3,
+            "peer": 1,
+            "unmet": 0,
+            "cost": 53,
+            "workQ": 68,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 3,
+            "peer": 1,
+            "unmet": 0,
+            "cost": 53,
+            "workQ": 68,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 9,
+            "peer": 3,
+            "unmet": 0,
+            "cost": 63,
+            "workQ": 78,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 6,
+            "peer": 6,
+            "unmet": 0,
+            "cost": 66,
+            "workQ": 81,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 6,
+            "peer": 6,
+            "unmet": 0,
+            "cost": 66,
+            "workQ": 81,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 6,
+            "peer": 6,
+            "unmet": 0,
+            "cost": 66,
+            "workQ": 81,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 9,
+            "peer": 3,
+            "unmet": 0,
+            "cost": 63,
+            "workQ": 78,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 9,
+            "peer": 3,
+            "unmet": 0,
+            "cost": 63,
+            "workQ": 78,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 9,
+            "peer": 0,
+            "unmet": 3,
+            "cost": 51,
+            "workQ": 60,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 6,
+            "peer": 0,
+            "unmet": 6,
+            "cost": 42,
+            "workQ": 45,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 6,
+            "peer": 0,
+            "unmet": 6,
+            "cost": 42,
+            "workQ": 45,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 6,
+            "peer": 0,
+            "unmet": 6,
+            "cost": 42,
+            "workQ": 45,
+            "standby": 24,
+            "standbyQ": 15
+          }
+        ]
+      }
+    },
+    {
+      "gate": "single_fault",
+      "budget": 60,
+      "eligible": 0,
+      "selected": null
+    },
+    {
+      "gate": "single_fault",
+      "budget": 70,
+      "eligible": 404,
+      "selected": {
+        "local": [
+          3,
+          3,
+          3
+        ],
+        "peer": [
+          3,
+          3
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 48,
+          "workQ": 63,
+          "standby": 24,
+          "standbyQ": 15
+        },
+        "gate": {
+          "id": "single_fault",
+          "ok": true,
+          "maxCost": 66,
+          "maxWorkQ": 81
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 48,
+            "workQ": 63,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 3,
+            "peer": 1,
+            "unmet": 0,
+            "cost": 53,
+            "workQ": 68,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 3,
+            "peer": 1,
+            "unmet": 0,
+            "cost": 53,
+            "workQ": 68,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 3,
+            "peer": 1,
+            "unmet": 0,
+            "cost": 53,
+            "workQ": 68,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 9,
+            "peer": 3,
+            "unmet": 0,
+            "cost": 63,
+            "workQ": 78,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 6,
+            "peer": 6,
+            "unmet": 0,
+            "cost": 66,
+            "workQ": 81,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 6,
+            "peer": 6,
+            "unmet": 0,
+            "cost": 66,
+            "workQ": 81,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 6,
+            "peer": 6,
+            "unmet": 0,
+            "cost": 66,
+            "workQ": 81,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 9,
+            "peer": 3,
+            "unmet": 0,
+            "cost": 63,
+            "workQ": 78,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 9,
+            "peer": 3,
+            "unmet": 0,
+            "cost": 63,
+            "workQ": 78,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 9,
+            "peer": 0,
+            "unmet": 3,
+            "cost": 51,
+            "workQ": 60,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 6,
+            "peer": 0,
+            "unmet": 6,
+            "cost": 42,
+            "workQ": 45,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 6,
+            "peer": 0,
+            "unmet": 6,
+            "cost": 42,
+            "workQ": 45,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 6,
+            "peer": 0,
+            "unmet": 6,
+            "cost": 42,
+            "workQ": 45,
+            "standby": 24,
+            "standbyQ": 15
+          }
+        ]
+      }
+    },
+    {
+      "gate": "single_fault",
+      "budget": 80,
+      "eligible": 638,
+      "selected": {
+        "local": [
+          3,
+          3,
+          3
+        ],
+        "peer": [
+          3,
+          3
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 48,
+          "workQ": 63,
+          "standby": 24,
+          "standbyQ": 15
+        },
+        "gate": {
+          "id": "single_fault",
+          "ok": true,
+          "maxCost": 66,
+          "maxWorkQ": 81
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 48,
+            "workQ": 63,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 3,
+            "peer": 1,
+            "unmet": 0,
+            "cost": 53,
+            "workQ": 68,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 3,
+            "peer": 1,
+            "unmet": 0,
+            "cost": 53,
+            "workQ": 68,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 3,
+            "peer": 1,
+            "unmet": 0,
+            "cost": 53,
+            "workQ": 68,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 9,
+            "peer": 3,
+            "unmet": 0,
+            "cost": 63,
+            "workQ": 78,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 6,
+            "peer": 6,
+            "unmet": 0,
+            "cost": 66,
+            "workQ": 81,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 6,
+            "peer": 6,
+            "unmet": 0,
+            "cost": 66,
+            "workQ": 81,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 6,
+            "peer": 6,
+            "unmet": 0,
+            "cost": 66,
+            "workQ": 81,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 9,
+            "peer": 3,
+            "unmet": 0,
+            "cost": 63,
+            "workQ": 78,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 9,
+            "peer": 3,
+            "unmet": 0,
+            "cost": 63,
+            "workQ": 78,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 9,
+            "peer": 0,
+            "unmet": 3,
+            "cost": 51,
+            "workQ": 60,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 6,
+            "peer": 0,
+            "unmet": 6,
+            "cost": 42,
+            "workQ": 45,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 6,
+            "peer": 0,
+            "unmet": 6,
+            "cost": 42,
+            "workQ": 45,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 6,
+            "peer": 0,
+            "unmet": 6,
+            "cost": 42,
+            "workQ": 45,
+            "standby": 24,
+            "standbyQ": 15
+          }
+        ]
+      }
+    },
+    {
+      "gate": "single_fault",
+      "budget": 90,
+      "eligible": 638,
+      "selected": {
+        "local": [
+          3,
+          3,
+          3
+        ],
+        "peer": [
+          3,
+          3
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 48,
+          "workQ": 63,
+          "standby": 24,
+          "standbyQ": 15
+        },
+        "gate": {
+          "id": "single_fault",
+          "ok": true,
+          "maxCost": 66,
+          "maxWorkQ": 81
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 48,
+            "workQ": 63,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 3,
+            "peer": 1,
+            "unmet": 0,
+            "cost": 53,
+            "workQ": 68,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 3,
+            "peer": 1,
+            "unmet": 0,
+            "cost": 53,
+            "workQ": 68,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 3,
+            "peer": 1,
+            "unmet": 0,
+            "cost": 53,
+            "workQ": 68,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 9,
+            "peer": 3,
+            "unmet": 0,
+            "cost": 63,
+            "workQ": 78,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 6,
+            "peer": 6,
+            "unmet": 0,
+            "cost": 66,
+            "workQ": 81,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 6,
+            "peer": 6,
+            "unmet": 0,
+            "cost": 66,
+            "workQ": 81,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 6,
+            "peer": 6,
+            "unmet": 0,
+            "cost": 66,
+            "workQ": 81,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 9,
+            "peer": 3,
+            "unmet": 0,
+            "cost": 63,
+            "workQ": 78,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 9,
+            "peer": 3,
+            "unmet": 0,
+            "cost": 63,
+            "workQ": 78,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 9,
+            "peer": 0,
+            "unmet": 3,
+            "cost": 51,
+            "workQ": 60,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 6,
+            "peer": 0,
+            "unmet": 6,
+            "cost": 42,
+            "workQ": 45,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 6,
+            "peer": 0,
+            "unmet": 6,
+            "cost": 42,
+            "workQ": 45,
+            "standby": 24,
+            "standbyQ": 15
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 6,
+            "peer": 0,
+            "unmet": 6,
+            "cost": 42,
+            "workQ": 45,
+            "standby": 24,
+            "standbyQ": 15
+          }
+        ]
+      }
+    },
+    {
+      "gate": "common_peer",
+      "budget": null,
+      "eligible": 39,
+      "selected": {
+        "local": [
+          4,
+          4,
+          4
+        ],
+        "peer": [
+          0,
+          4
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 52,
+          "workQ": 64,
+          "standby": 28,
+          "standbyQ": 16
+        },
+        "gate": {
+          "id": "common_peer",
+          "ok": true,
+          "maxCost": 68,
+          "maxWorkQ": 80
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 52,
+            "workQ": 64,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 4,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 56,
+            "workQ": 68,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 4,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 56,
+            "workQ": 68,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 4,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 56,
+            "workQ": 68,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 12,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 64,
+            "workQ": 76,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 8,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 68,
+            "workQ": 80,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 8,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 68,
+            "workQ": 80,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 8,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 68,
+            "workQ": 80,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 12,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 64,
+            "workQ": 76,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 12,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 64,
+            "workQ": 76,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 12,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 64,
+            "workQ": 76,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 8,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 52,
+            "workQ": 56,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 8,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 52,
+            "workQ": 56,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 8,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 52,
+            "workQ": 56,
+            "standby": 28,
+            "standbyQ": 16
+          }
+        ]
+      }
+    },
+    {
+      "gate": "common_peer",
+      "budget": 60,
+      "eligible": 0,
+      "selected": null
+    },
+    {
+      "gate": "common_peer",
+      "budget": 70,
+      "eligible": 18,
+      "selected": {
+        "local": [
+          4,
+          4,
+          4
+        ],
+        "peer": [
+          0,
+          4
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 52,
+          "workQ": 64,
+          "standby": 28,
+          "standbyQ": 16
+        },
+        "gate": {
+          "id": "common_peer",
+          "ok": true,
+          "maxCost": 68,
+          "maxWorkQ": 80
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 52,
+            "workQ": 64,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 4,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 56,
+            "workQ": 68,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 4,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 56,
+            "workQ": 68,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 4,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 56,
+            "workQ": 68,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 12,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 64,
+            "workQ": 76,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 8,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 68,
+            "workQ": 80,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 8,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 68,
+            "workQ": 80,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 8,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 68,
+            "workQ": 80,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 12,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 64,
+            "workQ": 76,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 12,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 64,
+            "workQ": 76,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 12,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 64,
+            "workQ": 76,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 8,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 52,
+            "workQ": 56,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 8,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 52,
+            "workQ": 56,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 8,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 52,
+            "workQ": 56,
+            "standby": 28,
+            "standbyQ": 16
+          }
+        ]
+      }
+    },
+    {
+      "gate": "common_peer",
+      "budget": 80,
+      "eligible": 39,
+      "selected": {
+        "local": [
+          4,
+          4,
+          4
+        ],
+        "peer": [
+          0,
+          4
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 52,
+          "workQ": 64,
+          "standby": 28,
+          "standbyQ": 16
+        },
+        "gate": {
+          "id": "common_peer",
+          "ok": true,
+          "maxCost": 68,
+          "maxWorkQ": 80
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 52,
+            "workQ": 64,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 4,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 56,
+            "workQ": 68,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 4,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 56,
+            "workQ": 68,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 4,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 56,
+            "workQ": 68,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 12,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 64,
+            "workQ": 76,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 8,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 68,
+            "workQ": 80,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 8,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 68,
+            "workQ": 80,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 8,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 68,
+            "workQ": 80,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 12,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 64,
+            "workQ": 76,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 12,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 64,
+            "workQ": 76,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 12,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 64,
+            "workQ": 76,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 8,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 52,
+            "workQ": 56,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 8,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 52,
+            "workQ": 56,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 8,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 52,
+            "workQ": 56,
+            "standby": 28,
+            "standbyQ": 16
+          }
+        ]
+      }
+    },
+    {
+      "gate": "common_peer",
+      "budget": 90,
+      "eligible": 39,
+      "selected": {
+        "local": [
+          4,
+          4,
+          4
+        ],
+        "peer": [
+          0,
+          4
+        ],
+        "normal": {
+          "id": "normal",
+          "central": 12,
+          "local": 0,
+          "peer": 0,
+          "unmet": 0,
+          "cost": 52,
+          "workQ": 64,
+          "standby": 28,
+          "standbyQ": 16
+        },
+        "gate": {
+          "id": "common_peer",
+          "ok": true,
+          "maxCost": 68,
+          "maxWorkQ": 80
+        },
+        "rows": [
+          {
+            "id": "normal",
+            "central": 12,
+            "local": 0,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 52,
+            "workQ": 64,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "isolated_0",
+            "central": 8,
+            "local": 4,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 56,
+            "workQ": 68,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "isolated_1",
+            "central": 8,
+            "local": 4,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 56,
+            "workQ": 68,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "isolated_2",
+            "central": 8,
+            "local": 4,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 56,
+            "workQ": 68,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "full_exit",
+            "central": 0,
+            "local": 12,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 64,
+            "workQ": 76,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "local_loss_0",
+            "central": 0,
+            "local": 8,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 68,
+            "workQ": 80,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "local_loss_1",
+            "central": 0,
+            "local": 8,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 68,
+            "workQ": 80,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "local_loss_2",
+            "central": 0,
+            "local": 8,
+            "peer": 4,
+            "unmet": 0,
+            "cost": 68,
+            "workQ": 80,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "peer_loss_0",
+            "central": 0,
+            "local": 12,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 64,
+            "workQ": 76,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "peer_loss_1",
+            "central": 0,
+            "local": 12,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 64,
+            "workQ": 76,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "common_peer_loss",
+            "central": 0,
+            "local": 12,
+            "peer": 0,
+            "unmet": 0,
+            "cost": 64,
+            "workQ": 76,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "combined_loss_0",
+            "central": 0,
+            "local": 8,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 52,
+            "workQ": 56,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "combined_loss_1",
+            "central": 0,
+            "local": 8,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 52,
+            "workQ": 56,
+            "standby": 28,
+            "standbyQ": 16
+          },
+          {
+            "id": "combined_loss_2",
+            "central": 0,
+            "local": 8,
+            "peer": 0,
+            "unmet": 4,
+            "cost": 52,
+            "workQ": 56,
+            "standby": 28,
+            "standbyQ": 16
+          }
+        ]
+      }
+    },
+    {
+      "gate": "combined",
+      "budget": null,
+      "eligible": 0,
+      "selected": null
+    },
+    {
+      "gate": "combined",
+      "budget": 60,
+      "eligible": 0,
+      "selected": null
+    },
+    {
+      "gate": "combined",
+      "budget": 70,
+      "eligible": 0,
+      "selected": null
+    },
+    {
+      "gate": "combined",
+      "budget": 80,
+      "eligible": 0,
+      "selected": null
+    },
+    {
+      "gate": "combined",
+      "budget": 90,
+      "eligible": 0,
+      "selected": null
+    }
+  ],
+  "optional_use": [
+    {
+      "gate": "routine",
+      "normalIncumbent": {
+        "id": "normal",
+        "central": 12,
+        "local": 0,
+        "peer": 0,
+        "unmet": 0,
+        "cost": 24,
+        "workQ": 48,
+        "standby": 0,
+        "standbyQ": 0
+      },
+      "normalNoIncumbent": {
+        "id": "full_exit",
+        "central": 0,
+        "local": 0,
+        "peer": 0,
+        "unmet": 12,
+        "cost": 0,
+        "workQ": 0,
+        "standby": 0,
+        "standbyQ": 0
+      }
+    },
+    {
+      "gate": "isolated",
+      "normalIncumbent": {
+        "id": "normal",
+        "central": 12,
+        "local": 0,
+        "peer": 0,
+        "unmet": 0,
+        "cost": 28,
+        "workQ": 52,
+        "standby": 4,
+        "standbyQ": 4
+      },
+      "normalNoIncumbent": {
+        "id": "full_exit",
+        "central": 0,
+        "local": 0,
+        "peer": 4,
+        "unmet": 8,
+        "cost": 20,
+        "workQ": 28,
+        "standby": 4,
+        "standbyQ": 4
+      }
+    },
+    {
+      "gate": "full",
+      "normalIncumbent": {
+        "id": "normal",
+        "central": 12,
+        "local": 0,
+        "peer": 0,
+        "unmet": 0,
+        "cost": 36,
+        "workQ": 60,
+        "standby": 12,
+        "standbyQ": 12
+      },
+      "normalNoIncumbent": {
+        "id": "full_exit",
+        "central": 0,
+        "local": 0,
+        "peer": 12,
+        "unmet": 0,
+        "cost": 60,
+        "workQ": 84,
+        "standby": 12,
+        "standbyQ": 12
+      }
+    },
+    {
+      "gate": "single_fault",
+      "normalIncumbent": {
+        "id": "normal",
+        "central": 12,
+        "local": 0,
+        "peer": 0,
+        "unmet": 0,
+        "cost": 48,
+        "workQ": 63,
+        "standby": 24,
+        "standbyQ": 15
+      },
+      "normalNoIncumbent": {
+        "id": "full_exit",
+        "central": 0,
+        "local": 9,
+        "peer": 3,
+        "unmet": 0,
+        "cost": 63,
+        "workQ": 78,
+        "standby": 24,
+        "standbyQ": 15
+      }
+    },
+    {
+      "gate": "common_peer",
+      "normalIncumbent": {
+        "id": "normal",
+        "central": 12,
+        "local": 0,
+        "peer": 0,
+        "unmet": 0,
+        "cost": 52,
+        "workQ": 64,
+        "standby": 28,
+        "standbyQ": 16
+      },
+      "normalNoIncumbent": {
+        "id": "full_exit",
+        "central": 0,
+        "local": 12,
+        "peer": 0,
+        "unmet": 0,
+        "cost": 64,
+        "workQ": 76,
+        "standby": 28,
+        "standbyQ": 16
+      }
+    }
+  ]
+}
