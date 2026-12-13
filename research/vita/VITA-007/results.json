@@ -1,0 +1,154 @@
+{
+  "status": "SOURCE_ANCHORED_ARITHMETIC_AUDIT_NOT_FIELD_VALIDATION",
+  "units": "GBP pence except rates/counts",
+  "reading": {
+    "reported": {
+      "loans": 1049,
+      "activeMembers": 222,
+      "feePence": 2500,
+      "reportedLoansPerMember": 6.9,
+      "lateFeePence": 34,
+      "reportedLoanCostPence": 384,
+      "roundedPurchasePence": 5300,
+      "preventedPurchases": 262,
+      "reportedBodySavingsPence": 5156884,
+      "reportedHeadlineSavingsPence": 5569875,
+      "reportedRentalSavingsPence": 506900,
+      "reportedDeficitPence": 200000,
+      "topTenPricesPence": [
+        3500,
+        7199,
+        2800,
+        9900,
+        3900,
+        5100,
+        2199,
+        5200,
+        8400,
+        4899
+      ]
+    },
+    "meanCataloguePricePence": 5309.7,
+    "allLoansPurchaseComparisonPence": 5156884,
+    "statedDisplacementCountComparisonPence": 1287992,
+    "statedDisplacementCountGrossAvoidedPurchasePence": 1388600,
+    "conditionalSavingsMinusAllLoanChargesPence": 985784,
+    "headlineMinusBodyPence": 412991,
+    "headlineMinusBodyAndRentalPence": -93909,
+    "impliedLoanCostFromReportedFeeAndFrequencyPence": 396.3188405797101,
+    "loansDividedByActiveMembers": 4.725225225225225,
+    "impliedLoansIfCommonDenominator": 1531.8000000000002
+  },
+  "london": {
+    "old": {
+      "displacementPercent": 25,
+      "purchasePence": 14000,
+      "borrowPence": 1050,
+      "reportedPeriodLoans": 10065,
+      "reportedPreventedCount": 2516
+    },
+    "updated": {
+      "displacementPercent": 50,
+      "purchasePence": 29700,
+      "borrowPence": 1138
+    },
+    "oldEstimatedPerLoanPence": 3237.5,
+    "updatedEstimatedPerLoanPence": 14281,
+    "ratio": 4.4111196911196915,
+    "oldReportedCalculationPence": 32582200,
+    "fixedVolumeOldRoundedCountPence": 32582200,
+    "fixedVolumeUpdatedUnroundedPence": 143738265
+  },
+  "funding": [
+    {
+      "hypotheticalExtraAnnualReservePence": 0,
+      "hypotheticalMarginalCostPerAddedMemberPence": 0,
+      "minimumAddedPayingMembers": 80
+    },
+    {
+      "hypotheticalExtraAnnualReservePence": 0,
+      "hypotheticalMarginalCostPerAddedMemberPence": 500,
+      "minimumAddedPayingMembers": 100
+    },
+    {
+      "hypotheticalExtraAnnualReservePence": 0,
+      "hypotheticalMarginalCostPerAddedMemberPence": 1000,
+      "minimumAddedPayingMembers": 134
+    },
+    {
+      "hypotheticalExtraAnnualReservePence": 0,
+      "hypotheticalMarginalCostPerAddedMemberPence": 1500,
+      "minimumAddedPayingMembers": 200
+    },
+    {
+      "hypotheticalExtraAnnualReservePence": 0,
+      "hypotheticalMarginalCostPerAddedMemberPence": 2000,
+      "minimumAddedPayingMembers": 400
+    },
+    {
+      "hypotheticalExtraAnnualReservePence": 0,
+      "hypotheticalMarginalCostPerAddedMemberPence": 2500,
+      "minimumAddedPayingMembers": null
+    },
+    {
+      "hypotheticalExtraAnnualReservePence": 100000,
+      "hypotheticalMarginalCostPerAddedMemberPence": 0,
+      "minimumAddedPayingMembers": 120
+    },
+    {
+      "hypotheticalExtraAnnualReservePence": 100000,
+      "hypotheticalMarginalCostPerAddedMemberPence": 500,
+      "minimumAddedPayingMembers": 150
+    },
+    {
+      "hypotheticalExtraAnnualReservePence": 100000,
+      "hypotheticalMarginalCostPerAddedMemberPence": 1000,
+      "minimumAddedPayingMembers": 200
+    },
+    {
+      "hypotheticalExtraAnnualReservePence": 100000,
+      "hypotheticalMarginalCostPerAddedMemberPence": 1500,
+      "minimumAddedPayingMembers": 300
+    },
+    {
+      "hypotheticalExtraAnnualReservePence": 100000,
+      "hypotheticalMarginalCostPerAddedMemberPence": 2000,
+      "minimumAddedPayingMembers": 600
+    },
+    {
+      "hypotheticalExtraAnnualReservePence": 100000,
+      "hypotheticalMarginalCostPerAddedMemberPence": 2500,
+      "minimumAddedPayingMembers": null
+    },
+    {
+      "hypotheticalExtraAnnualReservePence": 300000,
+      "hypotheticalMarginalCostPerAddedMemberPence": 0,
+      "minimumAddedPayingMembers": 200
+    },
+    {
+      "hypotheticalExtraAnnualReservePence": 300000,
+      "hypotheticalMarginalCostPerAddedMemberPence": 500,
+      "minimumAddedPayingMembers": 250
+    },
+    {
+      "hypotheticalExtraAnnualReservePence": 300000,
+      "hypotheticalMarginalCostPerAddedMemberPence": 1000,
+      "minimumAddedPayingMembers": 334
+    },
+    {
+      "hypotheticalExtraAnnualReservePence": 300000,
+      "hypotheticalMarginalCostPerAddedMemberPence": 1500,
+      "minimumAddedPayingMembers": 500
+    },
+    {
+      "hypotheticalExtraAnnualReservePence": 300000,
+      "hypotheticalMarginalCostPerAddedMemberPence": 2000,
+      "minimumAddedPayingMembers": 1000
+    },
+    {
+      "hypotheticalExtraAnnualReservePence": 300000,
+      "hypotheticalMarginalCostPerAddedMemberPence": 2500,
+      "minimumAddedPayingMembers": null
+    }
+  ]
+}
